@@ -6,7 +6,7 @@
 
 ## English
 
-Turn **387 curated frontend design resources (12 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
+Turn **408 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
 
 Core idea: **every effect has a name.** Name the term first, give parameters second, verify last — never just say "make it more premium / smoother".
 
@@ -15,14 +15,14 @@ Core idea: **every effect has a name.** Name the term first, give parameters sec
 Collecting resources is easy; knowing which one to pick is hard. This repo is not a dictionary — it is a decision workflow for agents:
 
 1. **Trigger** — the SKILL.md description tells the agent when to load this skill (building pages, restyling UI, adding animation, choosing a component library, de-AI-fying a design…).
-2. **Route** — a scenario decision table: landing page / dashboard / AI interface / animation / typography / color / 3D and more (12 scenarios) → relevant categories → first-choice resources → why.
+2. **Route** — a scenario decision table: landing page / dashboard / AI interface / animation / typography / color / 3D and more (13 scenarios) → relevant categories → first-choice resources → why.
 3. **Select** — curated picks per category (`references/resources-map.md`) plus the full dataset (`data/resources.json`), matched to your stack and needs.
 4. **Execute** — a terminology glossary, prompt templates, an audit checklist, and hard numeric rules, so the result is not just "working" but genuinely good.
 
 ### Features
 
-- 387 resources across 12 categories, each with why it's good, related terms, license, and verification date
-- Scenario routing table so agents don't search 387 entries blindly
+- 408 resources across 13 categories, each with why it's good, related terms, license, and verification date
+- Scenario routing table so agents don't search 408 entries blindly
 - Bilingual terminology glossary (term + plain-language explanation + how to say it to an agent)
 - Prompt templates for new pages, redesigns, animation, color, and typography
 - Design audit checklist and hard rules (type scale, spacing, contrast, motion timing…)
@@ -55,22 +55,23 @@ The agent routes by scenario, names terms and parameters, produces an executable
 
 `data/resources.json` is the full structured dataset, searchable directly. Fields: `id`, `name`, `url`, `category`, `tags`, `why_good`, `interactive`, `terms`, `update_source`, `license`, `verified_at`, `source`. Note: category values are in Chinese (see the table below).
 
-### Categories (12 categories, 387 resources)
+### Categories (13 categories, 408 resources)
 
 | Category | Count | What's inside |
 |---|---|---|
 | UI Component Libraries（UI组件库） | 59 | shadcn/ui, Radix, Mantine, Ant Design, Naive UI, daisyUI… |
 | Chinese Cases & People to Follow（中文案例与跟踪名单） | 59 | Chinese authors, columns, big-tech design system postmortems |
-| Agent Skills & DESIGN.md（Agent Skill与DESIGN.md） | 55 | Design skills for agents, brand DESIGN.md files, de-AI tools |
-| Animation Libraries & Dictionaries（动效库与词典） | 44 | Motion, GSAP, transitions.dev, easing & transition dictionaries |
+| Agent Skills & DESIGN.md（Agent Skill与DESIGN.md） | 53 | Design skills for agents, brand DESIGN.md files, de-AI tools |
+| Animation Libraries & Dictionaries（动效库与词典） | 36 | Motion, GSAP, transitions.dev, easing & transition dictionaries |
 | Inspiration & Case Studies（灵感案例） | 29 | Refero, Mobbin, Awwwards, real products and award sites |
-| Design Tools（设计工具） | 33 | Figma ecosystem, AI design tools, token tools |
+| Design Tools（设计工具） | 32 | Figma ecosystem, AI design tools, token tools |
 | Assets & Fonts（素材与字体） | 22 | Lucide icons, Chinese & Latin fonts, asset sites |
 | Interactive Tutorials（交互式教程） | 18 | Cuvii typography notes, Josh Comeau, Rauno Craft… |
 | Design Principles（设计原理） | 18 | Refactoring UI principles, Laws of UX, component architecture |
 | 3D & Visualization（3D与可视化） | 21 | react-three-fiber, Paper Shaders, graphs and charts |
 | Design Guidelines（设计规范） | 16 | Apple HIG, Material 3, Style Dictionary, design.md format |
 | AI Interface Components（AI界面组件） | 13 | assistant-ui, A2UI, json-render, OpenUI, CopilotKit |
+| Agent Video Production（Agent视频制作） | 32 | HyperFrames, Remotion, video-shotcraft, huashu-motion, WhisperX, CosyVoice… |
 
 ### License
 
@@ -82,7 +83,7 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 
 ## 中文
 
-把 **387 条前端设计资源（12 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
+把 **408 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
 核心思路：**效果都有名字。** 先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
 
@@ -91,7 +92,7 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 收集资源不难，难的是 Agent 用的时候知道该挑哪个。本仓库不是一本词典，是一套决策流程：
 
 1. **触发** — SKILL.md 的描述写清什么场景该用（做页面、改 UI、加动效、选组件库、去 AI 味…），Agent 自动匹配加载。
-2. **路由** — 场景决策表：落地页 / 后台 / AI 界面 / 动效 / 排版 / 配色 / 3D 等 12 种场景 → 对应分类 → 首选资源 → 为什么。
+2. **路由** — 场景决策表：落地页 / 后台 / AI 界面 / 动效 / 排版 / 配色 / 3D 等 13 种场景 → 对应分类 → 首选资源 → 为什么。
 3. **选型** — 每类精选代表作（references/resources-map.md）+ 全量数据（data/resources.json），按技术栈与需求对号入座。
 4. **执行规范** — 术语词典、提示词模板、审查清单、硬规则数值，让界面不只是「能用」，而是优秀。
 
@@ -129,22 +130,23 @@ python3 -c "import json; d=json.load(open('data/resources.json')); print([x['nam
 
 字段：`id`、`name`、`url`、`category`、`tags`、`why_good`（为什么好）、`interactive`（适合做成什么交互）、`terms`（相关术语）、`update_source`、`license`、`verified_at`、`source`。
 
-## 分类一览（12 大类，387 条）
+## 分类一览（13 大类，408 条）
 
 | 分类 | 条数 | 收什么 |
 |---|---|---|
 | UI组件库 | 59 | shadcn/ui、Radix、Mantine、Ant Design、Naive UI、daisyUI… |
 | 中文案例与跟踪名单 | 59 | 国内作者、专栏、大厂设计系统复盘、值得长期跟踪的人 |
-| Agent Skill与DESIGN.md | 55 | 给 Agent 用的设计 skill、品牌 DESIGN.md、去 AI 味工具 |
-| 动效库与词典 | 44 | Motion、GSAP、transitions.dev、缓动与转场词典 |
+| Agent Skill与DESIGN.md | 53 | 给 Agent 用的设计 skill、品牌 DESIGN.md、去 AI 味工具 |
+| 动效库与词典 | 36 | Motion、GSAP、transitions.dev、缓动与转场词典 |
 | 灵感案例 | 29 | Refero、Mobbin、Awwwards、真实产品与获奖站 |
-| 设计工具 | 33 | Figma 及周边、AI 设计工具、token 工具 |
+| 设计工具 | 32 | Figma 及周边、AI 设计工具、token 工具 |
 | 素材与字体 | 22 | Lucide 图标、中英文字体、素材站 |
 | 交互式教程 | 18 | Cuvii 排版笔记、Josh Comeau、Rauno Craft… |
 | 设计原理 | 18 | Refactoring UI 原则、Laws of UX、组件库架构 |
 | 3D与可视化 | 21 | react-three-fiber、Paper Shaders、图谱与图表 |
 | 设计规范 | 16 | Apple HIG、Material 3、Style Dictionary、design.md 格式 |
 | AI界面组件 | 13 | assistant-ui、A2UI、json-render、OpenUI、CopilotKit |
+| Agent视频制作 | 32 | HyperFrames、Remotion、video-shotcraft、花叔huashu-motion、WhisperX、CosyVoice… |
 
 ## 仓库结构
 
@@ -155,12 +157,12 @@ frontend-design-lab/
 ├── LICENSE                     # MIT
 ├── references/
 │   ├── terms.md                # 术语词典（中英文+通俗解释+给 Agent 的说法）
-│   ├── resources-map.md        # 12 大类精选资源地图
+│   ├── resources-map.md        # 13 大类精选资源地图
 │   ├── prompt-templates.md     # 提示词模板
 │   ├── checklist.md            # 设计审查清单
 │   └── build-me.md             # Build Me 大白话访谈模式
 └── data/
-    └── resources.json          # 全量 387 条结构化数据
+    └── resources.json          # 全量 408 条结构化数据
 ```
 
 ## 如何更新
@@ -169,7 +171,7 @@ frontend-design-lab/
 
 1. **查新**：定期遍历 GitHub、X、掘金、小红书等平台，找未收录的优秀前端设计资源。
 2. **去重**：与 `data/resources.json` 按名称/URL 比对，已收录的只更新 `verified_at` 与说明，不重复添加。
-3. **归档**：新资源按 12 大类归类，补齐全字段（尤其 `why_good`、`terms`、`license`）。
+3. **归档**：新资源按 13 大类归类，补齐全字段（尤其 `why_good`、`terms`、`license`）。
 4. **同步**：更新 references/resources-map.md 精选与计数、terms.md 新术语、SKILL.md 路由表（如有新场景/首选变化）。
 5. **校验**：JSON 合法、id 唯一、计数与各文件一致、链接可达。
 

@@ -1,11 +1,11 @@
 ---
 name: frontend-design-lab
 description: >-
-  Frontend Design Lab（前端设计实验室）: 387 curated frontend design resources in 12 categories.
-  Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library), generates executable prompts, and audits designs to remove the generic AI look.
+  Frontend Design Lab（前端设计实验室）: 408 curated frontend design resources in 13 categories.
+  Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library, agent video production / product launch video), generates executable prompts, and audits designs to remove the generic AI look.
   Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit.
   Also use Build Me mode when the user has no frontend experience, describes needs in plain language, or says "build me" / "帮我做个" / "不懂前端": interview in plain language first, translate into a professional spec, confirm, then route.
-  前端设计实验室：整合 387 条前端设计资源（12 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库等），生成可直接执行的提示词，并按检查清单审查去 AI 味。
+  前端设计实验室：整合 408 条前端设计资源（13 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库/Agent视频制作等），生成可直接执行的提示词，并按检查清单审查去 AI 味。
   当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。
   用户没前端经验、说大白话，或主动说 Build Me / 帮我做个 / 不懂前端时，进入 Build Me 模式：先大白话访谈，翻译成专业规格确认后再路由。
 ---
@@ -21,11 +21,12 @@ description: >-
 - 用户要一段发给 Agent（Codex/Claude Code/Cursor 等）的设计提示词
 - 用户嫌页面有 AI 味、太模板、不好看，要审查改进
 - 用户在选组件库/动效库/设计系统，纠结用哪个
+- 用户要做产品宣传视频/发布片/讲解视频/口播剪辑/字幕配音（Agent视频制作）
 - **Build Me 模式**：用户没前端经验、说大白话（「想做个卖蛋糕的页面，看着高级点」），或主动说 Build Me / 帮我做个 / 不懂前端 → 先读 [references/build-me.md](references/build-me.md) 用大白话访谈，把需求翻译成专业规格、经用户确认后再走下方路由；用户说关掉或需求已明确时退出该模式，不一直开启
 
 ## 场景路由决策表 Scenario Routing（先路由，再选型）
 
-不要在 387 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
+不要在 408 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
@@ -41,9 +42,10 @@ description: >-
 | 3D / 数据可视化 Data Visualization / 图谱 Graph | 3D与可视化 | react-three-fiber + drei（React 写 Three.js）；Paper Shaders（着色器背景）；力导向/星系图谱自研 Canvas | 3D 拼性能与纵深，参数可调；图谱先分清 2D 力导向还是 3D 星系 |
 | 去 AI 味 De-AI-fy / 改版审查 Redesign Audit | 设计原理、Agent Skill与DESIGN.md、灵感案例 | hallmark（AI 味体检）；Refactoring UI 原则；Refero 真实产品对照 | 先诊断模板感来源（紫蓝渐变、等权卡片墙、居中大标题），再逐项改 |
 | 图标 Icons / 素材 Assets / 字体资源 Fonts | 素材与字体 | Lucide（图标事实标准）；中文字体看得意黑、永乐字体 | 图标统一描边与尺寸体系，别混用多套风格 |
+| 做产品宣传视频 Product Launch Video / 发布片 / 讲解视频 Explainer / 口播剪辑 Talking-head Editing | Agent视频制作 | HyperFrames / Remotion（代码化视频框架）；video-shotcraft / huashu-motion / product-launch-motion（宣传片skill）；video-use / auto-editor（口播粗剪）；WhisperX（词级字幕）；CosyVoice（中文配音） | 先定片型（宣传/讲解/口播）再选流水线：代码化框架可复现可改一帧，字幕配音用词级时间戳对齐，先出脚本分镜确认再渲染 |
 | 中文产品 Chinese Products / 国内案例 Local Cases | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
 
-路由后仍拿不准时：查 `data/resources.json`（387 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
+路由后仍拿不准时：查 `data/resources.json`（408 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
 
 ## 工作流 Workflow
 
@@ -52,7 +54,7 @@ description: >-
 - 避开 AI 默认审美：紫蓝渐变堆砌、等权卡片墙、emoji 当图标、无层级的居中大标题。做换名测试：把产品名换掉还成立，就是模板，重做。
 
 ### 2. 按路由表查资源选型
-- 全量数据：`data/resources.json`（387 条，12 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
+- 全量数据：`data/resources.json`（408 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
 - 精选地图：[references/resources-map.md](references/resources-map.md)。
 - 选型原则：地基用成熟库，炫酷效果点名组件，AI 界面用专用件，灵感先看真实产品再看获奖站。选完必须说明为什么。
 
