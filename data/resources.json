@@ -6617,5 +6617,430 @@
   "license": "",
   "verified_at": "2026-12-27",
   "source": "查新M GitHub掘金登录遍历"
+ },
+ {
+  "id": "openmontage",
+  "name": "OpenMontage",
+  "url": "https://github.com/calesthio/OpenMontage",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "视频生产",
+   "agent",
+   "remotion"
+  ],
+  "why_good": "开源agentic视频生产系统：调研、脚本、素材、配音、Remotion合成、FFmpeg渲染全流程由agent编排",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Agentic Video Production",
+    "term_zh": "智能体视频生产",
+    "plain_explanation": "一句话需求，agent自己走完做视频全流程",
+    "agent_prompt": "用OpenMontage流水线做一条60秒产品宣传片，先出脚本和分镜给我确认再渲染"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "AGPL-3.0",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "remotion-skills",
+  "name": "Remotion Agent Skills",
+  "url": "https://github.com/remotion-dev/skills",
+  "category": "动效库与词典",
+  "tags": [
+   "remotion",
+   "视频",
+   "官方skill"
+  ],
+  "why_good": "Remotion官方agent skills：用React代码做视频的最佳实践，创建/标记/预览/渲染分工明确",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Programmatic Video",
+    "term_zh": "代码化视频",
+    "plain_explanation": "视频是代码，每一帧可改可复现",
+    "agent_prompt": "用Remotion做标题动画，文字逐字浮现，30fps导出MP4"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "blender-mcp",
+  "name": "MCP for Blender",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "category": "3D与可视化",
+  "tags": [
+   "blender",
+   "mcp",
+   "3d建模"
+  ],
+  "why_good": "让agent在Blender里建模布景并截图自查，提示词驱动3D场景",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Prompt-assisted 3D Modeling",
+    "term_zh": "提示词3D建模",
+    "plain_explanation": "说话就能让AI在Blender里搭场景",
+    "agent_prompt": "在Blender里建一个低多边形小岛场景，截图给我看再调整"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "GPL-3.0",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "unity-mcp",
+  "name": "Unity MCP (CoplayDev)",
+  "url": "https://github.com/CoplayDev/unity-mcp",
+  "category": "3D与可视化",
+  "tags": [
+   "unity",
+   "mcp",
+   "游戏开发"
+  ],
+  "why_good": "agent与Unity编辑器桥梁：管资产、控场景、改脚本、跑测试，50个工具入口",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Editor Automation",
+    "term_zh": "编辑器自动化",
+    "plain_explanation": "用自然语言操控Unity编辑器",
+    "agent_prompt": "在Unity场景原点创建一个带刚体的立方体并运行测试"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "guizang-ppt-skill",
+  "name": "归藏PPT Skill",
+  "url": "https://github.com/op7418/guizang-ppt-skill",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "ppt",
+   "html幻灯片",
+   "中文"
+  ],
+  "why_good": "单文件HTML横向翻页PPT，电子杂志与瑞士国际主义两套视觉系统，带演讲者模式",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Swiss Style",
+    "term_zh": "瑞士国际主义",
+    "plain_explanation": "网格至上、单一锚点色、极致字号对比",
+    "agent_prompt": "用瑞士风做7页产品介绍PPT，单文件HTML横向翻页"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "AGPL-3.0",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "garden-skills",
+  "name": "Garden Skills",
+  "url": "https://github.com/ConardLi/garden-skills",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "skill合集",
+   "web设计",
+   "中文"
+  ],
+  "why_good": "ConardLi开源skill合集：web-design-engineer、网页视频演示、动效短片、配图等生产级技能",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Web Design Engineer",
+    "term_zh": "网页设计工程师skill",
+    "plain_explanation": "先声明设计系统再动手做页面",
+    "agent_prompt": "用web-design-engineer做落地页，先报设计系统和风格配方"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "pixelfx",
+  "name": "pixelfx",
+  "url": "https://github.com/patch-gg/pixelfx",
+  "category": "动效库与词典",
+  "tags": [
+   "像素特效",
+   "游戏",
+   "精灵动画"
+  ],
+  "why_good": "244个代码绘制的像素特效+skill，草稿-渲染-看图-精修循环做新特效，可导出精灵表",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Sprite Sheet",
+    "term_zh": "精灵表",
+    "plain_explanation": "一排帧图拼成一张图给游戏引擎切",
+    "agent_prompt": "给法师大招做冰霜新星像素特效，导出透明精灵表"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "oil-motion",
+  "name": "Oil Motion",
+  "url": "https://github.com/oil-oil/oil-motion",
+  "category": "动效库与词典",
+  "tags": [
+   "滚动动画",
+   "ai视频",
+   "交互动效"
+  ],
+  "why_good": "AI视频生成连续帧再绑滚动/鼠标/拖拽，苹果式产品拆解滚动动画，中文作者",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Scroll-driven Animation",
+    "term_zh": "滚动驱动动画",
+    "plain_explanation": "滚动进度控制动画播放进度",
+    "agent_prompt": "产品随滚动拆解成零件层，oil-motion生成帧序列绑滚动"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "video-shotcraft",
+  "name": "video-shotcraft",
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "category": "动效库与词典",
+  "tags": [
+   "宣传片",
+   "remotion",
+   "镜头配方"
+  ],
+  "why_good": "电影级产品宣传片skill：124张镜头配方卡，真实页面截图+Remotion动画+卡点音效",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Shot Recipe",
+    "term_zh": "镜头配方",
+    "plain_explanation": "每个镜头有现成动效配方卡可套",
+    "agent_prompt": "给我的产品做30秒宣传片，从镜头库选配方分镜"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "Apache-2.0",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "architecture-diagram-generator",
+  "name": "Architecture Diagram Generator",
+  "url": "https://github.com/Cocoon-AI/architecture-diagram-generator",
+  "category": "设计工具",
+  "tags": [
+   "架构图",
+   "svg",
+   "html"
+  ],
+  "why_good": "深色主题系统架构图skill，输出自包含HTML+SVG，可导出PNG/PDF",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Architecture Diagram",
+    "term_zh": "架构图",
+    "plain_explanation": "把系统组件和连线画成一张图",
+    "agent_prompt": "把这个微服务架构画成深色架构图，语义配色区分前端后端数据库"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "logo-design-skill",
+  "name": "Logo Design Skill",
+  "url": "https://github.com/kaankiziltug/logo-design-skill",
+  "category": "设计工具",
+  "tags": [
+   "logo",
+   "品牌",
+   "svg"
+  ],
+  "why_good": "完整logo设计skill：原则流程、几何构造、光学修正、1400+真实logo参考库，产出生产级SVG",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Optical Correction",
+    "term_zh": "光学修正",
+    "plain_explanation": "几何对齐不等于看起来对齐，要微调",
+    "agent_prompt": "做logo时做光学修正，圆形overshoot超出基线2%"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "nothing-design-skill",
+  "name": "Nothing Design Skill",
+  "url": "https://github.com/dominikmartn/nothing-design-skill",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "nothing",
+   "设计系统",
+   "单色"
+  ],
+  "why_good": "Nothing视觉语言skill：单色、排版驱动、工业感，Space Grotesk/Mono/Doto字体与分段组件",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Segmented Progress Bar",
+    "term_zh": "分段进度条",
+    "plain_explanation": "进度是一格一格的机械感条",
+    "agent_prompt": "用Nothing风格做仪表盘，分段进度条+点阵字体大数字"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "anything2explainer",
+  "name": "anything2explainer",
+  "url": "https://github.com/Vincentwei1021/anything2explainer",
+  "category": "动效库与词典",
+  "tags": [
+   "讲解视频",
+   "remotion",
+   "tts"
+  ],
+  "why_good": "任意主题变带旁白字幕的黑画布动效讲解视频，中英双语，每帧代码绘制",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Explainer Video",
+    "term_zh": "讲解视频",
+    "plain_explanation": "把一个概念讲成几分钟动画片",
+    "agent_prompt": "做一条3分钟讲解视频讲向量数据库，带旁白和章节进度条"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "PolyForm-Noncommercial",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "claude-animated-shorts",
+  "name": "Claude Animated Shorts",
+  "url": "https://github.com/mromidev/claude-animated-shorts",
+  "category": "动效库与词典",
+  "tags": [
+   "竖屏短片",
+   "three.js",
+   "remotion"
+  ],
+  "why_good": "55-70秒竖屏动画故事短片skill：2D角色在3D世界，three.js+Remotion本地渲染",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "2D-in-3D",
+    "term_zh": "二维角色三维世界",
+    "plain_explanation": "纸片人站在立体布景里演故事",
+    "agent_prompt": "做一条60秒竖屏动画短片，2D角色在3D小镇里"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "anatomy-skill",
+  "name": "Anatomy",
+  "url": "https://github.com/wheresryan22/anatomy",
+  "category": "3D与可视化",
+  "tags": [
+   "等距插图",
+   "svg",
+   "webgl"
+  ],
+  "why_good": "把技术概念做成可交互的等距机器插图，SVG/WebGL/真3D三档，零件精细可操作",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Isometric Illustration",
+    "term_zh": "等距插图",
+    "plain_explanation": "斜45度看物体的立体插图",
+    "agent_prompt": "用Anatomy解释令牌桶限流，做成可交互等距机器图"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "awesome-gamedev-agent-skills",
+  "name": "Awesome Gamedev Agent Skills",
+  "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "游戏开发",
+   "skill合集",
+   "路由器"
+  ],
+  "why_good": "82个游戏开发skill覆盖12引擎，路由器按项目选技能，Game Loop从想法到可玩",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Skill Router",
+    "term_zh": "技能路由器",
+    "plain_explanation": "先判断引擎和任务再加载对应skill",
+    "agent_prompt": "做一个Godot平台跳跃游戏原型，路由器选技能后迭代试玩"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "Apache-2.0",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
+ },
+ {
+  "id": "universal-modder",
+  "name": "Universal Modder",
+  "url": "https://github.com/rehan-remade/universal-modder",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "游戏mod",
+   "逆向",
+   "资产生成"
+  ],
+  "why_good": "让agent给自有PC游戏做mod：侦察、逆向、生成资产、实机测试全流程13个skill",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Game Modding Loop",
+    "term_zh": "游戏mod循环",
+    "plain_explanation": "侦察到打包的十步闭环",
+    "agent_prompt": "给这个单机游戏做一个新武器mod，先侦察引擎和加载方式"
+   }
+  ],
+  "update_source": "GitHub",
+  "license": "MIT",
+  "verified_at": "2026-12-27",
+  "source": "何笠同学X帖25个skill清单(2026-12-27查新)"
  }
 ]
