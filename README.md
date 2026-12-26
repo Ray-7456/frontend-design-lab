@@ -1,5 +1,83 @@
 # Frontend Design Lab（前端设计实验室）
 
+[English](#english) · [中文](#中文)
+
+<a id="english"></a>
+
+## English
+
+Turn **362 curated frontend design resources (12 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
+
+Core idea: **every effect has a name.** Name the term first, give parameters second, verify last — never just say "make it more premium / smoother".
+
+### What problem does it solve?
+
+Collecting resources is easy; knowing which one to pick is hard. This repo is not a dictionary — it is a decision workflow for agents:
+
+1. **Trigger** — the SKILL.md description tells the agent when to load this skill (building pages, restyling UI, adding animation, choosing a component library, de-AI-fying a design…).
+2. **Route** — a scenario decision table: landing page / dashboard / AI interface / animation / typography / color / 3D and more (12 scenarios) → relevant categories → first-choice resources → why.
+3. **Select** — curated picks per category (`references/resources-map.md`) plus the full dataset (`data/resources.json`), matched to your stack and needs.
+4. **Execute** — a terminology glossary, prompt templates, an audit checklist, and hard numeric rules, so the result is not just "working" but genuinely good.
+
+### Features
+
+- 362 resources across 12 categories, each with why it's good, related terms, license, and verification date
+- Scenario routing table so agents don't search 362 entries blindly
+- Bilingual terminology glossary (term + plain-language explanation + how to say it to an agent)
+- Prompt templates for new pages, redesigns, animation, color, and typography
+- Design audit checklist and hard rules (type scale, spacing, contrast, motion timing…)
+- Continuously updated: new resources are scouted, deduplicated, and filed by category
+
+### Installation & Usage
+
+#### As an Agent Skill
+
+Clone this repo into your agent's skills directory (for tools that support SKILL.md, e.g. Claude Code / Codex / Cursor — check your tool's docs for the exact path):
+
+```bash
+git clone https://github.com/Ray-7456/frontend-design-lab frontend-design-lab
+```
+
+Then just ask, for example:
+
+- "Build me a SaaS landing page that feels premium"
+- "This dashboard looks too templated — audit and redesign it"
+- "Add a smooth page transition animation"
+- "Which component library should I use for a React project?"
+
+The agent routes by scenario, names terms and parameters, produces an executable plan, and self-checks against the checklist.
+
+#### Data only
+
+`data/resources.json` is the full structured dataset, searchable directly. Fields: `id`, `name`, `url`, `category`, `tags`, `why_good`, `interactive`, `terms`, `update_source`, `license`, `verified_at`, `source`. Note: category values are in Chinese (see the table below).
+
+### Categories (12 categories, 362 resources)
+
+| Category | Count | What's inside |
+|---|---|---|
+| UI Component Libraries（UI组件库） | 59 | shadcn/ui, Radix, Mantine, Ant Design, Naive UI, daisyUI… |
+| Chinese Cases & People to Follow（中文案例与跟踪名单） | 59 | Chinese authors, columns, big-tech design system postmortems |
+| Agent Skills & DESIGN.md（Agent Skill与DESIGN.md） | 47 | Design skills for agents, brand DESIGN.md files, de-AI tools |
+| Animation Libraries & Dictionaries（动效库与词典） | 34 | Motion, GSAP, transitions.dev, easing & transition dictionaries |
+| Inspiration & Case Studies（灵感案例） | 29 | Refero, Mobbin, Awwwards, real products and award sites |
+| Design Tools（设计工具） | 29 | Figma ecosystem, AI design tools, token tools |
+| Assets & Fonts（素材与字体） | 22 | Lucide icons, Chinese & Latin fonts, asset sites |
+| Interactive Tutorials（交互式教程） | 18 | Cuvii typography notes, Josh Comeau, Rauno Craft… |
+| Design Principles（设计原理） | 18 | Refactoring UI principles, Laws of UX, component architecture |
+| 3D & Visualization（3D与可视化） | 18 | react-three-fiber, Paper Shaders, graphs and charts |
+| Design Guidelines（设计规范） | 16 | Apple HIG, Material 3, Style Dictionary, design.md format |
+| AI Interface Components（AI界面组件） | 13 | assistant-ui, A2UI, json-render, OpenUI, CopilotKit |
+
+### License
+
+MIT. Principles and terminology are distilled with attribution; paid content is never reproduced. See the Chinese section below for update workflow, contributing, and copyright details.
+
+---
+
+<a id="中文"></a>
+
+## 中文
+
 把 **362 条前端设计资源（12 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
 核心思路：**效果都有名字。** 先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
@@ -20,7 +98,7 @@
 把本仓库克隆到你的 Agent 的 skills 目录（以支持 SKILL.md 的工具为例，如 Claude Code / Codex / Cursor 等，具体路径以各工具文档为准）：
 
 ```bash
-git clone <本仓库地址> frontend-design-lab
+git clone https://github.com/Ray-7456/frontend-design-lab frontend-design-lab
 ```
 
 然后正常提需求即可，例如：

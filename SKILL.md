@@ -1,13 +1,13 @@
 ---
 name: frontend-design-lab
-description: 前端设计实验室：整合 362 条前端设计资源（12 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库等），生成可直接执行的提示词，并按检查清单审查去 AI 味。当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。
+description: "Frontend Design Lab（前端设计实验室）: 362 curated frontend design resources in 12 categories. Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library), generates executable prompts, and audits designs to remove the generic AI look. Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit. 前端设计实验室：整合 362 条前端设计资源（12 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库等），生成可直接执行的提示词，并按检查清单审查去 AI 味。当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。"
 ---
 
 # Frontend Design Lab
 
 核心思路：效果都有名字。先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
 
-## 触发条件
+## 触发条件 When to Use
 
 - 用户要做/改前端页面、落地页、仪表盘、后台系统、组件、AI 界面
 - 用户问某个效果叫什么，或问动效/排版/配色术语
@@ -15,28 +15,28 @@ description: 前端设计实验室：整合 362 条前端设计资源（12 大�
 - 用户嫌页面有 AI 味、太模板、不好看，要审查改进
 - 用户在选组件库/动效库/设计系统，纠结用哪个
 
-## 场景路由决策表（先路由，再选型）
+## 场景路由决策表 Scenario Routing（先路由，再选型）
 
 不要在 362 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
-| 落地页 / 营销页 | 灵感案例、动效库与词典、UI组件库 | Refero、Mobbin 看真实产品；Magic UI / Aceternity / React Bits 点名炫酷组件；Motion 做入场动效 | 落地页拼第一印象与转化，真实产品参考防模板感，动效组件现成可用 |
-| 后台 / 仪表盘 / SaaS | UI组件库、设计规范 | shadcn/ui + Radix（React）；Ant Design（中文企业级）；Mantine（开箱全家桶） | 后台拼效率与一致性，成熟组件库地基稳、无障碍齐全，别手写弹窗下拉 |
-| AI 聊天 / 生成式 UI | AI界面组件、Agent Skill与DESIGN.md | assistant-ui / AI Elements（聊天 UI）；A2UI / json-render / OpenUI（生成式 UI 协议）；CopilotKit（应用内助手） | AI 界面有流式、工具调用、生成组件等专用问题，通用组件库解决不了 |
-| 加动效 / 微交互 | 动效库与词典、交互式教程 | Motion（React 布局/手势动画）；GSAP（时间线/滚动叙事）；transitions.dev / Easings.net 查转场与缓动；animations.dev 学原则 | 先分清是状态反馈、入场、还是滚动叙事，三种动效工具完全不同 |
-| 排版 / 字体 / 阅读体验 | 交互式教程、素材与字体、设计原理 | Cuvii《字体排版》；Practical Typography 原则；得意黑/永乐字体等中文字体 | 排版问题大多是行宽、行高、字距、层级，不是换字体能解决的 |
-| 配色 / 主题 / 深浅模式 | 设计原理、设计规范、设计工具 | oklch 色阶工具；Apple HIG / Material 3 规范；Tailwind v4 主题变量 | 用色阶系统和语义命名，不要裸色值乱飞；双主题必须查对比度 |
-| 组件库选型纠结 | UI组件库、中文案例与跟踪名单 | React：shadcn/ui（可改源码）/ Mantine（全家桶）/ Chakra；Vue：Naive UI / Element Plus；语义 class 路线：daisyUI | 按框架、定制深度、团队语言选；选完说明取舍，不要只报名字 |
-| 设计系统 / Token | 设计规范、Agent Skill与DESIGN.md | Style Dictionary（token 流水线）；google-labs design.md（格式规范）；awesome-design-md（品牌风格参考） | 一处定义、多端同步；DESIGN.md 让 Agent 直接读懂品牌风格 |
-| 3D / 数据可视化 / 图谱 | 3D与可视化 | react-three-fiber + drei（React 写 Three.js）；Paper Shaders（着色器背景）；力导向/星系图谱自研 Canvas | 3D 拼性能与纵深，参数可调；图谱先分清 2D 力导向还是 3D 星系 |
-| 去 AI 味 / 改版审查 | 设计原理、Agent Skill与DESIGN.md、灵感案例 | hallmark（AI 味体检）；Refactoring UI 原则；Refero 真实产品对照 | 先诊断模板感来源（紫蓝渐变、等权卡片墙、居中大标题），再逐项改 |
-| 图标 / 素材 / 字体资源 | 素材与字体 | Lucide（图标事实标准）；中文字体看得意黑、永乐字体 | 图标统一描边与尺寸体系，别混用多套风格 |
-| 中文产品 / 国内案例 | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
+| 落地页 Landing Page / 营销页 Marketing | 灵感案例、动效库与词典、UI组件库 | Refero、Mobbin 看真实产品；Magic UI / Aceternity / React Bits 点名炫酷组件；Motion 做入场动效 | 落地页拼第一印象与转化，真实产品参考防模板感，动效组件现成可用 |
+| 后台 Admin / 仪表盘 Dashboard / SaaS | UI组件库、设计规范 | shadcn/ui + Radix（React）；Ant Design（中文企业级）；Mantine（开箱全家桶） | 后台拼效率与一致性，成熟组件库地基稳、无障碍齐全，别手写弹窗下拉 |
+| AI 聊天 AI Chat / 生成式 UI Generative UI | AI界面组件、Agent Skill与DESIGN.md | assistant-ui / AI Elements（聊天 UI）；A2UI / json-render / OpenUI（生成式 UI 协议）；CopilotKit（应用内助手） | AI 界面有流式、工具调用、生成组件等专用问题，通用组件库解决不了 |
+| 加动效 Animation / 微交互 Micro-interactions | 动效库与词典、交互式教程 | Motion（React 布局/手势动画）；GSAP（时间线/滚动叙事）；transitions.dev / Easings.net 查转场与缓动；animations.dev 学原则 | 先分清是状态反馈、入场、还是滚动叙事，三种动效工具完全不同 |
+| 排版 Typography / 字体 Fonts / 阅读体验 Readability | 交互式教程、素材与字体、设计原理 | Cuvii《字体排版》；Practical Typography 原则；得意黑/永乐字体等中文字体 | 排版问题大多是行宽、行高、字距、层级，不是换字体能解决的 |
+| 配色 Color / 主题 Theming / 深浅模式 Dark Mode | 设计原理、设计规范、设计工具 | oklch 色阶工具；Apple HIG / Material 3 规范；Tailwind v4 主题变量 | 用色阶系统和语义命名，不要裸色值乱飞；双主题必须查对比度 |
+| 组件库选型 Component Library Selection | UI组件库、中文案例与跟踪名单 | React：shadcn/ui（可改源码）/ Mantine（全家桶）/ Chakra；Vue：Naive UI / Element Plus；语义 class 路线：daisyUI | 按框架、定制深度、团队语言选；选完说明取舍，不要只报名字 |
+| 设计系统 Design System / Token Design Tokens | 设计规范、Agent Skill与DESIGN.md | Style Dictionary（token 流水线）；google-labs design.md（格式规范）；awesome-design-md（品牌风格参考） | 一处定义、多端同步；DESIGN.md 让 Agent 直接读懂品牌风格 |
+| 3D / 数据可视化 Data Visualization / 图谱 Graph | 3D与可视化 | react-three-fiber + drei（React 写 Three.js）；Paper Shaders（着色器背景）；力导向/星系图谱自研 Canvas | 3D 拼性能与纵深，参数可调；图谱先分清 2D 力导向还是 3D 星系 |
+| 去 AI 味 De-AI-fy / 改版审查 Redesign Audit | 设计原理、Agent Skill与DESIGN.md、灵感案例 | hallmark（AI 味体检）；Refactoring UI 原则；Refero 真实产品对照 | 先诊断模板感来源（紫蓝渐变、等权卡片墙、居中大标题），再逐项改 |
+| 图标 Icons / 素材 Assets / 字体资源 Fonts | 素材与字体 | Lucide（图标事实标准）；中文字体看得意黑、永乐字体 | 图标统一描边与尺寸体系，别混用多套风格 |
+| 中文产品 Chinese Products / 国内案例 Local Cases | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
 
 路由后仍拿不准时：查 `data/resources.json`（362 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
 
-## 工作流
+## 工作流 Workflow
 
 ### 1. 先定方向，别套模板
 - 一句话定气质（给谁看、什么场景、什么情绪），亮点只花在一处，其余克制。
@@ -56,7 +56,7 @@ description: 前端设计实验室：整合 362 条前端设计资源（12 大�
 - [references/checklist.md](references/checklist.md)：层级、间距、排版、配色、动效、无障碍、状态齐全（空/加载/报错）。
 - 有条件时真实浏览器截图盲审：只看图挑刺，不看代码自我感动。
 
-## 硬规则（默认值）
+## 硬规则 Hard Rules（默认值）
 
 - 排版：正文 15–16px、行高 1.5–1.7、中文行宽约 40 字；大标题字距 -0.03em，小标签 0.09em；字号阶梯 ratio 1.25。
 - 间距：4/8 倍数；亲密性分组，组内 4–6px、组间 24px，内紧外松，少用分隔线。
