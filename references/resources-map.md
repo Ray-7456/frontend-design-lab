@@ -1,0 +1,233 @@
+# 资源地图（精选）
+
+全量 362 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+
+## 交互式教程（18 条）
+- [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
+- [Josh W. Comeau 博客](https://www.joshwcomeau.com/) — 交互式CSS/动效/阴影文章，滑杆沙盒，概念靠摸出来
+- [Rauno Freiberg Craft](https://rauno.me/craft) — 交互设计随笔+可玩原型画廊，拆解好手感
+- [Emil Kowalski animations.dev](https://animations.dev/) — 付费动效课程：缓动、时长、弹簧、什么时候不该动
+- [Devouring Details](https://devouringdetails.com/) — 付费交互手册23章，只提炼原则不搬运
+- [Bartosz Ciechanowski](https://ciechanow.ski/) — 可探索解释天花板，色彩空间与贝塞尔曲线可拖
+- [Lea Verou What the color?!](https://talks.verou.me/whathecolor/) — 色彩空间原理交互讲座
+- [web.dev Learn CSS](https://web.dev/learn/css/welcome) — Google官方免费系统课，原理权威底座
+- [Juxtopposed《最短UI/UX课程》](https://www.youtube.com/watch?v=wIuVvCuiJhU) — 7分钟讲完UI/UX核心，223万播放
+- [Interface Craft](https://interfacecraft.dev) — 界面精细度文章+playground
+
+## 动效库与词典（34 条）
+- [Motion (Framer Motion)](https://motion.dev) — React默认级动画库，弹簧与布局动画
+- [GSAP](https://gsap.com) — 专业时间线编排，ScrollTrigger滚动叙事
+- [Easings.net](https://easings.net) — 30种缓动速查：曲线图+预览+代码
+- [next-view-transitions](https://github.com/shuding/next-view-transitions) — View Transitions页面切换像App一样morph
+- [代码余生·动效词典(X帖)](https://x.com/CodeYuSheng/status/2136592619593748944) — 8个见过却叫不上名字的UI动效，报名字就能让AI做
+- [Transitions.dev](https://transitions.dev) — 过渡动效参考与代码
+- [Anime.js](https://animejs.com) — 轻量原生动画，SVG与文字拆分
+- [LottieFiles](https://lottiefiles.com) — 矢量动画资产与dotLottie运行时
+- [Rive](https://rive.app) — 状态机交互图形，动画会自己变状态
+- [cubic-bezier.com](https://cubic-bezier.com) — 拖控制点捏缓动曲线，双曲线赛跑对比
+
+## UI组件库（59 条）
+- [shadcn/ui](https://ui.shadcn.com) — copy-in组件源码归自己，品味克制
+- [Radix UI](https://www.radix-ui.com) — Headless原语，焦点管理与ARIA做满
+- [Magic UI](https://magicui.design) — 150+精致小动效组件，shadcn动画搭档
+- [Emil Kowalski UI](https://emilkowal.ski/ui) — 动效大师的组件与界面细节参考
+- [TypeUI](https://typeui.sh) — 布局结构参考
+- [21st.dev](https://21st.dev) — 社区组件库，有MCP
+- [HorizonX](https://horizonx.so/) — UI套件/组件/纹理/shader订阅库，带MCP
+- [Affect UI](https://www.affectui.com/) — Agent向React组件库，单文件零依赖+MCP
+- [Libraries.dev](https://libraries.dev) — UI库索引
+- [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
+
+## Agent Skill与DESIGN.md（47 条）
+- [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
+- [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
+- [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
+- [Uizze](https://github.com/uizze/uizze) — 真实网站参考库
+- [aiforui.dev/skills](https://aiforui.dev/skills) — Emil动效skill合集
+- [emilkowalski/skills review-animations](https://github.com/emilkowalski/skills/tree/main/skills/review-animations) — 让Agent自检动效的技能
+
+## 设计规范（16 条）
+- [Material 3 Motion规范](https://m3.material.io/styles/motion/easing-and-duration) — 缓动与时长token表，面积越大时长越长
+- [Material Design 3](https://m3.material.io/get-started) — 动态取色、色彩角色、令牌体系完整
+- [Fluent 2](https://fluent2.microsoft.design/) — 微软跨端设计系统
+- [Carbon Design System](https://carbondesignsystem.com/) — IBM企业级，已有MCP让AI直连规范
+- [Atlassian Design System](https://atlassian.design/) — 语义令牌按用途命名
+- [Shopify Polaris](https://shopify.dev/docs/api/polaris) — 商家后台统一UI框架
+- [Vercel Design Guidelines](https://vercel.com/design/guidelines) — Vercel的UX与界面规范
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines) — 44pt触控、Dynamic Type、安全区，硬数字多
+- [Linear设计博客](https://linear.app/now/behind-the-latest-design-refresh) — 安静界面：不抢未挣得的注意力
+
+## 灵感案例（29 条）
+- [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678250717616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
+- [Minimal Gallery](https://minimal.gallery) — 只收极简站，学什么该删，治AI堆砌
+- [SaaSPO](https://saaspo.com) — SaaS落地页灵感库
+- [App Motions](https://appmotions.com) — 仪表盘与App动效灵感
+- [Mobbin](https://mobbin.com) — 真实App UI模式库
+- [Awwwards](https://www.awwwards.com) — 网页设计奥斯卡，Site of the Day
+- [Recent（原Godly）](https://recent.design) — 动态缩略图预览动效，像刷短视频看网站
+- [Land-book](https://land-book.com) — 落地页图库，可只看某一区块
+- [Refero](https://refero.design) — 真实产品界面百科，有MCP让AI直接查
+- [Page Flows（含原Screenlane）](https://pageflows.com) — 真实用户流程录屏+注释，付费
+
+## 设计原理（18 条）
+- [Checklist Design](https://www.checklist.design/) — 100+设计检查清单，可复制Markdown，已有开源Agent skill
+- [Web Typography](https://book.webtypography.net/) — 印刷排版翻译成响应式CSS，垂直韵律与字号阶梯
+- [W3C《中文排版需求》](https://w3c.github.io/clreq/zh/) — 中文排版权威：标点禁则、中西混排间距
+- [Refactoring UI](https://refactoringui.com/) — 付费书：层级靠字重颜色、少边框、间距成系统，只提炼原则
+- [Laws of UX](https://lawsofux.com/) — 30条UX定律一站查清，报定律名就能沟通
+- [Every Layout](https://every-layout.dev/) — 12个布局原语Stack/Cluster/Sidebar，像乐高拼页面
+- [Growth.Design](https://growth.design/) — 漫画拆解真实产品心理学，案例有Markdown版
+- [The A11Y Project](https://www.a11yproject.com) — 无障碍清单+通俗文章，WCAG对照
+- [Inclusive Components](https://inclusive-components.design) — 逐个组件讲无障碍做法
+- [User Interface Wiki](https://userinterface.wiki) — 交互与动效随笔
+
+## 设计工具（29 条）
+- [Utopia Fluid Type Calculator](https://utopia.fyi/type/calculator/) — 流式字号clamp()生成器，告别断点跳变
+- [Realtime Colors](https://realtimecolors.com) — 五角色色实时铺到真实站点，导出CSS变量
+- [OKLCH Color Picker](https://oklch.com) — 感知均匀选色，调明暗不翻车，开源
+- [Type Scale](https://typescale.com) — 基准+比例生成字号阶梯
+- [Coolors](https://coolors.co) — 按空格抽五色配色，锁定重刷，导出CSS
+- [Adobe Color](https://color.adobe.com) — 色轮+和谐规则+色盲模拟
+- [fffuel](https://fffuel.co) — 50+SVG生成器，且有WebMCP/llms.txt/Agent Skills接口
+- [Haikei](https://app.haikei.app) — 波浪/blob背景生成；主域名已过期慎引，建议fffuel替代
+- [Squoosh](https://squoosh.app) — 本地图片压缩转WebP/AVIF，对比滑杆
+- [SVGOMG](https://jakearchibald.github.io/svgomg) — SVGO可视化，给SVG图标做减法
+
+## AI界面组件（13 条）
+- [Vercel AI Elements](https://ai-sdk.dev/elements) — Prompt Input/Reasoning/Sources/Tool全套AI零件
+- [assistant-ui](https://www.assistant-ui.com) — 聊天运行时：thread/stream/tools/branching
+- [Ant Design X](https://ant-design-x.antgroup.com/components/introduce) — antd家族AI对话组件，RICH范式
+- [prompt-kit](https://www.prompt-kit.com) — shadcn的AI聊天配件包
+- [Beautiful UI](https://www.beautifului.dev/) — AI界面21原语：thinking trace/streaming/approval card
+- [Banani](https://banani.co) — AI生成UI
+
+## 素材与字体（22 条）
+- [Google Fonts](https://fonts.google.com) — 开源字体库，可变字体预览试穿
+- [Fontshare](https://fontshare.com) — ITF免费商用展示字体
+- [V-Fonts / Axis-Praxis](https://v-fonts.com) — 可变字体轴playground，拖轴看字形变
+- [Lucide](https://lucide.dev) — 1500+线性图标，设计系统默认选择
+- [Phosphor Icons](https://phosphoricons.com) — 六种字重图标
+- [unDraw](https://undraw.co) — 可换品牌色SVG插画免署名
+- [Open Peeps](https://www.openpeeps.com) — 手绘人物拼搭CC0
+- [Fonts In Use](https://fontsinuse.com) — 真实项目排版档案按字体检索
+- [元子字体选择册](https://www.yuanzi.online/writing/yuanzi-font-atlas/) — 先选语气再选字体，一键复制给Codex
+- [iconfont阿里巴巴矢量图标库](https://www.iconfont.cn) — 国内图标事实标准，商用授权逐个确认
+
+## 中文案例与跟踪名单（59 条）
+- [MocLab《拆解8套开源UI Skill》](https://www.moclab.top/posts/tool/ui-skills-de-ai-guide/) — 中文横评+Before/After+换名测试判断AI味
+- [Chilun UI 齿轮组件库](https://ui.chilunlab.com) — 实时交互资产+复制AI提示词+CLI/MCP，仓库github.com/chilunlab/chilun-ui
+- [BeiYu北煜《网页动效与AI前端实战》](https://juejin.cn/column/7716747648962691110) — 100+动效名称+物理参数+原生实现+可复制提示词，与本项目同构
+- [张鑫旭-鑫空间](https://www.zhangxinxu.com) — 中文CSS深度第一人，LuLU UI与Tween缓动
+- [W3Cplus（大漠）](https://www.w3cplus.com) — 系统讲CSS3/动画的中文站点
+- [站酷 ZCOOL](https://www.zcool.com.cn) — 国内最大设计师社区
+- [UI中国](https://www.ui.cn) — UI/UX垂直社区，活跃度待复查⚠️
+- [花瓣网](https://huaban.com) — 中文moodboard灵感采集
+- [Figma.cool](https://figma.cool) — Figma中文社区与插件合集
+- [Design Skill Lab Catalogue中文分区](https://caocong1.github.io/design-skill-lab/catalog/?domain=general&section=zh-communities) — 中文社区目录标Agent可读性，有llms.txt/catalog.json
+
+## 3D与可视化（18 条）
+- [Three.js](https://threejs.org) — Web 3D事实标准，200+官方examples
+- [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) — React声明式写Three，配drei
+- [Three.js Journey](https://threejs-journey.com/) — Bruno Simon付费课116小时
+- [Spline](https://spline.design) — 浏览器做交互3D导出React，落地页hero神器
+- [Bruno Simon作品集](https://bruno-simon.com) — 开车逛的3D作品集，开源
+- [D3](https://d3js.org/) — 可视化底层工具包，任意图表手搓
+- [Observable Plot](https://observablehq.com/plot/) — 图形语法几行出探索图
+- [Apache ECharts](https://echarts.apache.org) — 中文仪表盘/大屏主力
+- [visx](https://github.com/airbnb/visx) — Airbnb React+D3原语
+
+## 查新新增精选（2026-12-27，新增96条）
+
+### 交互式教程（新增6条）
+- [PXT Front-End Playground](https://pxttechstudio.com/website-tutorial/) — 与本实验室同构——每课一个可拖滑杆/开关的活演示，效果与代码同步变化，覆盖盒模型、Flex/Grid、容器查询、dialog/popover、滚动驱动动画等现代前端全图。玩法：拖旋
+- [text-box 修剪 + text-wrap: pretty（排版细节，2026 Baseline 进展）](https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026) — text-box: trim-both cap alphabetic 让文字盒子按字面高度算，padding 终于「说多少是多少」，按钮/标签垂直居中不用 hack；与 Cuvii
+- [csslib Modern CSS 指南](https://csslib.github.io/site/modern-css/) — 2025-2026 新 CSS 特性（容器样式查询、field-sizing、@scope、滚动驱动、View Transitions、锚点定位）逐个带活演示+浏览器支持表+MDN
+- [LearnCoachAssist UX 交互课](https://learncoachassist.com/labs/intro-ux) — 免费无账号，21 单元 114 课 996 道练习题，玩法是「找屏幕哪里错了」选修复方案，含层级/配色/排版/动效单元。玩法：看真实界面截图，选更好的布局，答完讲为什么。
+- [HandyTechHelper CSS Animation Playground](https://handytechhelper.com/tools/css-animation-playground/) — 可视化关键帧编辑器+时间轴拖动+贝塞尔手柄，导出 CSS 自带 reduced-motion 兜底。玩法：选预设，拖时间轴逐帧看，改关键帧复制 CSS。
+
+### 动效库与词典（新增11条）
+- [Jelly UI](https://jelly-ui.com/) — 2026-07 登 Hacker News 首页，40 个零依赖 Web Components 给真实表单控件加软体物理形变，WCAG AA、暗色、RTL 内置，一个 script
+- [Performative UI](https://vorpus.github.io/performativeUI/) — 把 AI 创业公司官网的套路（渐变字、ASCII Hero、光标放大镜）做成真组件库，戏谑但工程认真，HN 热议。玩法：拼一个「融资轮官网」感受套路。
+- [View Transitions 同文档 Baseline（2025-10）+ 跨文档（2026-12）](https://ecorpit.com/interop-2026-web-platform-developer-guide/) — 同文档版2025-10随 Firefox 144 成 Baseline，跨文档版2026-12随 Firefox 162 成 Baseline。已收 next-view-trans
+- [sibling-index() / sibling-count() 原生交错动画（Baseline 2026-08）](https://skilld.dev/gh/athevon/genjutsu/css-native/-/references/modern-css.md) — transition-delay: calc(sibling-index() * 40ms) 一行搞定 stagger，不用 JS 也不用 nth-child 阶梯。动效词典可新增
+- [@starting-style + transition-behavior: allow-discrete（Baseline 2024，普及中）](https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026) — display:none 元素也能做入场/退场过渡，弹层动画不再需要 JS 切 class 两段式。与上一条组合是现代弹层标准写法。玩法：卡片显隐过渡演示，对比有/无 @start
+
+### UI组件库（新增13条）
+- [Vue Bits](https://vue-bits.dev) — React Bits 官方 Vue 移植，2025-07 创建，217 个免费动效组件，每件带交互预览和参数控制，支持 MCP 让 Agent 安装。玩法：在浏览器调参数，复制代码
+- [NumberFlow](https://number-flow.barvian.me) — 数字滚动过渡的标杆小库，价格/计数变化逐位滚动，支持 React/Vue/Svelte，尊重 reduced-motion。玩法：点任意处看数字滚动，调 timing 参数。
+- [Sonner](https://sonner.emilkowal.ski) — Emil Kowalski 的 Toast 组件，动效手感是行业标杆，几乎所有 shadcn 项目都在用。玩法：点按钮触发各种 toast，感受堆叠与滑动关闭。
+- [CSS Anchor Positioning 成 Baseline（2026-12，Firefox 162）](https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026) — tooltip/popover/菜单定位纯 CSS，position-try-fallbacks 自动翻转，替代 Popper/Floating UI 的大部分场景。组件库选型逻辑
+- [Popover API + dialog closedby + :open（Interop 2026 重点）](https://web.dev/blog/interop-2026) — 原生弹层带顶层渲染、点外关闭、Esc 处理，替代手写 dropdown/modal 管理；我们实验室刚修的「遮罩点击空白收起」正是这类原生能力该讲清的地方。玩法：popover 菜
+
+### Agent Skill与DESIGN.md（新增10条）
+- [arumwu/design-md-skill](https://github.com/arumwu/design-md-skill) — 74个真实品牌设计系统做成可挑选的DESIGN.md索引skill，含Apple/Linear/Stripe。玩法：选品牌气质→加载其DESIGN.md当硬规格生成页面
+- [Pacheche/design-anything](https://github.com/Pacheche/design-anything/) — 高工艺UI skill：艺术指导、DESIGN.md、三层token、3D滚动，带零依赖检查脚本。玩法：先出3个方向再选一落地，脚本查transition:all等地板规则
+- [Moddingflow/better-design](https://github.com/Moddingflow/better-design) — Codex/Claude/Cursor通用，艺术指导+DESIGN.md+真实界面验证，134星。玩法：读DESIGN.md改结账流并在真机尺寸验证
+- [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) — 无限画布上生成迭代UI/幻灯片，读代码库上下文做可分支草稿。玩法：终端里让agent出多版草稿分支对比
+- [matheusmongarde/cara-propria](https://github.com/matheusmongarde/cara-propria) — 葡萄牙语反AI味skill：方法+token+DESIGN.md+浏览器验证，55星。玩法：给界面去AI脸并截图验证
+
+### 设计规范（新增5条）
+- [DTCG Design Tokens 格式 2025.10](https://w3c.github.io/cg-reports/design-tokens/CG-FINAL-format-20251028/) — 2025-10 首个稳定版，Adobe/Google/Microsoft/Meta/Figma 共推：tokens 跨工具交换格式，支持 OKLCH/P3、多主题 resolver
+- [Meta 设计语言：Optimistic VF + 双主色按钮 / Quest Navigator UI](https://www.shadcn.io/design/meta) — 已收名单无 Meta。meta.com/Quest/Ray-Ban 商店面：钴蓝 #0064e0 只在购买流出现、营销面用黑色胶囊按钮的「颜色稀缺作导航信号」很独特；Quest 界
+- [GitHub Primer](https://primer.style) — 开发者工具类设计系统标杆，tokens 遵循 W3C 规范三级命名，设计师无障碍清单对齐 WCAG 2.2 A/AA，MIT 全开源。玩法：看 token 命名顺序和无障碍清单怎么
+- [Adobe Spectrum 2](https://spectrum.adobe.com) — 专业工具类系统，2025-2026 S2 稳定：暖中性色、胶囊按钮、深色模式独立调色非反色，行为与样式分离（React Aria），带 llms.txt 和文档 MCP。玩法：对比
+- [GOV.UK Design System](https://design-system.service.gov.uk) — 公共服务设计标杆，MIT 开源，无障碍和文案规范极扎实；2026 对比榜单里与 Primer 并列最值得学的系统。玩法：看一个表单组件的文案和错误提示规范。
+
+### 灵感案例（新增7条）
+- [regards.design](https://www.regards.design) — 2026-10 上 Product Hunt 的新物种：340+ 站点人工精选、切成 3190+ 区块，按「长相」用大白话搜索（“带巨型字标的页脚”），免费带 MCP，Agent 
+- [One Page Love](https://onepagelove.com) — 老站 2026 被收购焕新，9171 个单页站+9342 个区块示例，免费 MCP 无需 key，是目前对 Agent 最开放的灵感库之一。玩法：按区块类型（hero/定价/FAQ
+- [ScreensDesign（原 UI Sources）](https://screensdesign.com) — 2800+ 头部 iOS App 的完整流程录制（录到付费墙之后）、带收入估算和 AI 界面生成器，Pro 带 MCP；Mobbin 之外看 onboarding/订阅页最强。玩法
+- [Lapa Ninja](https://lapa.ninja) — 7373+ 落地页全页截图+视频，免费可看全部，是找落地页结构和文案套路最快的库。玩法：按行业翻落地页，看首屏标题和社会证明怎么摆。
+- [Landingfolio](https://landingfolio.com) — 961+ 落地页按组件拆（hero/定价/CTA 分开收），2026 加了 MCP 免费额度，找单个区块比翻整页快。玩法：只看定价区，横向对比几十种排法。
+
+### 设计原理（新增5条）
+- [Container Style Queries 容器样式查询（Baseline 2026-05）](https://ecorpit.com/interop-2026-web-platform-developer-guide/) — @container style(--variant: featured) 按容器自定义属性切样式，组件变体不用加 class，设计系统 token 驱动组件的原生路径。玩法：切换
+- [Apple WWDC26《Principles of great design》](https://www.youtube.com/watch?v=Xa9L2yx_QH8) — 苹果官方最新设计原则课，与实验室苹果风重构直接相关，带文档与示例代码。玩法：看视频对照 HIG 三原则自查页面。
+- [Design Radar（Awwwards 实证研究）](https://skillmd.com/skills/jdubb118/design-radar) — 不是观点文，是抓了 31 个 Awwwards 每日最佳站实测得出的结论：排版比 WebGL 更重要、获奖栈是原生 JS+GSAP、深浅两极配色等。玩法：按技术阶梯（便宜到贵）逐级
+- [ui-fundamentals Skill](https://forgejo.oskr.one/mocos/ai-tools/src/commit/e2736170518501bda1dbab1e64c9468d32be1e24/.agents/skills/ui-fundamentals/SKILL.md) — 把层级、4px 间距、单字体、状态、暗色深度等规则写成可执行清单，源自 Kole Jain 视频蒸馏。玩法：让 Agent 按清单自查界面。
+- [Uxcel《Core UI Components》](https://uxcel.com/courses/ui-components-n-patterns) — 游戏化交互课，讲组件解剖、状态、按钮层级，2026-04 更新，号称 UX 界多邻国。玩法：碎片时间闯关学组件原理。
+
+### 设计工具（新增11条）
+- [csskit](https://www.producthunt.com/products/csskit) — 一个品牌色生成完整设计系统：OKLCH 深浅色板、WCAG 对比检查、字阶/圆角/阴影/间距，导出 CSS 变量/Tailwind/JSON，免费开源浏览器内运行。玩法：输入一个颜
+- [Penpot](https://penpot.app) — 开源 Figma 替代，2025-2026 补齐 Variants、原生设计 tokens（W3C DTCG 格式）、官方 MCP（Agent 可读写打开的设计文件），布局就是真 
+- [Standby Design](https://standby.design) — 2026 新工具+MCP：OKLCH 色板、流体字阶、间距/形状/图标/动效 tokens 一站生成，动效 tokens 用「能量×材质」两轴控制弹簧感，很有教学价值。玩法：拖能量
+- [Site to Design Token](https://www.producthunt.com/products/site-to-design-token) — 浏览器扩展读任意站的设计系统（按角色分组的颜色、字阶、间距、圆角、阴影），页面上改 token 全站实时变，导出含 DESIGN.md 给 AI 工具。玩法：改一个 token，看
+- [Figma Config 2026：Motion / Code Layers / Agent 写画布（MCP）](https://fullstack.solidiq.dev/design/lessons/ds-whats-new-2025-2026) — 2026年 Figma 加时间轴动效 Motion、代码层 Code Layers、着色器、生成式插件；2026-03 起 AI Agent 可经 MCP 直接写画布，5月推出原生
+
+### AI界面组件（新增6条）
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) — 2025-2026 AI 前端事实标准之一，MIT；不只是聊天框，而是把 Agent 嵌进产品：聊天组件、前端工具调用、生成式 UI、共享状态、人工审批，底层是它家推的 AG-UI
+- [A2UI（Google）](https://github.com/a2ui-project/a2ui) — 2025-09 Google 开源的生成式 UI 协议，Agent 流式输出 JSON 描述界面（组件树+数据），宿主用原生组件渲染，跨 React/Angular/Lit/Flu
+- [json-render（Vercel Labs）](https://github.com/vercel-labs/json-render) — 2026-01 发布，约2万 star；开发者用 Zod 定义组件目录，模型只能在目录内选组件填 props，流式渲染，杜绝 UI 幻觉；带 36 个 shadcn 组件和 pla
+- [aparté](https://github.com/apartejs/aparte) — 2026-07 新项目，框架无关的 Web Components 版完整 AI 聊天：流式 Markdown、工具审批、分支对话、附件、模型选择器，核心零依赖，React/Vue/
+- [Lyra UI](https://github.com/aceshooting/lyra-ui) — 2026 新开源，363 个 MIT Web Components，含流式聊天、生成式 UI（AI 回答渲染成交互仪表盘）、图表地图，82 种语言，按需导入。玩法：让 AI 回答直
+
+### 素材与字体（新增6条）
+- [永乐 Yongle](https://github.com/manibookmark/Yongle) — 基于永乐大典的开源全简繁字体，4字重20902字，OFL，还开源AI造字skill。玩法：横排/朱丝栏竖排在线试排对比
+- [Maple Mono](https://github.com/subframe7536/maple-font/) — 中英2:1对齐圆角等宽编程字体，连字+Nerd图标，OFL，v7.9。玩法：代码注释中英混排对齐演示
+- [fmicon](https://github.com/Kakahaja07/fmicon) — 1021图标9种风格含glass/duotone，MIT，自带MCP让agent搜图标写代码。玩法：同一图标切9种风格
+- [Runeicons](https://github.com/Runeicons/runeicons) — 350+图标5风格含pixelated/glass，浏览器编辑器，Apache-2.0，1110星。玩法：图标风格切换+编辑
+- [Hugeicons](https://hugeicons.com/blog/development/best-open-source-icon-libraries) — 6000+免费MIT图标，2026-12仍更新。玩法：与Lucide/Phosphor同图标对比
+
+### 中文案例与跟踪名单（新增8条）
+- [COCO《告别紫粉AI味》掘金](https://juejin.cn/post/7718670531814506506) — 13种科技官网动效给标准中英文命名+技术原语+提示词写法，与本实验室同构。玩法：模糊形容词换设计令牌+动效术语
+- [COCO《6组原生CSS动效与提示词》+动廊](https://juejin.cn/post/7716747988886863923) — 100个零依赖动效图鉴站「动廊」，含大厂动效展厅，去AI味铁律。玩法：动效名→演示→提示词
+- [@raunofreiberg](https://x.com/raunofreiberg) — Rauno，交互工艺与动效物理，设计工程师标杆（此前名单未收）。玩法：跟踪其交互细节帖
+- [@emilkowalski](https://x.com/emilkowalski) — Emil本人账号此前只收了其skill/站点，未收账号。玩法：动效规则一手更新
+- [@wattenberger](https://x.com/wattenberger) — Amelia Wattenberger，数据可视化交互。玩法：可视化叙事案例
+
+### 3D与可视化（新增8条）
+- [Paper Shaders](https://shaders.paper.design/) — 30个零依赖WebGL2 shader，颗粒渐变/条纹玻璃/神光，Apache-2.0，llms.txt全参数。玩法：滑杆调grain/fluted glass给页面加光
+- [blockcharts](https://medium.com/@boligolov/blockcharts-charts-you-snap-together-like-building-blocks-8b4b75d42745) — 59个积木块拼图表，JSON规格可由agent生成，带Claude skill，MIT。玩法：拼scale+bar+axis+tooltip成图
+- [ShaderPad](https://guibai.dev/a/7665780788496810038/en/) — 零登录GLSL playground，可嵌入MDX的React组件，中文作者。玩法：左写shader右实时3D预览
+- [compute.toys](https://atlas.justcallmebryan.com/sites/compute-toys) — WebGPU计算shader的Shadertoy，粒子/流体/路径追踪，43页画廊。玩法：写WGSL跑粒子模拟
+- [frapx fx-canvas](https://socket.dev/npm/package/@frapx/fx-canvas) — 11kB把GLSL放上生产站，处理离屏暂停/reduced-motion/SSR。玩法：playground调滑杆复制安装代码
+
+## 查新M新增（2026-12-27 GitHub+掘金登录遍历，新增10条，另10条已收录复核）
+- [huashu-design](https://github.com/alchaincyf/huashu-design) — 中文设计skill（Agent Skill与DESIGN.md）
+- [OpenUI](https://github.com/wandb/openui) — 生成式UI开源（AI界面组件）
+- [LottieFiles motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — 动效设计skill（动效库与词典）
+- [Onlook](https://github.com/onlook-dev/onlook) — 真React应用可视化编辑回写代码（设计工具）
+- [daisyUI](https://github.com/saadeghi/daisyui) — Tailwind语义组件+主题（UI组件库）
+- [Style Dictionary](https://github.com/style-dictionary/style-dictionary) — 设计令牌构建（设计规范）
+- [XboxYan](https://juejin.cn/user/2371505314993198) / [闲鱼FishUI](https://juejin.cn/post/7199508018374033445) — 中文跟踪与大厂设计系统（中文案例与跟踪名单）
+- [imber GSAP指南](https://juejin.cn/post/7457009872379179062)（交互式教程）/ [黄轶Element-UI揭秘](https://juejin.cn/post/6844903925632466951)（设计原理）
