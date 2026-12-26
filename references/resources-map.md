@@ -1,6 +1,6 @@
 # 资源地图（精选）
 
-全量 387 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 408 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
 ## 交互式教程（18 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
@@ -14,7 +14,7 @@
 - [Juxtopposed《最短UI/UX课程》](https://www.youtube.com/watch?v=wIuVvCuiJhU) — 7分钟讲完UI/UX核心，223万播放
 - [Interface Craft](https://interfacecraft.dev) — 界面精细度文章+playground
 
-## 动效库与词典（44 条）
+## 动效库与词典（36 条）
 - [Motion (Framer Motion)](https://motion.dev) — React默认级动画库，弹簧与布局动画
 - [GSAP](https://gsap.com) — 专业时间线编排，ScrollTrigger滚动叙事
 - [Easings.net](https://easings.net) — 30种缓动速查：曲线图+预览+代码
@@ -38,7 +38,7 @@
 - [Libraries.dev](https://libraries.dev) — UI库索引
 - [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
 
-## Agent Skill与DESIGN.md（55 条）
+## Agent Skill与DESIGN.md（53 条）
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
 - [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
 - [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
@@ -81,7 +81,7 @@
 - [Inclusive Components](https://inclusive-components.design) — 逐个组件讲无障碍做法
 - [User Interface Wiki](https://userinterface.wiki) — 交互与动效随笔
 
-## 设计工具（33 条）
+## 设计工具（32 条）
 - [Utopia Fluid Type Calculator](https://utopia.fyi/type/calculator/) — 流式字号clamp()生成器，告别断点跳变
 - [Realtime Colors](https://realtimecolors.com) — 五角色色实时铺到真实站点，导出CSS变量
 - [OKLCH Color Picker](https://oklch.com) — 感知均匀选色，调明暗不翻车，开源
@@ -135,6 +135,20 @@
 - [Observable Plot](https://observablehq.com/plot/) — 图形语法几行出探索图
 - [Apache ECharts](https://echarts.apache.org) — 中文仪表盘/大屏主力
 - [visx](https://github.com/airbnb/visx) — Airbnb React+D3原语
+
+## Agent视频制作（32 条）
+- [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) — HTML写时间线逐帧seek渲染MP4，自带agent skills，Apache-2.0
+- [Remotion](https://github.com/remotion-dev/remotion) — React代码化视频框架本体；4人以上公司需付费许可
+- [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — 124张镜头配方卡做电影级产品宣传片
+- [huashu-motion 花叔](https://github.com/alchaincyf/huashu-motion) — 一键商业级宣传片，agent作曲配乐，指着画面改
+- [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — 贴网址出发布片，一形不变形变+节拍音效
+- [OpenMontage](https://github.com/calesthio/OpenMontage) — agentic视频生产全流程编排
+- [video-use](https://github.com/browser-use/video-use) — 口播原片对话出成片，词级转写驱动剪辑
+- [Auto-Editor](https://github.com/wyattblue/auto-editor) — 自动剪静音死气，导出专业时间线
+- [WhisperX](https://github.com/m-bain/whisperX) — 词级时间戳字幕地基，可说话人分离
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice) — 中文配音/方言/零样本克隆，Apache-2.0
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 主题到成片的短视频组装流水线
+- [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) — Python写剪映草稿，agent排线人微调
 
 ## 查新新增精选（2026-12-27，新增96条）
 
