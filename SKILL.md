@@ -1,6 +1,6 @@
 ---
 name: frontend-design-lab
-description: "Frontend Design Lab（前端设计实验室）: 362 curated frontend design resources in 12 categories. Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library), generates executable prompts, and audits designs to remove the generic AI look. Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit. 前端设计实验室：整合 362 条前端设计资源（12 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库等），生成可直接执行的提示词，并按检查清单审查去 AI 味。当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。"
+description: "Frontend Design Lab（前端设计实验室）: 362 curated frontend design resources in 12 categories. Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library), generates executable prompts, and audits designs to remove the generic AI look. Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit. Also use Build Me mode when the user has no frontend experience, describes needs in plain language, or says "build me" / "帮我做个" / "不懂前端": interview in plain language first, translate into a professional spec, confirm, then route. 前端设计实验室：整合 362 条前端设计资源（12 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库等），生成可直接执行的提示词，并按检查清单审查去 AI 味。当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。用户没前端经验、说大白话，或主动说 Build Me / 帮我做个 / 不懂前端时，进入 Build Me 模式：先大白话访谈，翻译成专业规格确认后再路由。"
 ---
 
 # Frontend Design Lab
@@ -14,6 +14,7 @@ description: "Frontend Design Lab（前端设计实验室）: 362 curated fronte
 - 用户要一段发给 Agent（Codex/Claude Code/Cursor 等）的设计提示词
 - 用户嫌页面有 AI 味、太模板、不好看，要审查改进
 - 用户在选组件库/动效库/设计系统，纠结用哪个
+- **Build Me 模式**：用户没前端经验、说大白话（「想做个卖蛋糕的页面，看着高级点」），或主动说 Build Me / 帮我做个 / 不懂前端 → 先读 [references/build-me.md](references/build-me.md) 用大白话访谈，把需求翻译成专业规格、经用户确认后再走下方路由；用户说关掉或需求已明确时退出该模式，不一直开启
 
 ## 场景路由决策表 Scenario Routing（先路由，再选型）
 
@@ -21,6 +22,7 @@ description: "Frontend Design Lab（前端设计实验室）: 362 curated fronte
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
+| 没前端经验 / 说大白话 / Build Me / 帮我做个 / 不懂前端 | 先访谈，后路由 | [references/build-me.md](references/build-me.md) | 用户说不出术语时先大白话访谈（给谁看、想让人做什么、喜欢什么感觉），翻译成专业规格确认单，用户确认后再按下方场景路由选型 |
 | 落地页 Landing Page / 营销页 Marketing | 灵感案例、动效库与词典、UI组件库 | Refero、Mobbin 看真实产品；Magic UI / Aceternity / React Bits 点名炫酷组件；Motion 做入场动效 | 落地页拼第一印象与转化，真实产品参考防模板感，动效组件现成可用 |
 | 后台 Admin / 仪表盘 Dashboard / SaaS | UI组件库、设计规范 | shadcn/ui + Radix（React）；Ant Design（中文企业级）；Mantine（开箱全家桶） | 后台拼效率与一致性，成熟组件库地基稳、无障碍齐全，别手写弹窗下拉 |
 | AI 聊天 AI Chat / 生成式 UI Generative UI | AI界面组件、Agent Skill与DESIGN.md | assistant-ui / AI Elements（聊天 UI）；A2UI / json-render / OpenUI（生成式 UI 协议）；CopilotKit（应用内助手） | AI 界面有流式、工具调用、生成组件等专用问题，通用组件库解决不了 |

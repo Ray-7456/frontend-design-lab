@@ -28,6 +28,10 @@ Collecting resources is easy; knowing which one to pick is hard. This repo is no
 - Design audit checklist and hard rules (type scale, spacing, contrast, motion timing…)
 - Continuously updated: new resources are scouted, deduplicated, and filed by category
 
+### Build Me mode (no frontend experience needed)
+
+Don't know the terminology? Just say **"build me…"** in plain language — e.g. "build me a page to sell cakes, make it look premium". The agent switches to Build Me mode (`references/build-me.md`): it interviews you in plain language, one question at a time with options (who is it for? what should visitors do? what feeling — clean like Apple, lively, or luxurious?), then translates your answers into a professional spec (scenario, components, motion, color, parameters) for you to confirm before building. You never need to know the jargon. Say "turn it off" anytime, or it exits automatically once your needs are clear.
+
 ### Installation & Usage
 
 #### As an Agent Skill
@@ -91,6 +95,10 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 3. **选型** — 每类精选代表作（references/resources-map.md）+ 全量数据（data/resources.json），按技术栈与需求对号入座。
 4. **执行规范** — 术语词典、提示词模板、审查清单、硬规则数值，让界面不只是「能用」，而是优秀。
 
+## Build Me 模式（不懂前端也能用）
+
+说不出专业术语没关系，直接用大白话说 **「帮我做个……」**，比如「帮我做个卖蛋糕的页面，看着高级点」。Agent 会进入 Build Me 模式（references/build-me.md）：用大白话访谈你，一次一个问题、给选项不用打字（给谁看？想让人看完做什么？喜欢什么感觉，苹果那种干净、热闹活泼、还是高级奢华？），再把你的回答翻译成专业规格（场景、组件、动效、配色、参数）生成确认单，你点头才开工。全程不用懂术语；随时说「关掉」即可退出，需求明确后也会自动退出。
+
 ## 安装用法
 
 ### 作为 Agent Skill 使用
@@ -149,7 +157,8 @@ frontend-design-lab/
 │   ├── terms.md                # 术语词典（中英文+通俗解释+给 Agent 的说法）
 │   ├── resources-map.md        # 12 大类精选资源地图
 │   ├── prompt-templates.md     # 提示词模板
-│   └── checklist.md            # 设计审查清单
+│   ├── checklist.md            # 设计审查清单
+│   └── build-me.md             # Build Me 大白话访谈模式
 └── data/
     └── resources.json          # 全量 362 条结构化数据
 ```
