@@ -467,14 +467,21 @@
     "id": "hyperframes",
     "name": "hyperbrowserai/skills hyperframes",
     "url": "https://github.com/hyperbrowserai/skills/tree/main/hyperframes",
-    "category": "Agent Skill与DESIGN.md",
+    "category": "Agent视频制作",
     "tags": [
       "skill",
       "视频"
     ],
     "why_good": "HTML生成动效视频的技能",
-    "interactive": false,
-    "terms": [],
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "HTML-to-Video",
+        "term_zh": "HTML转视频",
+        "plain_explanation": "用网页代码写画面和时间线，渲染成MP4",
+        "agent_prompt": "用hyperframes skill把HTML页面做成10秒产品片，逐帧确定性渲染"
+      }
+    ],
     "update_source": "GitHub",
     "license": "",
     "verified_at": "2026-12-27",
@@ -6622,7 +6629,7 @@
     "id": "openmontage",
     "name": "OpenMontage",
     "url": "https://github.com/calesthio/OpenMontage",
-    "category": "Agent Skill与DESIGN.md",
+    "category": "Agent视频制作",
     "tags": [
       "视频生产",
       "agent",
@@ -6647,7 +6654,7 @@
     "id": "remotion-skills",
     "name": "Remotion Agent Skills",
     "url": "https://github.com/remotion-dev/skills",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "remotion",
       "视频",
@@ -6822,7 +6829,7 @@
     "id": "video-shotcraft",
     "name": "video-shotcraft",
     "url": "https://github.com/Vincentwei1021/video-shotcraft",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "宣传片",
       "remotion",
@@ -6922,7 +6929,7 @@
     "id": "anything2explainer",
     "name": "anything2explainer",
     "url": "https://github.com/Vincentwei1021/anything2explainer",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "讲解视频",
       "remotion",
@@ -6947,7 +6954,7 @@
     "id": "claude-animated-shorts",
     "name": "Claude Animated Shorts",
     "url": "https://github.com/mromidev/claude-animated-shorts",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "竖屏短片",
       "three.js",
@@ -7143,7 +7150,7 @@
     "id": "goldie",
     "name": "Goldie (kacperkapusciak，现software-mansion-labs)",
     "url": "https://github.com/software-mansion-labs/goldie",
-    "category": "设计工具",
+    "category": "Agent视频制作",
     "tags": [
       "App Store",
       "预览视频",
@@ -7175,7 +7182,7 @@
     "id": "product-launch-motion",
     "name": "product-launch-motion (AbubakrChan)",
     "url": "https://github.com/AbubakrChan/product-launch-motion",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "发布片",
       "宣传视频",
@@ -7207,7 +7214,7 @@
     "id": "huashu-motion",
     "name": "huashu-motion 花叔",
     "url": "https://github.com/alchaincyf/huashu-motion",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "宣传片",
       "中文",
@@ -7239,7 +7246,7 @@
     "id": "claude-motion-design",
     "name": "claude-motion-design (howseen-ai)",
     "url": "https://github.com/howseen-ai/claude-motion-design",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "宣传视频",
       "纯代码",
@@ -7271,7 +7278,7 @@
     "id": "motion-graphics-barty",
     "name": "motion-graphics (Barty-Bart)",
     "url": "https://github.com/Barty-Bart/motion-graphics",
-    "category": "动效库与词典",
+    "category": "Agent视频制作",
     "tags": [
       "视频剪辑",
       "B-roll",
@@ -7298,5 +7305,670 @@
     "license": "MIT",
     "verified_at": "2026-12-27",
     "source": "Leo帖10个宣传物料skill清单(2026-12-27查新)"
+  },
+  {
+    "id": "heygen-hyperframes",
+    "name": "HyperFrames (HeyGen)",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "category": "Agent视频制作",
+    "tags": [
+      "html-to-video",
+      "agent-skills",
+      "gsap",
+      "deterministic-render"
+    ],
+    "why_good": "纯HTML定义时间线，GSAP/CSS/Lottie/Three.js可寻址动画，无头Chrome逐帧seek+FFmpeg编码，自带agent skills，最贴合Agent写HTML出视频；需Node 22+与FFmpeg",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Seekable Animation",
+        "term_zh": "可寻址动画",
+        "plain_explanation": "动画能精确跳到任意一帧停住，而不是只能从头播放",
+        "agent_prompt": "用HyperFrames写index.html，GSAP动画注册为seekable timeline，确保逐帧seek画面确定"
+      },
+      {
+        "term_en": "Deterministic Rendering",
+        "term_zh": "确定性渲染",
+        "plain_explanation": "同一份代码每次渲染出的视频完全一致",
+        "agent_prompt": "渲染前检查无Date.now()/Math.random()等不确定来源，保证deterministic render"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "remotion",
+    "name": "Remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "category": "Agent视频制作",
+    "tags": [
+      "react",
+      "programmatic-video",
+      "composition",
+      "studio"
+    ],
+    "why_good": "用React组件写视频，useCurrentFrame()驱动每一帧，Studio预览/Player嵌入/Lambda云渲染生态最完整；注意4人以上公司需付费Company License",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Composition",
+        "term_zh": "合成（视频画布定义）",
+        "plain_explanation": "一条视频的宽高、帧率、总帧数和画面的总定义",
+        "agent_prompt": "新建1080x1920、30fps、150帧的Composition，画面随useCurrentFrame()变化"
+      },
+      {
+        "term_en": "Frame-driven Rendering",
+        "term_zh": "帧驱动渲染",
+        "plain_explanation": "画面完全由当前帧号算出来，不依赖真实播放时间",
+        "agent_prompt": "所有动画用interpolate(frame,...)计算，不用setTimeout或CSS animation"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Remotion License（非OSI；个人/≤3人公司免费，4人以上需付费）",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "motion-canvas",
+    "name": "Motion Canvas",
+    "url": "https://github.com/motion-canvas/motion-canvas",
+    "category": "Agent视频制作",
+    "tags": [
+      "typescript",
+      "explainer",
+      "vector-animation",
+      "voiceover-sync"
+    ],
+    "why_good": "TypeScript生成器函数写动画，yield*顺序执行像剧本，带实时预览编辑器，专为讲解类矢量动画与配音同步设计；发版节奏慢",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Generator Function Animation",
+        "term_zh": "生成器函数动画",
+        "plain_explanation": "用一步步yield的写法排动画顺序",
+        "agent_prompt": "用generator scene写讲解动画，每步yield*一个tween并与旁白时间点对齐"
+      },
+      {
+        "term_en": "Tween",
+        "term_zh": "补间动画",
+        "plain_explanation": "只给起点和终点，中间过渡帧自动算",
+        "agent_prompt": "给圆加0.6秒scale tween，缓动easeInOutCubic"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "revideo",
+    "name": "Revideo",
+    "url": "https://github.com/midrender/revideo",
+    "category": "Agent视频制作",
+    "tags": [
+      "typescript",
+      "headless-render",
+      "motion-canvas-fork"
+    ],
+    "why_good": "Motion Canvas的fork，改造成可嵌入产品的库：无头renderVideo() API、并行渲染、React Player预览，MIT无人数门槛；开源仓更新放缓",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Headless Rendering",
+        "term_zh": "无头渲染",
+        "plain_explanation": "不开浏览器窗口，在服务器后台直接算出视频",
+        "agent_prompt": "用renderVideo()在服务端批量生成视频，变量从JSON传入"
+      },
+      {
+        "term_en": "Dynamic Inputs",
+        "term_zh": "动态输入参数",
+        "plain_explanation": "同一模板换名字数字图片批量出不同视频",
+        "agent_prompt": "把标题头像数据做成variables，一份模板渲染100条个性化视频"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "manim-community",
+    "name": "Manim Community Edition (ManimCE)",
+    "url": "https://github.com/ManimCommunity/manim",
+    "category": "Agent视频制作",
+    "tags": [
+      "python",
+      "math-animation",
+      "explainer"
+    ],
+    "why_good": "3Blue1Brown风格数学/技术讲解动画事实标准，Python写场景渲染，适合公式推导与算法可视化；与3b1b原版ManimGL不兼容",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Scene",
+        "term_zh": "场景",
+        "plain_explanation": "一段动画的完整脚本单元，放物体和播放顺序",
+        "agent_prompt": "用ManimCE写Scene演示勾股定理面积变换，公式用MathTex"
+      },
+      {
+        "term_en": "Mobject",
+        "term_zh": "数学对象",
+        "plain_explanation": "画面里每个图形文字都是可变换对象",
+        "agent_prompt": "创建两个Mobject，用Transform把圆平滑变成方形"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "editly",
+    "name": "Editly",
+    "url": "https://github.com/mifi/editly",
+    "category": "Agent视频制作",
+    "tags": [
+      "declarative-editing",
+      "ffmpeg",
+      "json-spec"
+    ],
+    "why_good": "用JSON5规格声明式描述整条剪辑（片段/标题/转场/音乐/字幕），Node+FFmpeg渲染，Agent生成规格即可出片；发版不频繁",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Declarative Editing",
+        "term_zh": "声明式剪辑",
+        "plain_explanation": "只描述最终要什么样，不一步步操作时间线",
+        "agent_prompt": "生成Editly JSON5 spec：3张图各2秒、GL转场、音乐淡入淡出，渲染9:16 MP4"
+      },
+      {
+        "term_en": "Non-linear Editing (NLE)",
+        "term_zh": "非线性剪辑",
+        "plain_explanation": "素材可任意顺序拼接调整",
+        "agent_prompt": "把片段按脚本顺序非线性重排，中间插入标题卡"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "moviepy",
+    "name": "MoviePy",
+    "url": "https://github.com/Zulko/moviepy",
+    "category": "Agent视频制作",
+    "tags": [
+      "python",
+      "compositing",
+      "ffmpeg"
+    ],
+    "why_good": "Python代码剪辑经典库：裁剪拼接合成文字层特效，Agent写几行Python改视频；v2有破坏性API变更，长视频渲染慢",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Compositing",
+        "term_zh": "合成叠层",
+        "plain_explanation": "把视频文字图片像图层一样叠在一起",
+        "agent_prompt": "用CompositeVideoClip把字幕TextClip叠到视频底部带半透明背景"
+      },
+      {
+        "term_en": "Subclip",
+        "term_zh": "子片段截取",
+        "plain_explanation": "从长视频截出某几秒",
+        "agent_prompt": "用subclipped(10,25)截取片段拼接成集锦"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "auto-editor",
+    "name": "Auto-Editor",
+    "url": "https://github.com/wyattblue/auto-editor",
+    "category": "Agent视频制作",
+    "tags": [
+      "silence-removal",
+      "cli",
+      "agent-skills",
+      "timeline-export"
+    ],
+    "why_good": "一条命令按音量/运动自动剪掉静音死气，可导出Premiere/Resolve/Final Cut时间线，自带agent skills；pip版停更用官方二进制",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Silence Removal",
+        "term_zh": "静音剪除",
+        "plain_explanation": "自动删掉没说话的停顿让节奏变紧",
+        "agent_prompt": "用auto-editor以audio阈值剪除静音保留0.2秒margin，导出Resolve时间线"
+      },
+      {
+        "term_en": "Edit Decision List (EDL)",
+        "term_zh": "剪辑决策表",
+        "plain_explanation": "记录每一刀剪在哪的时间清单，可导入专业软件",
+        "agent_prompt": "不要直接渲染，导出EDL/时间线让我在Premiere微调"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Unlicense",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "mediabunny",
+    "name": "Mediabunny",
+    "url": "https://github.com/Vanilagy/mediabunny",
+    "category": "Agent视频制作",
+    "tags": [
+      "webcodecs",
+      "browser",
+      "typescript",
+      "muxer"
+    ],
+    "why_good": "纯TypeScript零依赖浏览器媒体工具箱，WebCodecs硬件编解码读写MP4/WebM/MOV/HLS，是网页视频编辑器/转码的现代底座，无需上传服务器",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "WebCodecs",
+        "term_zh": "浏览器编解码API",
+        "plain_explanation": "浏览器自带逐帧视频编解码，可硬件加速",
+        "agent_prompt": "用Mediabunny+WebCodecs在浏览器把WebM转MP4不上传服务器"
+      },
+      {
+        "term_en": "Muxer / Demuxer",
+        "term_zh": "封装器/解封装器",
+        "plain_explanation": "把音视频轨道打包进MP4盒子或拆出来",
+        "agent_prompt": "用demuxer读出音轨换BGM后重新mux成新MP4"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "ffmpeg-wasm",
+    "name": "ffmpeg.wasm",
+    "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+    "category": "Agent视频制作",
+    "tags": [
+      "webassembly",
+      "browser",
+      "transcoding",
+      "ffmpeg"
+    ],
+    "why_good": "FFmpeg的WebAssembly移植，浏览器内转码裁剪抽音频，零后端处理视频；需COOP/COEP跨源隔离，内存约2GB上限",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Transcoding",
+        "term_zh": "转码",
+        "plain_explanation": "把视频从一种格式编码换成另一种",
+        "agent_prompt": "用ffmpeg.wasm在浏览器把AVI转H.264 MP4并显示进度"
+      },
+      {
+        "term_en": "Cross-Origin Isolation",
+        "term_zh": "跨源隔离",
+        "plain_explanation": "浏览器安全模式，开启后才能用多线程共享内存",
+        "agent_prompt": "加COOP/COEP响应头启用cross-origin isolation"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT（包装层）；core含GPL组件商用分发须核查",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "moneyprinterturbo",
+    "name": "MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "category": "Agent视频制作",
+    "tags": [
+      "ai-short-video",
+      "pipeline",
+      "tts",
+      "subtitles"
+    ],
+    "why_good": "端到端AI短视频流水线：主题→脚本→素材匹配→TTS配音→字幕→BGM合成，有WebUI/CLI/API可被Agent驱动；素材音乐权利自理",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Assembly Pipeline",
+        "term_zh": "组装流水线",
+        "plain_explanation": "把脚本素材配音字幕按固定步骤自动拼成成片",
+        "agent_prompt": "调用API以主题生成9:16短视频，脚本素材先审再渲染"
+      },
+      {
+        "term_en": "Text-to-Speech (TTS)",
+        "term_zh": "文字转语音",
+        "plain_explanation": "把稿子自动念成配音",
+        "agent_prompt": "换自然TTS音色，字幕与配音逐句对齐"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT（仅代码；素材/字体另计）",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "ffmpeg-skill",
+    "name": "ffmpeg-skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "category": "Agent视频制作",
+    "tags": [
+      "agent-skill",
+      "mcp",
+      "ffmpeg"
+    ],
+    "why_good": "给编码Agent的FFmpeg技能包+MCP服务器：本地执行无云无Key，封装裁剪去静音字幕竖屏适配响度批量等工具，带probe→edit→verify自检",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "MCP (Model Context Protocol)",
+        "term_zh": "模型上下文协议",
+        "plain_explanation": "让Agent以标准方式调用外部工具的接口规范",
+        "agent_prompt": "通过ffmpeg-skill的MCP工具裁9:16烧字幕并验证输出可播放"
+      },
+      {
+        "term_en": "Loudness Normalization",
+        "term_zh": "响度标准化",
+        "plain_explanation": "把音量调到平台统一标准不忽大忽小",
+        "agent_prompt": "成片响度标准化到-14 LUFS再导出"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "video-use",
+    "name": "video-use (browser-use)",
+    "url": "https://github.com/browser-use/video-use",
+    "category": "Agent视频制作",
+    "tags": [
+      "agent-skill",
+      "AI剪辑",
+      "口播",
+      "字幕烧录"
+    ],
+    "why_good": "browser-use团队skill：原片进文件夹对话出final.mp4，去口头禅死气、调色、烧字幕、子agent生成动画叠加；LLM只读词级转写做切点决策；转写依赖ElevenLabs需自备key",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Word-level Timestamps",
+        "term_zh": "词级时间戳",
+        "plain_explanation": "每个词几点几秒说出口，剪辑精确切在词间",
+        "agent_prompt": "先拿词级时间戳转写，再按词边界定切点"
+      },
+      {
+        "term_en": "Edit Decision List (EDL)",
+        "term_zh": "剪辑决策表",
+        "plain_explanation": "从哪切到哪的清单，先确认再渲染",
+        "agent_prompt": "先出EDL给我确认，确认后渲染final.mp4并自检切点"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "whisperx",
+    "name": "WhisperX",
+    "url": "https://github.com/m-bain/whisperX",
+    "category": "Agent视频制作",
+    "tags": [
+      "字幕",
+      "ASR",
+      "词级对齐",
+      "说话人分离"
+    ],
+    "why_good": "faster-whisper加wav2vec2强制对齐，词级时间戳误差100ms内，逐词高亮字幕地基，可说话人分离；分离模型需HF token",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Forced Alignment",
+        "term_zh": "强制对齐",
+        "plain_explanation": "已知说了什么再逐词对准音频时间",
+        "agent_prompt": "用WhisperX强制对齐出词级时间戳做逐词高亮字幕"
+      },
+      {
+        "term_en": "Diarization",
+        "term_zh": "说话人分离",
+        "plain_explanation": "自动标注每句话是谁说的",
+        "agent_prompt": "开启diarization标注双人对话说话人"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "BSD-2-Clause（代码；模型另计）",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "faster-whisper",
+    "name": "faster-whisper",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "category": "Agent视频制作",
+    "tags": [
+      "字幕",
+      "ASR",
+      "本地转写"
+    ],
+    "why_good": "Whisper的CTranslate2重实现，同精度快约4倍省显存支持int8量化，本地转写默认选型无API费素材不出本机",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "ASR (Automatic Speech Recognition)",
+        "term_zh": "自动语音识别",
+        "plain_explanation": "把人声转成文字的技术统称",
+        "agent_prompt": "用faster-whisper本地转写出带时间戳字幕"
+      },
+      {
+        "term_en": "Quantization",
+        "term_zh": "量化",
+        "plain_explanation": "把模型数字压小换速度显存精度略损",
+        "agent_prompt": "用int8量化模型转写长视频"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "auto-captions-skill",
+    "name": "Auto Captions Skill",
+    "url": "https://github.com/social-media-skills/auto-captions-skill",
+    "category": "Agent视频制作",
+    "tags": [
+      "agent-skill",
+      "字幕烧录",
+      "SRT",
+      "竖屏"
+    ],
+    "why_good": "现成字幕skill：本地词级转写→agent校对→8种字幕样式烧录→SRT/VTT→翻译与多画幅裁剪，无水印无按分钟收费；仓库较新",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Burn-in Captions",
+        "term_zh": "烧录字幕",
+        "plain_explanation": "字幕直接印进画面关不掉但最醒目",
+        "agent_prompt": "烧录逐词高亮字幕，样式选创作者风"
+      },
+      {
+        "term_en": "SRT / VTT",
+        "term_zh": "字幕文件格式",
+        "plain_explanation": "带时间轴的字幕文件，平台可开关可翻译",
+        "agent_prompt": "同时导出SRT和VTT供平台上传"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "edge-tts",
+    "name": "edge-tts",
+    "url": "https://github.com/rany2/edge-tts",
+    "category": "Agent视频制作",
+    "tags": [
+      "TTS",
+      "配音",
+      "中文语音",
+      "SRT同步"
+    ],
+    "why_good": "一行命令调用Edge在线神经语音，中文自然免费无key同步输出SRT；走未公开接口商用有ToS灰色风险，正式产品换Azure或本地TTS",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Text-to-Speech (TTS)",
+        "term_zh": "文本转语音",
+        "plain_explanation": "把文案读成配音",
+        "agent_prompt": "用edge-tts中文音色生成旁白并同步SRT"
+      },
+      {
+        "term_en": "Neural Voice",
+        "term_zh": "神经语音",
+        "plain_explanation": "深度学习合成接近真人语调的音色",
+        "agent_prompt": "选神经语音音色，语速-10%更稳重"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "LGPL-3.0（语音服务受微软条款约束）",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "kokoro-tts",
+    "name": "Kokoro-82M",
+    "url": "https://github.com/hexgrad/kokoro",
+    "category": "Agent视频制作",
+    "tags": [
+      "TTS",
+      "本地配音",
+      "开放权重"
+    ],
+    "why_good": "82M小模型Apache权重本地CPU可跑，英文旁白同体积口碑最好，许可干净；中文弱于CosyVoice",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Open-weight",
+        "term_zh": "开放权重",
+        "plain_explanation": "模型参数可下载自部署",
+        "agent_prompt": "本地部署Kokoro生成英文旁白"
+      },
+      {
+        "term_en": "G2P (Grapheme-to-Phoneme)",
+        "term_zh": "字素转音素",
+        "plain_explanation": "先把文字转发音符号再合成",
+        "agent_prompt": "检查多音词G2P结果再合成"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "cosyvoice",
+    "name": "CosyVoice",
+    "url": "https://github.com/QwenAudio/CosyVoice",
+    "category": "Agent视频制作",
+    "tags": [
+      "TTS",
+      "中文配音",
+      "声音克隆",
+      "方言"
+    ],
+    "why_good": "阿里通义语音：多语言+18种以上中文方言、零样本克隆、指令控制情绪语速、流式合成，代码权重Apache，中文宣传片配音首选；克隆真人需授权",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Zero-shot Cloning",
+        "term_zh": "零样本克隆",
+        "plain_explanation": "给几秒参考音频就能用那个声音读新文案",
+        "agent_prompt": "用参考音频零样本克隆旁白音色读脚本"
+      },
+      {
+        "term_en": "Streaming TTS",
+        "term_zh": "流式合成",
+        "plain_explanation": "边生成边播放首句延迟低",
+        "agent_prompt": "流式合成边生成边预览"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "fish-speech",
+    "name": "Fish Speech",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "category": "Agent视频制作",
+    "tags": [
+      "TTS",
+      "声音克隆",
+      "多角色",
+      "情感标签"
+    ],
+    "why_good": "多语言自然度与零样本克隆头部方案，多角色长文本局部编辑；许可多次变更，年收入50万美元以下才免费商用，S2-Pro权重非商用",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Emotion Tags",
+        "term_zh": "情感标签",
+        "plain_explanation": "文案里插入标记控制语气",
+        "agent_prompt": "在脚本加[whisper]等情感标签控制语气"
+      },
+      {
+        "term_en": "MoE (Mixture of Experts)",
+        "term_zh": "混合专家",
+        "plain_explanation": "大模型只激活一小部分参数干活",
+        "agent_prompt": "了解MoE推理成本再选部署方式"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Fish Audio Community License（S2-Pro为Research License）",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "pyjianyingdraft",
+    "name": "pyJianYingDraft",
+    "url": "https://github.com/GuanYixuan/pyJianYingDraft",
+    "category": "Agent视频制作",
+    "tags": [
+      "剪映",
+      "CapCut",
+      "草稿生成",
+      "批量混剪"
+    ],
+    "why_good": "Python直接写剪映草稿工程（素材轨道转场特效花字字幕），agent排时间线人打开剪映微调导出；自动导出依赖旧版剪映且仅Windows",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Draft Project",
+        "term_zh": "草稿工程",
+        "plain_explanation": "剪辑软件工程文件含时间线未渲染",
+        "agent_prompt": "生成剪映草稿工程我打开微调导出"
+      },
+      {
+        "term_en": "Mashup Editing",
+        "term_zh": "混剪",
+        "plain_explanation": "同一模板批量换素材量产短视频",
+        "agent_prompt": "用模板批量混剪20条换素材版本"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "2026-12-27 Agent视频制作分类查新"
   }
 ]
