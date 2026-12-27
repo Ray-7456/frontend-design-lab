@@ -1,8 +1,8 @@
 # 资源地图（精选）
 
-全量 408 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 425 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
-## 交互式教程（18 条）
+## 交互式教程（19 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
 - [Josh W. Comeau 博客](https://www.joshwcomeau.com/) — 交互式CSS/动效/阴影文章，滑杆沙盒，概念靠摸出来
 - [Rauno Freiberg Craft](https://rauno.me/craft) — 交互设计随笔+可玩原型画廊，拆解好手感
@@ -14,7 +14,7 @@
 - [Juxtopposed《最短UI/UX课程》](https://www.youtube.com/watch?v=wIuVvCuiJhU) — 7分钟讲完UI/UX核心，223万播放
 - [Interface Craft](https://interfacecraft.dev) — 界面精细度文章+playground
 
-## 动效库与词典（36 条）
+## 动效库与词典（37 条）
 - [Motion (Framer Motion)](https://motion.dev) — React默认级动画库，弹簧与布局动画
 - [GSAP](https://gsap.com) — 专业时间线编排，ScrollTrigger滚动叙事
 - [Easings.net](https://easings.net) — 30种缓动速查：曲线图+预览+代码
@@ -26,7 +26,7 @@
 - [Rive](https://rive.app) — 状态机交互图形，动画会自己变状态
 - [cubic-bezier.com](https://cubic-bezier.com) — 拖控制点捏缓动曲线，双曲线赛跑对比
 
-## UI组件库（59 条）
+## UI组件库（61 条）
 - [shadcn/ui](https://ui.shadcn.com) — copy-in组件源码归自己，品味克制
 - [Radix UI](https://www.radix-ui.com) — Headless原语，焦点管理与ARIA做满
 - [Magic UI](https://magicui.design) — 150+精致小动效组件，shadcn动画搭档
@@ -38,7 +38,7 @@
 - [Libraries.dev](https://libraries.dev) — UI库索引
 - [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
 
-## Agent Skill与DESIGN.md（53 条）
+## Agent Skill与DESIGN.md（55 条）
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
 - [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
 - [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
@@ -46,7 +46,7 @@
 - [aiforui.dev/skills](https://aiforui.dev/skills) — Emil动效skill合集
 - [emilkowalski/skills review-animations](https://github.com/emilkowalski/skills/tree/main/skills/review-animations) — 让Agent自检动效的技能
 
-## 设计规范（16 条）
+## 设计规范（18 条）
 - [Material 3 Motion规范](https://m3.material.io/styles/motion/easing-and-duration) — 缓动与时长token表，面积越大时长越长
 - [Material Design 3](https://m3.material.io/get-started) — 动态取色、色彩角色、令牌体系完整
 - [Fluent 2](https://fluent2.microsoft.design/) — 微软跨端设计系统
@@ -57,7 +57,7 @@
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines) — 44pt触控、Dynamic Type、安全区，硬数字多
 - [Linear设计博客](https://linear.app/now/behind-the-latest-design-refresh) — 安静界面：不抢未挣得的注意力
 
-## 灵感案例（29 条）
+## 灵感案例（30 条）
 - [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678250717616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
 - [Minimal Gallery](https://minimal.gallery) — 只收极简站，学什么该删，治AI堆砌
 - [SaaSPO](https://saaspo.com) — SaaS落地页灵感库
@@ -69,7 +69,7 @@
 - [Refero](https://refero.design) — 真实产品界面百科，有MCP让AI直接查
 - [Page Flows（含原Screenlane）](https://pageflows.com) — 真实用户流程录屏+注释，付费
 
-## 设计原理（18 条）
+## 设计原理（19 条）
 - [Checklist Design](https://www.checklist.design/) — 100+设计检查清单，可复制Markdown，已有开源Agent skill
 - [Web Typography](https://book.webtypography.net/) — 印刷排版翻译成响应式CSS，垂直韵律与字号阶梯
 - [W3C《中文排版需求》](https://w3c.github.io/clreq/zh/) — 中文排版权威：标点禁则、中西混排间距
@@ -81,7 +81,7 @@
 - [Inclusive Components](https://inclusive-components.design) — 逐个组件讲无障碍做法
 - [User Interface Wiki](https://userinterface.wiki) — 交互与动效随笔
 
-## 设计工具（32 条）
+## 设计工具（33 条）
 - [Utopia Fluid Type Calculator](https://utopia.fyi/type/calculator/) — 流式字号clamp()生成器，告别断点跳变
 - [Realtime Colors](https://realtimecolors.com) — 五角色色实时铺到真实站点，导出CSS变量
 - [OKLCH Color Picker](https://oklch.com) — 感知均匀选色，调明暗不翻车，开源
@@ -93,7 +93,7 @@
 - [Squoosh](https://squoosh.app) — 本地图片压缩转WebP/AVIF，对比滑杆
 - [SVGOMG](https://jakearchibald.github.io/svgomg) — SVGO可视化，给SVG图标做减法
 
-## AI界面组件（13 条）
+## AI界面组件（15 条）
 - [Vercel AI Elements](https://ai-sdk.dev/elements) — Prompt Input/Reasoning/Sources/Tool全套AI零件
 - [assistant-ui](https://www.assistant-ui.com) — 聊天运行时：thread/stream/tools/branching
 - [Ant Design X](https://ant-design-x.antgroup.com/components/introduce) — antd家族AI对话组件，RICH范式
@@ -101,7 +101,7 @@
 - [Beautiful UI](https://www.beautifului.dev/) — AI界面21原语：thinking trace/streaming/approval card
 - [Banani](https://banani.co) — AI生成UI
 
-## 素材与字体（22 条）
+## 素材与字体（24 条）
 - [Google Fonts](https://fonts.google.com) — 开源字体库，可变字体预览试穿
 - [Fontshare](https://fontshare.com) — ITF免费商用展示字体
 - [V-Fonts / Axis-Praxis](https://v-fonts.com) — 可变字体轴playground，拖轴看字形变
@@ -113,7 +113,7 @@
 - [元子字体选择册](https://www.yuanzi.online/writing/yuanzi-font-atlas/) — 先选语气再选字体，一键复制给Codex
 - [iconfont阿里巴巴矢量图标库](https://www.iconfont.cn) — 国内图标事实标准，商用授权逐个确认
 
-## 中文案例与跟踪名单（59 条）
+## 中文案例与跟踪名单（60 条）
 - [MocLab《拆解8套开源UI Skill》](https://www.moclab.top/posts/tool/ui-skills-de-ai-guide/) — 中文横评+Before/After+换名测试判断AI味
 - [Chilun UI 齿轮组件库](https://ui.chilunlab.com) — 实时交互资产+复制AI提示词+CLI/MCP，仓库github.com/chilunlab/chilun-ui
 - [BeiYu北煜《网页动效与AI前端实战》](https://juejin.cn/column/7716747648962691110) — 100+动效名称+物理参数+原生实现+可复制提示词，与本项目同构
@@ -125,7 +125,7 @@
 - [Figma.cool](https://figma.cool) — Figma中文社区与插件合集
 - [Design Skill Lab Catalogue中文分区](https://caocong1.github.io/design-skill-lab/catalog/?domain=general&section=zh-communities) — 中文社区目录标Agent可读性，有llms.txt/catalog.json
 
-## 3D与可视化（21 条）
+## 3D与可视化（22 条）
 - [Three.js](https://threejs.org) — Web 3D事实标准，200+官方examples
 - [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) — React声明式写Three，配drei
 - [Three.js Journey](https://threejs-journey.com/) — Bruno Simon付费课116小时
