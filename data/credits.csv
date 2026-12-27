@@ -407,3 +407,20 @@ kokoro-tts,Kokoro-82M,Agent视频制作,https://github.com/hexgrad/kokoro,资源
 cosyvoice,CosyVoice,Agent视频制作,https://github.com/QwenAudio/CosyVoice,资源索引,,原链接,Organization,QwenAudio,QwenAudio,https://github.com/QwenAudio,https://github.com/QwenAudio/CosyVoice,Apache-2.0
 fish-speech,Fish Speech,Agent视频制作,https://github.com/fishaudio/fish-speech,资源索引,,原链接,Organization,fishaudio,Fish Audio,https://github.com/fishaudio,https://github.com/fishaudio/fish-speech,
 pyjianyingdraft,pyJianYingDraft,Agent视频制作,https://github.com/GuanYixuan/pyJianYingDraft,资源索引,,原链接,User,GuanYixuan,Gary318,https://github.com/GuanYixuan,https://github.com/GuanYixuan/pyJianYingDraft,Apache-2.0
+uispace,uispace,UI组件库,https://uispace.dev/installation/#cli,资源索引,,,,,,,,
+liquid-glass-ui-bilalgursen,Liquid Glass UI (bilalgursen),UI组件库,https://github.com/bilalgursen/liquid-glass,资源索引,,原链接,User,bilalgursen,Bilal Abdullah Gürşen,https://github.com/bilalgursen,https://github.com/bilalgursen/liquid-glass,MIT
+openui-thesys,OpenUI（Thesys）,AI界面组件,https://github.com/thesysdev/openui,资源索引,,原链接,Organization,thesysdev,Thesys,https://github.com/thesysdev,https://github.com/thesysdev/openui,MIT
+open-intelligent-ui-wzc,open-intelligent-ui（wzc520pyfm）,AI界面组件,https://github.com/wzc520pyfm/open-intelligent-ui,资源索引,,原链接,User,wzc520pyfm,wzc520pyfm,https://github.com/wzc520pyfm,https://github.com/wzc520pyfm/open-intelligent-ui,MIT
+animation-handbook,Animation Handbook,交互式教程,https://matinmonshizadeh.github.io/animation-handbook/,资源索引,,,,,,,,
+uuxui-field-guide,U/UX/UI — Interactive UX & UI Design Field Guide,设计原理,https://uuxui.com/,资源索引,,,,,,,,
+motion-anything,motion-anything（nexu-io）,动效库与词典,https://github.com/nexu-io/motion-anything,资源索引,,原链接,Organization,nexu-io,OpenDesign,https://github.com/nexu-io,https://github.com/nexu-io/motion-anything,Apache-2.0
+kombai-gallery,Kombai Gallery,灵感案例,https://kombai.com/gallery/web/,资源索引,,,,,,,,
+open-pencil,OpenPencil（open-pencil）,设计工具,https://github.com/open-pencil/open-pencil,资源索引,,原链接,Organization,open-pencil,OpenPencil,https://github.com/open-pencil,https://github.com/open-pencil/open-pencil,MIT
+material-2026-wrapped,Material 2026 Wrapped（M3 Expressive更新）,设计规范,https://m3.material.io/blog/2026-wrapped,资源索引,,,,,,,,
+css-random-function,CSS random() 函数,设计规范,https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random,资源索引,,,,,,,,
+unslop,heydamir/unslop,Agent Skill与DESIGN.md,https://github.com/heydamir/unslop,资源索引,,原链接,User,heydamir,Damir Sokolovsky,https://github.com/heydamir,https://github.com/heydamir/unslop,CC-BY-4.0
+vercel-labs-agent-skills,vercel-labs/agent-skills,Agent Skill与DESIGN.md,https://github.com/vercel-labs/agent-skills,资源索引,,原链接,Organization,vercel-labs,Vercel Labs,https://github.com/vercel-labs,https://github.com/vercel-labs/agent-skills,
+babylon-js-webgpu,Babylon.js（WebGPU支持）,3D与可视化,https://doc.babylonjs.com/setup/support/webGPU,资源索引,,,,,,,,
+allo-font,Allo（joshpuckett/allo）,素材与字体,https://github.com/joshpuckett/allo,资源索引,,原链接,User,joshpuckett,Josh Puckett,https://github.com/joshpuckett,https://github.com/joshpuckett/allo,OFL-1.1
+xuanhe-shoujin,宣和瘦金 Xuanhe Shoujin（gradetwo/shoujin）,素材与字体,https://github.com/gradetwo/shoujin,资源索引,,原链接,User,gradetwo,gradetwo,https://github.com/gradetwo,https://github.com/gradetwo/shoujin,
+yunzhi-modern-css-motion,云署《现代CSS原生动效——滚动驱动、View Transitions与物理缓动》,中文案例与跟踪名单,https://it.yunzhi.dev/articles/ui-modern-css-motion,资源索引,,,,,,,,

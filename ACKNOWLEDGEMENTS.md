@@ -1,6 +1,6 @@
 # 致谢 · Acknowledgements
 
-感谢把设计经验、代码和案例公开分享的作者、团队与社区。下表列出具体借鉴，完整的 [408 条来源明细](data/credits.csv) 按 [资源库](data/resources.json) 的 ID 对应，便于追溯和更正。
+感谢把设计经验、代码和案例公开分享的作者、团队与社区。下表列出具体借鉴，完整的 [425 条来源明细](data/credits.csv) 按 [资源库](data/resources.json) 的 ID 对应，便于追溯和更正。
 
 Thank you to the authors, maintainers and communities behind these resources. The [source ledger](data/credits.csv) maps every catalog ID to its source. Repository owners, credited authors and accounts we follow are listed separately. Inclusion does not imply code reuse, endorsement or permission to redistribute.
 
@@ -22,7 +22,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 
 ## 仓库与维护账号 · GitHub repositories
 
-截至 2026-12-27，210 条资源关联到 208 个不同仓库，涉及 92 个用户账号和 97 个组织账号。按仓库所有者去重，用户账号数不能代表实际作者人数。同一仓库可能对应多条资源。
+截至 2026-12-27，219 条资源关联到 217 个不同仓库，涉及 97 个用户账号和 99 个组织账号。按仓库所有者去重，用户账号数不能代表实际作者人数。同一仓库可能对应多条资源。
 
 明细区分资源本身的 GitHub 链接和补充关联的代码仓库。显示名取自公开资料，可能是别名。许可证标识来自 GitHub 仓库元数据，仅适用于相应仓库，具体使用范围请查阅原始条款。未核实的署名与许可在明细中留空。
 
@@ -45,6 +45,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@Barty-Bart](https://github.com/Barty-Bart) | Bart | [motion-graphics](https://github.com/Barty-Bart/motion-graphics) 见原仓库 |
 | [@barvian](https://github.com/barvian) | Max Barvian | [number-flow](https://github.com/barvian/number-flow) MIT |
 | [@benjitaylor](https://github.com/benjitaylor) | Benji Taylor | [skills](https://github.com/benjitaylor/skills) 见原仓库 |
+| [@bilalgursen](https://github.com/bilalgursen) | Bilal Abdullah Gürşen | [liquid-glass](https://github.com/bilalgursen/liquid-glass) MIT |
 | [@br9704](https://github.com/br9704) | Bruno Jaamaa | [frontenddesignbasics](https://github.com/br9704/frontenddesignbasics) 见原仓库 |
 | [@cabralorenzo](https://github.com/cabralorenzo) | Lorenzo Cabra | [bencho](https://github.com/cabralorenzo/bencho) 见原仓库 |
 | [@caocong1](https://github.com/caocong1) | — | [design-skill-lab](https://github.com/caocong1/design-skill-lab) MIT |
@@ -60,10 +61,12 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@emilkowalski](https://github.com/emilkowalski) | Emil Kowalski | [skills](https://github.com/emilkowalski/skills) MIT, [sonner](https://github.com/emilkowalski/sonner) MIT |
 | [@finfin](https://github.com/finfin) | Fin Chen | [awesome-frontend-skills](https://github.com/finfin/awesome-frontend-skills) 见原仓库 |
 | [@flohoeller](https://github.com/flohoeller) | Flo | [affectui](https://github.com/flohoeller/affectui) MIT |
+| [@gradetwo](https://github.com/gradetwo) | gradetwo | [shoujin](https://github.com/gradetwo/shoujin) 见原仓库 |
 | [@GuanYixuan](https://github.com/GuanYixuan) | Gary318 | [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) Apache-2.0 |
 | [@harry0703](https://github.com/harry0703) | Harry | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) MIT |
 | [@henriquegpb](https://github.com/henriquegpb) | Henrique Barone | [microkit](https://github.com/henriquegpb/microkit) MIT |
 | [@hexgrad](https://github.com/hexgrad) | — | [kokoro](https://github.com/hexgrad/kokoro) Apache-2.0 |
+| [@heydamir](https://github.com/heydamir) | Damir Sokolovsky | [unslop](https://github.com/heydamir/unslop) CC-BY-4.0 |
 | [@hugeicons](https://github.com/hugeicons) | Hugeicons | [hugeicons-react](https://github.com/hugeicons/hugeicons-react) MIT |
 | [@ibelick](https://github.com/ibelick) | Julien Thibeaut | [ui-skills](https://github.com/ibelick/ui-skills) MIT, [prompt-kit](https://github.com/ibelick/prompt-kit) MIT, [motion-primitives](https://github.com/ibelick/motion-primitives) MIT, [skills](https://github.com/ibelick/skills) MIT |
 | [@imskyleen](https://github.com/imskyleen) | Elliot Sutton | [animate-ui](https://github.com/imskyleen/animate-ui) 见原仓库 |
@@ -71,6 +74,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@jakearchibald](https://github.com/jakearchibald) | Jake Archibald | [svgomg](https://github.com/jakearchibald/svgomg) MIT |
 | [@Jakubantalik](https://github.com/Jakubantalik) | Jakub Antalik | [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev) MIT, [transitions.dev](https://github.com/Jakubantalik/transitions.dev) 见原仓库 |
 | [@jakubkrehel](https://github.com/jakubkrehel) | Jakub Krehel | [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) MIT |
+| [@joshpuckett](https://github.com/joshpuckett) | Josh Puckett | [allo](https://github.com/joshpuckett/allo) OFL-1.1 |
 | [@juliangarnier](https://github.com/juliangarnier) | Julian Garnier | [anime](https://github.com/juliangarnier/anime) MIT |
 | [@juxtopposed](https://github.com/juxtopposed) | Juxtopposed | [realtimecolors](https://github.com/juxtopposed/realtimecolors) 见原仓库 |
 | [@kaankiziltug](https://github.com/kaankiziltug) | Kaan Kızıltuğ | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) MIT |
@@ -121,6 +125,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@wheresryan22](https://github.com/wheresryan22) | Ryan | [anatomy](https://github.com/wheresryan22/anatomy) MIT |
 | [@wilwaldon](https://github.com/wilwaldon) | Wil Waldon | [Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) 见原仓库 |
 | [@WyattBlue](https://github.com/WyattBlue) | WyattBlue | [auto-editor](https://github.com/WyattBlue/auto-editor) Unlicense |
+| [@wzc520pyfm](https://github.com/wzc520pyfm) | wzc520pyfm | [open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) MIT |
 | [@Zulko](https://github.com/Zulko) | — | [moviepy](https://github.com/Zulko/moviepy) MIT |
 
 ### 组织账号 · Organizations
@@ -129,8 +134,8 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | --- | --- | --- |
 | [@a11yproject](https://github.com/a11yproject) | The A11Y Project | [a11yproject.com](https://github.com/a11yproject/a11yproject.com) Apache-2.0 |
 | [@a2ui-project](https://github.com/a2ui-project) | A2UI | [a2ui](https://github.com/a2ui-project/a2ui) Apache-2.0 |
-| [@adobe](https://github.com/adobe) | Adobe, Inc. | [spectrum-css](https://github.com/adobe/spectrum-css) Apache-2.0 |
 | [@adobe-fonts](https://github.com/adobe-fonts) | Adobe Fonts | [source-han-sans](https://github.com/adobe-fonts/source-han-sans) 见原仓库 |
+| [@adobe](https://github.com/adobe) | Adobe, Inc. | [spectrum-css](https://github.com/adobe/spectrum-css) Apache-2.0 |
 | [@airbnb](https://github.com/airbnb) | Airbnb | [visx](https://github.com/airbnb/visx) MIT |
 | [@alphagov](https://github.com/alphagov) | Government Digital Service | [govuk-design-system](https://github.com/alphagov/govuk-design-system) MIT |
 | [@ant-design](https://github.com/ant-design) | Ant Design Team | [ant-design](https://github.com/ant-design/ant-design) MIT, [x](https://github.com/ant-design/x) MIT |
@@ -163,8 +168,8 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@ffmpegwasm](https://github.com/ffmpegwasm) | ffmpeg.wasm | [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) MIT |
 | [@fishaudio](https://github.com/fishaudio) | Fish Audio | [fish-speech](https://github.com/fishaudio/fish-speech) 见原仓库 |
 | [@gamedev-skills](https://github.com/gamedev-skills) | gamedev-skills | [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) Apache-2.0 |
-| [@google](https://github.com/google) | Google | [fonts](https://github.com/google/fonts) 见原仓库 |
 | [@google-labs-code](https://github.com/google-labs-code) | Google Labs Code | [stitch-skills](https://github.com/google-labs-code/stitch-skills) Apache-2.0, [design.md](https://github.com/google-labs-code/design.md) Apache-2.0 |
+| [@google](https://github.com/google) | Google | [fonts](https://github.com/google/fonts) 见原仓库 |
 | [@GoogleChrome](https://github.com/GoogleChrome) | GoogleChrome | [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) Apache-2.0 |
 | [@GoogleChromeLabs](https://github.com/GoogleChromeLabs) | GoogleChromeLabs | [squoosh](https://github.com/GoogleChromeLabs/squoosh) Apache-2.0 |
 | [@greensock](https://github.com/greensock) | GreenSock | [GSAP](https://github.com/greensock/GSAP) 见原仓库 |
@@ -187,10 +192,11 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@motiondivision](https://github.com/motiondivision) | Motion | [motion](https://github.com/motiondivision/motion) MIT |
 | [@mui](https://github.com/mui) | MUI | [base-ui](https://github.com/mui/base-ui) MIT |
 | [@nextlevelbuilder](https://github.com/nextlevelbuilder) | Next Level Builder | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) MIT |
-| [@nexu-io](https://github.com/nexu-io) | OpenDesign | [open-design](https://github.com/nexu-io/open-design) Apache-2.0 |
+| [@nexu-io](https://github.com/nexu-io) | OpenDesign | [open-design](https://github.com/nexu-io/open-design) Apache-2.0, [motion-anything](https://github.com/nexu-io/motion-anything) Apache-2.0 |
 | [@nuxt](https://github.com/nuxt) | Nuxt | [ui](https://github.com/nuxt/ui) MIT |
 | [@observablehq](https://github.com/observablehq) | Observable | [plot](https://github.com/observablehq/plot) ISC |
 | [@onlook-dev](https://github.com/onlook-dev) | Onlook | [onlook](https://github.com/onlook-dev/onlook) Apache-2.0 |
+| [@open-pencil](https://github.com/open-pencil) | OpenPencil | [open-pencil](https://github.com/open-pencil/open-pencil) MIT |
 | [@OpenMontageInc](https://github.com/OpenMontageInc) | OpenMontage | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) AGPL-3.0 |
 | [@paper-design](https://github.com/paper-design) | paper design | [shaders](https://github.com/paper-design/shaders) Apache-2.0 |
 | [@patch-gg](https://github.com/patch-gg) | patch | [pixelfx](https://github.com/patch-gg/pixelfx) MIT |
@@ -214,13 +220,14 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@tailwindlabs](https://github.com/tailwindlabs) | Tailwind Labs | [tailwindcss](https://github.com/tailwindlabs/tailwindcss) MIT, [headlessui](https://github.com/tailwindlabs/headlessui) MIT |
 | [@Tencent](https://github.com/Tencent) | Tencent | [tdesign](https://github.com/Tencent/tdesign) MIT |
 | [@theatre-js](https://github.com/theatre-js) | Theatre.js | [theatre](https://github.com/theatre-js/theatre) Apache-2.0 |
+| [@thesysdev](https://github.com/thesysdev) | Thesys | [openui](https://github.com/thesysdev/openui) MIT |
 | [@tusen-ai](https://github.com/tusen-ai) | tusen-ai | [naive-ui](https://github.com/tusen-ai/naive-ui) MIT |
 | [@ui-layouts](https://github.com/ui-layouts) | ui-layouts | [uilayouts](https://github.com/ui-layouts/uilayouts) MIT |
 | [@uiverse-io](https://github.com/uiverse-io) | Uiverse.io | [galaxy](https://github.com/uiverse-io/galaxy) MIT |
 | [@uizze](https://github.com/uizze) | Uizze | [uizze](https://github.com/uizze/uizze) MIT |
 | [@unovue](https://github.com/unovue) | unovue | [inspira-ui](https://github.com/unovue/inspira-ui) MIT |
+| [@vercel-labs](https://github.com/vercel-labs) | Vercel Labs | [ui](https://github.com/vercel-labs/ui) Apache-2.0, [json-render](https://github.com/vercel-labs/json-render) Apache-2.0, [agent-skills](https://github.com/vercel-labs/agent-skills) 见原仓库 |
 | [@vercel](https://github.com/vercel) | Vercel | [ai-elements](https://github.com/vercel/ai-elements) 见原仓库 |
-| [@vercel-labs](https://github.com/vercel-labs) | Vercel Labs | [ui](https://github.com/vercel-labs/ui) Apache-2.0, [json-render](https://github.com/vercel-labs/json-render) Apache-2.0 |
 | [@VoltAgent](https://github.com/VoltAgent) | VoltAgent | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) MIT |
 | [@w3c](https://github.com/w3c) | World Wide Web Consortium | [clreq](https://github.com/w3c/clreq) 见原仓库 |
 | [@wandb](https://github.com/wandb) | Weights &amp; Biases | [openui](https://github.com/wandb/openui) Apache-2.0 |

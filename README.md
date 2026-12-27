@@ -1,10 +1,26 @@
 # Frontend Design Lab（前端设计实验室）
 
-[English](#english) · [中文](#中文)
+**从一句需求到能落地的界面。** · **Go from a rough brief to a working interface.**
+
+[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.1.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
+
+| ① 先选方向 · Choose a direction | ② 再看首屏 · See the result |
+| --- | --- |
+| ![同一家蛋糕店的三种风格](docs/directions-ZH.png) | ![酒红色蛋糕店商品预订页](docs/shop-ZH.png) |
+
+[观看 40 秒双语演示 / Watch the bilingual demo](https://github.com/Ray-7456/agent-launch-film#中文) · 案例由 Agent Launch Film 编排，图片另行生成。The demo uses scripted motion and separately generated photography.
 
 <a id="english"></a>
 
 ## English
+
+**Try it in WorkBuddy.** Open Skills → SkillHub, search for `frontend-design-lab` and install. Start a task with the following prompt.
+
+> Build a mobile pickup page for my cake shop. Show three visual directions first. Explain the typography, color palette and booking button in each. Wait for my choice before writing code.
+
+Expect a brief, a comparison and a spec you can implement. Give your coding assistant a project directory if you want working code. The catalog works locally. Opening reference sites requires internet access. Images and hosting are supplied separately.
+
+[View the English design options](docs/directions-EN.png) · [See the selected design](docs/shop-EN.png) · [Authors and repositories](ACKNOWLEDGEMENTS.md)
 
 Turn **425 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
 
@@ -82,6 +98,20 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 <a id="中文"></a>
 
 ## 中文
+
+### 装好后第一句怎么说？
+
+在 WorkBuddy 的「专家·技能·连接器 → 技能 → SkillHub」搜索 `frontend-design-lab`，安装后点「去试试」。也可以下载顶部 ZIP，把解压后的同名目录放入助手的技能目录。
+
+> 用前端设计实验室帮我做一个蛋糕店手机预订页。先给三种方向，各说清字体、颜色和预订按钮怎么设计。等我选好，再写代码。
+
+已有页面时可以这样问。
+
+> 请保留我的品牌色和页面内容，找出最影响手机阅读的三个问题。给我修改前后的字号、间距和按钮尺寸，再列一份验收清单。
+
+**你会得到什么？** 先确认用户和任务，再比较设计方案。选好后得到可以执行的参数和检查方法。比如预约页先突出可选时间，让所选时间和回执保持一致，再分别检查窄屏、键盘操作与按钮反馈。
+
+**使用前注意**。索引可本地读取，查看外部案例需要联网。改代码需要有项目读写权限的助手。案例图、托管服务与云端生图不随包提供。请先备份项目，按原站许可使用字体、图片和组件。查看 [作者与仓库致谢](ACKNOWLEDGEMENTS.md) 和 [425 条来源明细](data/credits.csv)。
 
 把 **425 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
