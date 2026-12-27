@@ -7970,5 +7970,549 @@
     "license": "Apache-2.0",
     "verified_at": "2026-12-27",
     "source": "2026-12-27 Agent视频制作分类查新"
+  },
+  {
+    "id": "uispace",
+    "name": "uispace",
+    "url": "https://uispace.dev/installation/#cli",
+    "category": "UI组件库",
+    "tags": [
+      "跨框架",
+      "shadcn registry",
+      "弹簧物理",
+      "MCP"
+    ],
+    "why_good": "2026-12-22由Reka UI作者zernonia发布：388个动效组件横跨React/Vue/Svelte/Solid/Angular/Web Components六框架，行为写在框架无关core里，真·跨框架",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Framework-agnostic core",
+        "term_zh": "框架无关核心",
+        "plain_explanation": "组件的脑子（状态、手势、弹簧）只写一份，各框架只负责挂载，换框架手感不变",
+        "agent_prompt": "参考uispace架构把组件行为抽到框架无关controller，框架层只做挂载与props转发，弹簧duration 900ms，尊重prefers-reduced-motion"
+      },
+      {
+        "term_en": "Cascade layers theming",
+        "term_zh": "级联层主题",
+        "plain_explanation": "主题样式放在CSS级联层里，你的样式天然优先，不用!important打架",
+        "agent_prompt": "用@layer把组件主题降到最低优先级，暴露data-slot与CSS变量（--radius:12px）供外部改装"
+      }
+    ],
+    "update_source": "官网/X",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27（X发布经搜索发现，官网核实）"
+  },
+  {
+    "id": "liquid-glass-ui-bilalgursen",
+    "name": "Liquid Glass UI (bilalgursen)",
+    "url": "https://github.com/bilalgursen/liquid-glass",
+    "category": "UI组件库",
+    "tags": [
+      "Liquid Glass",
+      "WebGL2",
+      "React",
+      "弹簧物理"
+    ],
+    "why_good": "约20个WebGL2折射玻璃控件全集（按钮/开关/滑杆/标签页/对话框），以动词命名、带弹簧物理，shadcn方式拷源码、附agent skill与llms.txt；与已收liquid-glass特效站为不同项目",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Refraction",
+        "term_zh": "折射",
+        "plain_explanation": "玻璃边缘把背后画面弯折变形，像透过水滴看东西，不是简单半透明模糊",
+        "agent_prompt": "实现Liquid Glass控件：边缘要有真实折射弯曲和高光描边，不要只用backdrop-filter blur冒充"
+      },
+      {
+        "term_en": "Spring physics",
+        "term_zh": "弹簧物理",
+        "plain_explanation": "动画模拟弹簧拉力与阻尼，按下回弹有重量感，不用固定时长曲线",
+        "agent_prompt": "控件按下与回弹用弹簧物理（刚度/阻尼可调），prefers-reduced-motion时关闭弹跳"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27（GitHub trending）"
+  },
+  {
+    "id": "openui-thesys",
+    "name": "OpenUI（Thesys）",
+    "url": "https://github.com/thesysdev/openui",
+    "category": "AI界面组件",
+    "tags": [
+      "生成式UI",
+      "流式渲染",
+      "OpenUI Lang",
+      "开源MIT"
+    ],
+    "why_good": "生成式UI完整开源栈：模型流式输出紧凑OpenUI Lang，前端用自己注册的组件边收边渲染；与A2UI协议、json-render形成对照。注：省token数字为项目自测宣称。与已收OpenUI (W&B)为不同项目",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Generative UI",
+        "term_zh": "生成式界面",
+        "plain_explanation": "模型回答的不再是一段文字，而是一张能点的表格、表单或图表，界面按问题现拼",
+        "agent_prompt": "用生成式UI回答：从注册的6个组件里选搭，禁止未注册组件和任意HTML，流式渲染"
+      },
+      {
+        "term_en": "Streaming Renderer",
+        "term_zh": "流式渲染器",
+        "plain_explanation": "不等模型说完，吐几个字先画一块界面，边到边显示",
+        "agent_prompt": "增量解析模型输出，未闭合组件先骨架屏占位，单组件失败降级纯文本不中断整条流"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "open-intelligent-ui-wzc",
+    "name": "open-intelligent-ui（wzc520pyfm）",
+    "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+    "category": "AI界面组件",
+    "tags": [
+      "生成式UI",
+      "DESIGN.md",
+      "无组件目录",
+      "中文文档"
+    ],
+    "why_good": "⚠️新兴项目（2026-11-22创建）：无组件目录的生成式UI，模型写MDX-like标记流式渲染，行为由UI SDK 55个控件提供、外观由DESIGN.md token决定，换文件即换主题；中文文档、五框架渲染器",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Generative UI without a component catalog",
+        "term_zh": "无组件目录的生成式UI",
+        "plain_explanation": "模型不从预制组件清单挑，自己用布局/SVG/CSS画界面，控件行为由成熟库兜底",
+        "agent_prompt": "行为用现成控件库保证键盘与无障碍，外观完全由DESIGN.md的token决定，不要把外观写死在组件里"
+      },
+      {
+        "term_en": "Design tokens as CSS variables",
+        "term_zh": "设计令牌转CSS变量",
+        "plain_explanation": "DESIGN.md里的颜色圆角自动变成CSS变量，换文件换整套皮肤",
+        "agent_prompt": "把DESIGN.md token解析为CSS变量供渲染层使用，同一份说明同时进系统提示词"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27（GitHub trending）"
+  },
+  {
+    "id": "animation-handbook",
+    "name": "Animation Handbook",
+    "url": "https://matinmonshizadeh.github.io/animation-handbook/",
+    "category": "交互式教程",
+    "tags": [
+      "176技巧",
+      "微交互",
+      "滚动动效",
+      "提示词"
+    ],
+    "why_good": "176种网页动画技巧每种都有实时演示+可调参数+随参数生成的AI提示词，纯HTML/CSS/JS无依赖，几乎是实验室模块形态的参考源",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Micro-interaction",
+        "term_zh": "微交互",
+        "plain_explanation": "悬停、点击、开关这类小动作的即时反馈动画，让界面有手感",
+        "agent_prompt": "给按钮加微交互：hover scale 1.03、180ms ease-out，按下回弹0.98，尊重prefers-reduced-motion"
+      },
+      {
+        "term_en": "Scrub animation",
+        "term_zh": "滚动擦洗动画",
+        "plain_explanation": "动画进度绑滚动条，往下滚播放、往上滚倒放，像拖视频进度",
+        "agent_prompt": "做滚动scrub动画：元素在滚动区间内完成位移/缩放，用scroll-driven animation或GSAP ScrollTrigger scrub 0.5"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "uuxui-field-guide",
+    "name": "U/UX/UI — Interactive UX & UI Design Field Guide",
+    "url": "https://uuxui.com/",
+    "category": "设计原理",
+    "tags": [
+      "UX定律",
+      "交互实验",
+      "无障碍",
+      "WCAG 2.2"
+    ],
+    "why_good": "把Norman/Nielsen经典原理重写成可操作实验的在线书：Fitts/Hick点击测速、对比度检查、SUS计算器、字阶生成器嵌在章节里",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Fitts's law",
+        "term_zh": "菲茨定律",
+        "plain_explanation": "目标越大越近越好点；小而远的按钮就是难用",
+        "agent_prompt": "按Fitts定律优化主按钮：触控目标≥44px、放拇指热区，与次要操作间距≥16px"
+      },
+      {
+        "term_en": "Cognitive load / chunking",
+        "term_zh": "认知负荷与分块",
+        "plain_explanation": "人一次只能记住约4组信息，长串切成小组就好记",
+        "agent_prompt": "长编号按4位分块显示，能选的不让填，标注每处减少的认知负荷"
+      }
+    ],
+    "update_source": "官网",
+    "license": "",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "motion-anything",
+    "name": "motion-anything（nexu-io）",
+    "url": "https://github.com/nexu-io/motion-anything",
+    "category": "动效库与词典",
+    "tags": [
+      "Agent动效",
+      "403配方",
+      "关键帧编辑",
+      "本地优先"
+    ],
+    "why_good": "Open Design团队的Agent动效层：403个动效配方每个带avoid_when（何时别用）和restraint budget（克制预算），可在运行页面上逐组件改动效",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Restraint budget",
+        "term_zh": "动效克制预算",
+        "plain_explanation": "给一屏动画设总预算，超了就警告，防止全屏乱动像烟花",
+        "agent_prompt": "设动效预算：同屏同时运动元素≤3个、单动画≤400ms，超预算警告并给删减建议"
+      },
+      {
+        "term_en": "Motion verbs",
+        "term_zh": "动效动词",
+        "plain_explanation": "把动效抽象成入场/强调/退出等动词，描述感觉而非写参数",
+        "agent_prompt": "用动效动词描述组件：trigger=hover、verb=emphasis、spring stiffness 170 damping 26，注明avoid_when"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "kombai-gallery",
+    "name": "Kombai Gallery",
+    "url": "https://kombai.com/gallery/web/",
+    "category": "灵感案例",
+    "tags": [
+      "灵感库",
+      "Agent提示词",
+      "UI参考",
+      "免费"
+    ],
+    "why_good": "为Agent设计的灵感库：20,000+精选UI可在线预览，复制参考即生成可粘进Claude Code/Codex/Cursor的预填提示词，对应实验室灵感→提示词玩法",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Visual Context for Agents",
+        "term_zh": "给Agent的视觉上下文",
+        "plain_explanation": "不跟AI形容要高级感，直接把一张好界面塞给它当参照物照着学",
+        "agent_prompt": "以参考图为视觉上下文复刻页面：只借布局/间距/配色层级，文案数据换我的，不照抄品牌元素"
+      },
+      {
+        "term_en": "Reference-to-Prompt",
+        "term_zh": "参考转提示词",
+        "plain_explanation": "把我想要这种感觉翻译成AI能执行的指令",
+        "agent_prompt": "把3张参考拆成提示词：每张提取布局/字体/色彩/动效各1条可执行参数，冲突以第1张为准"
+      }
+    ],
+    "update_source": "官网",
+    "license": "免费",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "open-pencil",
+    "name": "OpenPencil（open-pencil）",
+    "url": "https://github.com/open-pencil/open-pencil",
+    "category": "设计工具",
+    "tags": [
+      "开源设计工具",
+      "Figma替代",
+      "MCP",
+      "设计即代码"
+    ],
+    "why_good": "开源AI原生设计编辑器（2026-12-07登Product Hunt #4）：原生读写.fig/.pen/.sketch，带无头CLI、XPath查询、lint、token提取和MCP，Agent能直接改画布节点",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Design as Node Tree",
+        "term_zh": "设计即节点树",
+        "plain_explanation": "设计稿不是图片，而是一棵能查能改能diff的结构树，程序和AI都能动手",
+        "agent_prompt": "把设计稿当节点树：XPath查宽度<300px的FRAME统一改圆角16px并导出token，改前先出diff"
+      },
+      {
+        "term_en": "Design Lint",
+        "term_zh": "设计稿检查",
+        "plain_explanation": "像代码检查一样自动挑设计稿毛病：命名乱、间距不齐、对比度不够",
+        "agent_prompt": "对设计稿跑lint strict：命名、4px网格对齐、对比度≥4.5:1，按严重程度列问题不直接改稿"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "material-2026-wrapped",
+    "name": "Material 2026 Wrapped（M3 Expressive更新）",
+    "url": "https://m3.material.io/blog/2026-wrapped",
+    "category": "设计规范",
+    "tags": [
+      "Material 3",
+      "M3 Expressive",
+      "大厂规范",
+      "2026年终更新"
+    ],
+    "why_good": "Google官方2026-12-17年终更新：新增scroll fields组件，chips/text fields/time pickers expressive样式，Compose Material 3 1.5.0转稳定，parametric prototyping参数化原型",
+    "interactive": false,
+    "terms": [
+      {
+        "term_en": "Scroll Field",
+        "term_zh": "滚动选择字段",
+        "plain_explanation": "选数值不用打字，上下滚动一列数字拨到想要的，像密码锁拨轮",
+        "agent_prompt": "实现scroll field：滚动+输入双模式，范围0–200步进0.5，当前值居中高亮、相邻渐隐，键盘可调"
+      },
+      {
+        "term_en": "Parametric Prototyping",
+        "term_zh": "参数化原型",
+        "plain_explanation": "原型不是死图，圆角间距颜色都是可调参数，拖滑杆实时看效果再定稿",
+        "agent_prompt": "做参数化原型：圆角/主色/密度暴露为滑杆色板，拖动实时更新并同步生成提示词，离开重置默认"
+      }
+    ],
+    "update_source": "Material官网",
+    "license": "",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "css-random-function",
+    "name": "CSS random() 函数",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random",
+    "category": "设计规范",
+    "tags": [
+      "CSS新特性",
+      "Baseline",
+      "纯CSS随机",
+      "生成式装饰"
+    ],
+    "why_good": "2026-11 Firefox 161补齐后三大引擎核心支持：纯CSS随机色相/旋转/粒子散布不用JS；须@supports兜底，随机文字色有对比度风险",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "random()",
+        "term_zh": "CSS随机函数",
+        "plain_explanation": "在样式里直接掷骰子：给范围，浏览器替每个元素随机挑值，不用JS",
+        "agent_prompt": "用random()给24个徽章随机色相并写@supports兜底固定色，禁止随机文字色"
+      },
+      {
+        "term_en": "Random Seed / Scope",
+        "term_zh": "随机种子与共享范围",
+        "plain_explanation": "决定谁和谁掷出同一个数：同组可共享保持整齐，也可各掷各的",
+        "agent_prompt": "random(--particle element-scoped, 0.25em, 1em)让每粒子宽高同值彼此不同，全体一致改property-scoped"
+      }
+    ],
+    "update_source": "MDN/web.dev",
+    "license": "",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "unslop",
+    "name": "heydamir/unslop",
+    "url": "https://github.com/heydamir/unslop",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "agent-skill",
+      "去AI味",
+      "审计",
+      "redline"
+    ],
+    "why_good": "先审计再分遍改：先列AI味清单（紫渐变/辉光/emoji标签），再定方向，按spacing→color→icons→copy→type→layout→details→visuals→motion逐遍红线评审；界面够好时明说只小修",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Slop Audit",
+        "term_zh": "AI味审计",
+        "plain_explanation": "动手前先把一看就是AI做的痕迹逐条列出定位，先诊断再开药",
+        "agent_prompt": "先审计逐条列AI味迹象及位置不要直接改；提出方向我确认后再逐遍修改"
+      },
+      {
+        "term_en": "Redline Pass",
+        "term_zh": "红线分遍修改",
+        "plain_explanation": "像设计师画红线，一遍只改一层、全屏改完再进下一层",
+        "agent_prompt": "按红线分遍法：每遍只处理一层，保留功能与内容顺序不变"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "CC-BY-4.0（需署名）",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "vercel-labs-agent-skills",
+    "name": "vercel-labs/agent-skills",
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "agent-skill",
+      "Vercel官方",
+      "UI审计",
+      "无障碍"
+    ],
+    "why_good": "Vercel官方skill集漏收补齐：web-design-guidelines以100+条规则审计无障碍/焦点/表单/排版/暗色/触控，是已收Vercel Design Guidelines的Agent可执行版",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Web Design Guidelines Audit",
+        "term_zh": "界面规范审计",
+        "plain_explanation": "拿100多条检查表逐项过界面：键盘走不走通、焦点看不看得见、数字对不对齐",
+        "agent_prompt": "按web-design-guidelines审计，逐条给违规位置与改法，数字tabular-nums，焦点focus-visible可见"
+      },
+      {
+        "term_en": "Focus Visible",
+        "term_zh": "可见焦点态",
+        "plain_explanation": "键盘Tab时当前按钮要有一圈明显描边，不然键盘用户不知道自己在哪",
+        "agent_prompt": "可交互元素加:focus-visible描边2px偏移2px，不要outline:none裸奔"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "MIT",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "babylon-js-webgpu",
+    "name": "Babylon.js（WebGPU支持）",
+    "url": "https://doc.babylonjs.com/setup/support/webGPU",
+    "category": "3D与可视化",
+    "tags": [
+      "3D引擎",
+      "WebGPU",
+      "WebGL",
+      "WebXR"
+    ],
+    "why_good": "经典漏收补齐：全家桶路线（物理/GUI/WebXR/Inspector/Node Material内置）与Three.js自己拼装形成对照；WebGPU与WebGL同API双后端",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "WebGPU",
+        "term_zh": "WebGPU图形接口",
+        "plain_explanation": "浏览器新一代显卡接口，更接近硬件、能跑通用计算，同场景更快上限更高",
+        "agent_prompt": "Babylon.js优先WebGPUEngine（await initAsync），不支持回退WebGL，同一场景代码双后端"
+      },
+      {
+        "term_en": "Compute Shader",
+        "term_zh": "计算着色器",
+        "plain_explanation": "让显卡不只画图还能并行算数，粒子流体靠它",
+        "agent_prompt": "用compute shader在GPU更新粒子位置，CPU只传参数不逐帧回读"
+      }
+    ],
+    "update_source": "官方文档",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27（漏收补齐）"
+  },
+  {
+    "id": "allo-font",
+    "name": "Allo（joshpuckett/allo）",
+    "url": "https://github.com/joshpuckett/allo",
+    "category": "素材与字体",
+    "tags": [
+      "可变字体",
+      "ROND圆润轴",
+      "OFL",
+      "UI字体"
+    ],
+    "why_good": "2026-11-15新可变字体：罕见ROND圆润度轴（0锐利→100圆润）加wght 100–900、opsz 9–32，一个文件让界面字体从冷峻滑到温暖；OFL可商用，拉丁为主中文需另配",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Variable Font Axis",
+        "term_zh": "可变字体轴",
+        "plain_explanation": "一个字体文件藏着连续可调旋钮，粗细圆润像滑杆无级调",
+        "agent_prompt": "引入Allo（npm allo-font），font-variation-settings ROND/wght，正文ROND 50标题20"
+      },
+      {
+        "term_en": "Optical Size",
+        "term_zh": "光学尺寸",
+        "plain_explanation": "小字自动疏朗好认、大标题自动紧凑有力，按字号自动换骨架",
+        "agent_prompt": "开启font-optical-sizing:auto，opsz随字号9–32自动调整不要写死"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "OFL-1.1",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "xuanhe-shoujin",
+    "name": "宣和瘦金 Xuanhe Shoujin（gradetwo/shoujin）",
+    "url": "https://github.com/gradetwo/shoujin",
+    "category": "素材与字体",
+    "tags": [
+      "中文字体",
+      "瘦金体",
+      "六字重",
+      "竖排"
+    ],
+    "why_good": "2026-12-19新开源中文字库：瘦金体统一骨架六字重，每款10,483字形、GB2312与Big5一级100%覆盖，带竖排/标点挤压OpenType特性。⚠️仓库很新；授权Arphic+Bitstream Vera非OFL，商用前读LICENSE",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Vertical Typesetting",
+        "term_zh": "竖排",
+        "plain_explanation": "古籍式从右往左竖着排，配竖排标点替换才不错位",
+        "agent_prompt": "诗词区writing-mode:vertical-rl，font-feature-settings vert/vpal/ss01"
+      },
+      {
+        "term_en": "OpenType Feature",
+        "term_zh": "OpenType排印特性",
+        "plain_explanation": "字体预埋的排版开关如标点挤压、等宽数字，CSS一行打开",
+        "agent_prompt": "正文font-feature-settings calt/kern，数字场景加tnum对齐"
+      }
+    ],
+    "update_source": "GitHub",
+    "license": "Arphic Public License + Bitstream Vera（商用前读原文）",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "yunzhi-modern-css-motion",
+    "name": "云署《现代CSS原生动效——滚动驱动、View Transitions与物理缓动》",
+    "url": "https://it.yunzhi.dev/articles/ui-modern-css-motion",
+    "category": "中文案例与跟踪名单",
+    "tags": [
+      "中文",
+      "原生CSS动效",
+      "滚动驱动",
+      "Baseline降级"
+    ],
+    "why_good": "中文系统梳理现代CSS原生动效四件套分工（Transitions/Scroll-driven/View Transitions/linear()物理缓动），含可抄代码、Baseline降级、减动效约束与文末AI提示词模板（2026-12-12发布）",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Scroll-driven Animations",
+        "term_zh": "滚动驱动动画",
+        "plain_explanation": "动画进度由滚动位置决定，滚多少动多少",
+        "agent_prompt": "animation-timeline:view()进视口揭示、scroll()阅读进度条，不要scroll监听逐帧算"
+      },
+      {
+        "term_en": "linear() easing",
+        "term_zh": "linear()物理缓动",
+        "plain_explanation": "一串采样点拼出弹簧回弹曲线，不必为一条曲线引入动画库",
+        "agent_prompt": "抽屉落位用linear()近似弹簧，普通颜色透明度继续ease-out，不要每个按钮都弹"
+      }
+    ],
+    "update_source": "it.yunzhi.dev",
+    "license": "文章版权归作者",
+    "verified_at": "2026-12-27",
+    "source": "每日查新2026-12-27"
   }
 ]
