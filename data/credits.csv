@@ -1,0 +1,409 @@
+﻿id,资源 / Resource,类别,来源页 / Source,用途,公开署名 / Credit,GitHub 关联,账号类型,仓库所有者,公开显示名,主页,相关仓库,仓库许可标识
+cuvii-typography,Cuvii《字体排版》,交互式教程,https://cuvii.dev/notes/zh/typography/,中文排版与信息分组,Cuvii,,,,,,,
+codeyusheng-motion-dictionary,代码余生·动效词典(X帖),动效库与词典,https://x.com/CodeYuSheng/status/2136592619593748944,动效词典与提示词中的动效术语,代码余生 (@CodeYuSheng),,,,,,,
+emilkowalski-ui,Emil Kowalski UI,UI组件库,https://emilkowal.ski/ui,资源索引,Emil Kowalski,,,,,,,
+typeui,TypeUI,UI组件库,https://typeui.sh,资源索引,,,,,,,,
+emilkowalski-review-animations,emilkowalski/skills review-animations,Agent Skill与DESIGN.md,https://github.com/emilkowalski/skills/tree/main/skills/review-animations,资源索引,,原链接,User,emilkowalski,Emil Kowalski,https://github.com/emilkowalski,https://github.com/emilkowalski/skills,MIT
+vercel-design-guidelines,Vercel Design Guidelines,设计规范,https://vercel.com/design/guidelines,资源索引,,,,,,,,
+saaspo,SaaSPO,灵感案例,https://saaspo.com,资源索引,,,,,,,,
+appmotions,App Motions,灵感案例,https://appmotions.com,资源索引,,,,,,,,
+21st-dev,21st.dev,UI组件库,https://21st.dev,资源索引,,,,,,,,
+mobbin,Mobbin,灵感案例,https://mobbin.com,资源索引,,,,,,,,
+horizonx,HorizonX,UI组件库,https://horizonx.so/,资源索引,,,,,,,,
+affectui,Affect UI,UI组件库,https://www.affectui.com/,资源索引,,补充关联,User,flohoeller,Flo,https://github.com/flohoeller,https://github.com/flohoeller/affectui,MIT
+libraries-dev,Libraries.dev,UI组件库,https://libraries.dev,资源索引,,补充关联,User,Jakubantalik,Jakub Antalik,https://github.com/Jakubantalik,https://github.com/Jakubantalik/Libraries.dev,MIT
+bencho,Bencho,UI组件库,https://bencho.dev,资源索引,,补充关联,User,cabralorenzo,Lorenzo Cabra,https://github.com/cabralorenzo,https://github.com/cabralorenzo/bencho,
+boardui,Board UI,UI组件库,https://boardui.com,资源索引,,补充关联,Organization,BoardUI,BoardUI,https://github.com/BoardUI,https://github.com/BoardUI/boardui,MIT
+beui,BeUI,UI组件库,https://beui.dev,资源索引,,补充关联,User,starc007,Saurabh,https://github.com/starc007,https://github.com/starc007/ui-components,MIT
+transitions-dev,Transitions.dev,动效库与词典,https://transitions.dev,资源索引,,补充关联,User,Jakubantalik,Jakub Antalik,https://github.com/Jakubantalik,https://github.com/Jakubantalik/transitions.dev,
+reactbits,React Bits,UI组件库,https://reactbits.dev,资源索引,,补充关联,User,DavidHDev,David,https://github.com/DavidHDev,https://github.com/DavidHDev/react-bits,
+kokonutui,Kokonut UI,UI组件库,https://kokonutui.com,资源索引,,补充关联,Organization,kokonut-labs,kokonut-labs,https://github.com/kokonut-labs,https://github.com/kokonut-labs/kokonutui,MIT
+cult-ui,Cult UI,UI组件库,https://cult-ui.com,资源索引,,补充关联,User,nolly-studio,jordan,https://github.com/nolly-studio,https://github.com/nolly-studio/cult-ui,MIT
+mblode-agent-skills,mblode/agent-skills,Agent Skill与DESIGN.md,https://github.com/mblode/agent-skills,资源索引,,原链接,User,mblode,Matthew Blode,https://github.com/mblode,https://github.com/mblode/agent-skills,MIT
+taste-skill,Leonxlnx/taste-skill,Agent Skill与DESIGN.md,https://github.com/Leonxlnx/taste-skill,资源索引,,原链接,User,Leonxlnx,Leon Lin,https://github.com/Leonxlnx,https://github.com/Leonxlnx/taste-skill,MIT
+shadcn-improve,shadcn/improve,Agent Skill与DESIGN.md,https://github.com/shadcn/improve,资源索引,,原链接,User,shadcn,shadcn,https://github.com/shadcn,https://github.com/shadcn/improve,MIT
+hyperframes,hyperbrowserai/skills hyperframes,Agent视频制作,https://github.com/hyperbrowserai/skills/tree/main/hyperframes,资源索引,,原链接,Organization,hyperbrowserai,Hyperbrowser,https://github.com/hyperbrowserai,https://github.com/hyperbrowserai/skills,
+slavingia-skills,slavingia/skills,Agent Skill与DESIGN.md,https://github.com/slavingia/skills,资源索引,,原链接,User,slavingia,Sahil Lavingia,https://github.com/slavingia,https://github.com/slavingia/skills,
+ibelick-ui-skills,ibelick/ui-skills,Agent Skill与DESIGN.md,https://github.com/ibelick/ui-skills,资源索引,,原链接,User,ibelick,Julien Thibeaut,https://github.com/ibelick,https://github.com/ibelick/ui-skills,MIT
+impeccable,pbakaus/impeccable,Agent Skill与DESIGN.md,https://github.com/pbakaus/impeccable,资源索引,,原链接,User,pbakaus,Paul Bakaus,https://github.com/pbakaus,https://github.com/pbakaus/impeccable,Apache-2.0
+raphaelsalaja-skill,raphaelsalaja/skill,Agent Skill与DESIGN.md,https://github.com/raphaelsalaja/skill,资源索引,,原链接,User,raphaelsalaja,Raphael Salaja,https://github.com/raphaelsalaja,https://github.com/raphaelsalaja/skills,MIT
+vaneailab-boarding-pass,VaneAILab·电子登机牌改版(X帖),灵感案例,https://x.com/VaneAILab/status/2136751678250717616,电子登机牌改版提示词案例,VaneAILab,,,,,,,
+josh-comeau,Josh W. Comeau 博客,交互式教程,https://www.joshwcomeau.com/,资源索引,Josh W. Comeau,,,,,,,
+rauno-craft,Rauno Freiberg Craft,交互式教程,https://rauno.me/craft,资源索引,Rauno Freiberg,,,,,,,
+devouring-details,Devouring Details,交互式教程,https://devouringdetails.com/,资源索引,Rauno Freiberg,,,,,,,
+animations-dev,Emil Kowalski animations.dev,交互式教程,https://animations.dev/,资源索引,Emil Kowalski,,,,,,,
+ciechanowski,Bartosz Ciechanowski,交互式教程,https://ciechanow.ski/,资源索引,Bartosz Ciechanowski,,,,,,,
+practical-typography,Practical Typography,设计原理,https://practicaltypography.com/summary-of-key-rules.html,正文可读性与行长,Matthew Butterick,,,,,,,
+web-typography,Web Typography,设计原理,https://book.webtypography.net/,资源索引,Richard Rutter,,,,,,,
+clreq,W3C《中文排版需求》,设计原理,https://w3c.github.io/clreq/zh/,资源索引,,补充关联,Organization,w3c,World Wide Web Consortium,https://github.com/w3c,https://github.com/w3c/clreq,
+utopia,Utopia Fluid Type Calculator,设计工具,https://utopia.fyi/type/calculator/,资源索引,,,,,,,,
+refactoring-ui,Refactoring UI,设计原理,https://refactoringui.com/,视觉层级、留白与对比,Adam Wathan & Steve Schoger,,,,,,,
+every-layout,Every Layout,设计原理,https://every-layout.dev/,资源索引,Heydon Pickering & Andy Bell,,,,,,,
+laws-of-ux,Laws of UX,设计原理,https://lawsofux.com/,交互与认知负担,Jon Yablonski,,,,,,,
+growth-design,Growth.Design,设计原理,https://growth.design/,资源索引,,,,,,,,
+designing-interfaces,Designing Interfaces,设计原理,https://app.oreilly.com/pub/pr/1481,资源索引,,,,,,,,
+checklist-design,Checklist Design,设计原理,https://www.checklist.design/,资源索引,,,,,,,,
+lea-verou-color,Lea Verou What the color?!,交互式教程,https://talks.verou.me/whathecolor/,资源索引,Lea Verou,,,,,,,
+material-motion,Material 3 Motion规范,设计规范,https://m3.material.io/styles/motion/easing-and-duration,动效节奏与缓动,Google Material Design,,,,,,,
+webdev-learn-css,web.dev Learn CSS,交互式教程,https://web.dev/learn/css/welcome,资源索引,,,,,,,,
+shadcn-ui,shadcn/ui,UI组件库,https://ui.shadcn.com,资源索引,,补充关联,Organization,shadcn-ui,shadcn-ui,https://github.com/shadcn-ui,https://github.com/shadcn-ui/ui,MIT
+radix-ui,Radix UI,UI组件库,https://www.radix-ui.com,资源索引,,补充关联,Organization,radix-ui,Radix,https://github.com/radix-ui,https://github.com/radix-ui/primitives,MIT
+base-ui,Base UI,UI组件库,https://base-ui.com,资源索引,,补充关联,Organization,mui,MUI,https://github.com/mui,https://github.com/mui/base-ui,MIT
+tailwindcss,Tailwind CSS,UI组件库,https://tailwindcss.com,资源索引,,补充关联,Organization,tailwindlabs,Tailwind Labs,https://github.com/tailwindlabs,https://github.com/tailwindlabs/tailwindcss,MIT
+coss-ui,Origin UI → coss ui,UI组件库,https://originui.com,资源索引,,补充关联,Organization,cosscom,coss.com,https://github.com/cosscom,https://github.com/cosscom/ui,MIT
+park-ui,Park UI,UI组件库,https://park-ui.com,资源索引,,补充关联,Organization,chakra-ui,Chakra,https://github.com/chakra-ui,https://github.com/chakra-ui/park-ui,MIT
+mantine,Mantine,UI组件库,https://mantine.dev,资源索引,,补充关联,Organization,mantinedev,Mantine,https://github.com/mantinedev,https://github.com/mantinedev/mantine,MIT
+chakra-ui,Chakra UI,UI组件库,https://chakra-ui.com,资源索引,,补充关联,Organization,chakra-ui,Chakra,https://github.com/chakra-ui,https://github.com/chakra-ui/chakra-ui,MIT
+ant-design,Ant Design,UI组件库,https://ant.design,资源索引,,补充关联,Organization,ant-design,Ant Design Team,https://github.com/ant-design,https://github.com/ant-design/ant-design,MIT
+arco-design,Arco Design,UI组件库,https://arco.design,资源索引,,补充关联,Organization,arco-design,arco-design,https://github.com/arco-design,https://github.com/arco-design/arco-design,MIT
+semi-design,Semi Design,UI组件库,https://semi.design,资源索引,,补充关联,Organization,DouyinFE,DouyinFE,https://github.com/DouyinFE,https://github.com/DouyinFE/semi-design,
+magic-ui,Magic UI,UI组件库,https://magicui.design,资源索引,,补充关联,Organization,magicuidesign,Magic UI,https://github.com/magicuidesign,https://github.com/magicuidesign/magicui,MIT
+aceternity-ui,Aceternity UI,UI组件库,https://ui.aceternity.com,资源索引,Manu Arora,,,,,,,
+motion,Motion (Framer Motion),动效库与词典,https://motion.dev,资源索引,Matt Perry,补充关联,Organization,motiondivision,Motion,https://github.com/motiondivision,https://github.com/motiondivision/motion,MIT
+gsap,GSAP,动效库与词典,https://gsap.com,资源索引,,补充关联,Organization,greensock,GreenSock,https://github.com/greensock,https://github.com/greensock/GSAP,
+animejs,Anime.js,动效库与词典,https://animejs.com,资源索引,,补充关联,User,juliangarnier,Julian Garnier,https://github.com/juliangarnier,https://github.com/juliangarnier/anime,MIT
+lottiefiles,LottieFiles,动效库与词典,https://lottiefiles.com,资源索引,,,,,,,,
+rive,Rive,动效库与词典,https://rive.app,资源索引,,,,,,,,
+assistant-ui,assistant-ui,AI界面组件,https://www.assistant-ui.com,资源索引,,补充关联,Organization,assistant-ui,assistant-ui,https://github.com/assistant-ui,https://github.com/assistant-ui/assistant-ui,MIT
+vercel-ai-elements,Vercel AI Elements,AI界面组件,https://ai-sdk.dev/elements,资源索引,,补充关联,Organization,vercel,Vercel,https://github.com/vercel,https://github.com/vercel/ai-elements,
+ant-design-x,Ant Design X,AI界面组件,https://ant-design-x.antgroup.com/components/introduce,资源索引,,补充关联,Organization,ant-design,Ant Design Team,https://github.com/ant-design,https://github.com/ant-design/x,MIT
+prompt-kit,prompt-kit,AI界面组件,https://www.prompt-kit.com,资源索引,,补充关联,User,ibelick,Julien Thibeaut,https://github.com/ibelick,https://github.com/ibelick/prompt-kit,MIT
+awwwards,Awwwards,灵感案例,https://www.awwwards.com,资源索引,,,,,,,,
+recent-design,Recent（原Godly）,灵感案例,https://recent.design,资源索引,,,,,,,,
+land-book,Land-book,灵感案例,https://land-book.com,资源索引,,,,,,,,
+refero,Refero,灵感案例,https://refero.design,资源索引,,,,,,,,
+page-flows,Page Flows（含原Screenlane）,灵感案例,https://pageflows.com,资源索引,,,,,,,,
+codrops,Codrops,灵感案例,https://tympanus.net/codrops,资源索引,,,,,,,,
+siteinspire,SiteInspire,灵感案例,https://siteinspire.com,资源索引,,,,,,,,
+minimal-gallery,Minimal Gallery,灵感案例,https://minimal.gallery,资源索引,,,,,,,,
+footer-design,Footer.design,灵感案例,https://footer.design,资源索引,,,,,,,,
+navbar-gallery,Navbar Gallery,灵感案例,https://navbar.gallery,资源索引,,,,,,,,
+dribbble,Dribbble,灵感案例,https://dribbble.com,资源索引,,,,,,,,
+behance,Behance,灵感案例,https://www.behance.net,资源索引,,,,,,,,
+coolors,Coolors,设计工具,https://coolors.co,资源索引,,,,,,,,
+adobe-color,Adobe Color,设计工具,https://color.adobe.com,资源索引,,,,,,,,
+realtime-colors,Realtime Colors,设计工具,https://realtimecolors.com,资源索引,,补充关联,User,juxtopposed,Juxtopposed,https://github.com/juxtopposed,https://github.com/juxtopposed/realtimecolors,
+oklch-picker,OKLCH Color Picker,设计工具,https://oklch.com,资源索引,,补充关联,Organization,evilmartians,Evil Martians,https://github.com/evilmartians,https://github.com/evilmartians/oklch-picker,
+type-scale,Type Scale,设计工具,https://typescale.com,资源索引,,,,,,,,
+google-fonts,Google Fonts,素材与字体,https://fonts.google.com,资源索引,,补充关联,Organization,google,Google,https://github.com/google,https://github.com/google/fonts,
+fontshare,Fontshare,素材与字体,https://fontshare.com,资源索引,,,,,,,,
+v-fonts,V-Fonts / Axis-Praxis,素材与字体,https://v-fonts.com,资源索引,,,,,,,,
+easings-net,Easings.net,动效库与词典,https://easings.net,资源索引,,补充关联,User,ai,Andrey Sitnik,https://github.com/ai,https://github.com/ai/easings.net,GPL-3.0
+cubic-bezier,cubic-bezier.com,动效库与词典,https://cubic-bezier.com,资源索引,,补充关联,User,LeaVerou,Lea Verou,https://github.com/LeaVerou,https://github.com/LeaVerou/cubic-bezier,MIT
+fffuel,fffuel,设计工具,https://fffuel.co,资源索引,,,,,,,,
+haikei,Haikei,设计工具,https://app.haikei.app,资源索引,,,,,,,,
+squoosh,Squoosh,设计工具,https://squoosh.app,资源索引,,补充关联,Organization,GoogleChromeLabs,GoogleChromeLabs,https://github.com/GoogleChromeLabs,https://github.com/GoogleChromeLabs/squoosh,Apache-2.0
+svgomg,SVGOMG,设计工具,https://jakearchibald.github.io/svgomg,资源索引,,补充关联,User,jakearchibald,Jake Archibald,https://github.com/jakearchibald,https://github.com/jakearchibald/svgomg,MIT
+clippy,Clippy等CSS生成器,设计工具,https://bennettfeely.com/clippy,资源索引,Bennett Feely,,,,,,,
+anthropic-frontend-design,Anthropic frontend-design skill,Agent Skill与DESIGN.md,https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md,资源索引,,原链接,Organization,anthropics,Anthropic,https://github.com/anthropics,https://github.com/anthropics/skills,
+ui-ux-pro-max,UI/UX Pro Max,Agent Skill与DESIGN.md,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,资源索引,,原链接,Organization,nextlevelbuilder,Next Level Builder,https://github.com/nextlevelbuilder,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,MIT
+make-interfaces-feel-better,Make Interfaces Feel Better,Agent Skill与DESIGN.md,https://github.com/jakubkrehel/make-interfaces-feel-better,界面反馈与细节,Jakub Krehel,原链接,User,jakubkrehel,Jakub Krehel,https://github.com/jakubkrehel,https://github.com/jakubkrehel/make-interfaces-feel-better,MIT
+interface-design-skill,Interface Design (Dammyjay93),Agent Skill与DESIGN.md,https://github.com/dammyjay93/interface-design,资源索引,,原链接,User,Dammyjay93,Oyindamola Akinleye,https://github.com/Dammyjay93,https://github.com/Dammyjay93/interface-design,MIT
+oil-ui,Oil UI,Agent Skill与DESIGN.md,https://github.com/oil-oil/oil-ui,资源索引,,原链接,User,oil-oil,Zhihuang Lin,https://github.com/oil-oil,https://github.com/oil-oil/oil-ui,MIT
+awesome-ai-design-skills,Awesome AI Design Skills (LinklyAI),Agent Skill与DESIGN.md,https://github.com/LinklyAI/awesome-ai-design-skills,资源索引,,原链接,Organization,LinklyAI,Linkly AI,https://github.com/LinklyAI,https://github.com/LinklyAI/awesome-ai-design-skills,CC0-1.0
+awesome-frontend-skills,Awesome Frontend Skills (finfin),Agent Skill与DESIGN.md,https://github.com/finfin/awesome-frontend-skills,资源索引,,原链接,User,finfin,Fin Chen,https://github.com/finfin,https://github.com/finfin/awesome-frontend-skills,
+awesome-cursorrules,Awesome Cursor Rules,Agent Skill与DESIGN.md,https://github.com/PatrickJS/awesome-cursorrules,资源索引,,原链接,User,PatrickJS,PatrickJS,https://github.com/PatrickJS,https://github.com/PatrickJS/awesome-cursorrules,CC0-1.0
+addyosmani-agent-skills,Addy Osmani agent-skills,Agent Skill与DESIGN.md,https://github.com/addyosmani/agent-skills,资源索引,,原链接,User,addyosmani,Addy Osmani,https://github.com/addyosmani,https://github.com/addyosmani/agent-skills,MIT
+modern-web-guidance,GoogleChrome Modern Web Guidance,Agent Skill与DESIGN.md,https://github.com/GoogleChrome/modern-web-guidance,资源索引,,原链接,Organization,GoogleChrome,GoogleChrome,https://github.com/GoogleChrome,https://github.com/GoogleChrome/modern-web-guidance,Apache-2.0
+material-design-3,Material Design 3,设计规范,https://m3.material.io/get-started,资源索引,,,,,,,,
+apple-hig,Apple Human Interface Guidelines,设计规范,https://developer.apple.com/design/human-interface-guidelines,平台交互和可访问性,Apple,,,,,,,
+fluent-2,Fluent 2,设计规范,https://fluent2.microsoft.design/,资源索引,,补充关联,Organization,microsoft,Microsoft,https://github.com/microsoft,https://github.com/microsoft/fluentui,
+carbon-design-system,Carbon Design System,设计规范,https://carbondesignsystem.com/,资源索引,,补充关联,Organization,carbon-design-system,Carbon Design System,https://github.com/carbon-design-system,https://github.com/carbon-design-system/carbon,Apache-2.0
+atlassian-design,Atlassian Design System,设计规范,https://atlassian.design/,资源索引,,,,,,,,
+shopify-polaris,Shopify Polaris,设计规范,https://shopify.dev/docs/api/polaris,资源索引,,补充关联,Organization,Shopify,Shopify,https://github.com/Shopify,https://github.com/Shopify/polaris-react-archive,
+linear-design-blog,Linear设计博客,设计规范,https://linear.app/now/behind-the-latest-design-refresh,资源索引,,,,,,,,
+tdesign,TDesign（腾讯）,UI组件库,https://tdesign.tencent.com/,资源索引,,补充关联,Organization,Tencent,Tencent,https://github.com/Tencent,https://github.com/Tencent/tdesign,MIT
+chilun-ui,Chilun UI 齿轮组件库,中文案例与跟踪名单,https://ui.chilunlab.com,资源索引,,补充关联,User,chilunlab,CHILUN LAB,https://github.com/chilunlab,https://github.com/chilunlab/chilun-ui,MIT
+moclab-ui-skills,MocLab《拆解8套开源UI Skill》,中文案例与跟踪名单,https://www.moclab.top/posts/tool/ui-skills-de-ai-guide/,资源索引,mocX (MocLab),,,,,,,
+sspai-marquee,少数派《AI元年跑马灯》,中文案例与跟踪名单,https://sspai.com/post/96489,资源索引,,,,,,,,
+uisdc-b-guide,优设网《B端设计规范》,中文案例与跟踪名单,https://www.uisdc.com/b-product-design-guide-2,资源索引,,,,,,,,
+juejin-motion-guide,掘金《交互+前端动效设计合作指南》,中文案例与跟踪名单,https://juejin.cn/post/6844903481929629704,资源索引,,,,,,,,
+threejs,Three.js,3D与可视化,https://threejs.org,资源索引,,补充关联,User,mrdoob,,https://github.com/mrdoob,https://github.com/mrdoob/three.js,MIT
+react-three-fiber,React Three Fiber,3D与可视化,https://docs.pmnd.rs/react-three-fiber,资源索引,,补充关联,Organization,pmndrs,Poimandres,https://github.com/pmndrs,https://github.com/pmndrs/react-three-fiber,MIT
+threejs-journey,Three.js Journey,3D与可视化,https://threejs-journey.com/,资源索引,Bruno Simon,,,,,,,
+spline,Spline,3D与可视化,https://spline.design,资源索引,,,,,,,,
+bruno-simon-portfolio,Bruno Simon作品集,3D与可视化,https://bruno-simon.com,资源索引,Bruno Simon,,,,,,,
+d3,D3,3D与可视化,https://d3js.org/,资源索引,,补充关联,Organization,d3,D3,https://github.com/d3,https://github.com/d3/d3,ISC
+observable-plot,Observable Plot,3D与可视化,https://observablehq.com/plot/,资源索引,,补充关联,Organization,observablehq,Observable,https://github.com/observablehq,https://github.com/observablehq/plot,ISC
+echarts,Apache ECharts,3D与可视化,https://echarts.apache.org,资源索引,,补充关联,Organization,apache,The Apache Software Foundation,https://github.com/apache,https://github.com/apache/echarts,Apache-2.0
+visx,visx,3D与可视化,https://github.com/airbnb/visx,资源索引,,原链接,Organization,airbnb,Airbnb,https://github.com/airbnb,https://github.com/airbnb/visx,MIT
+antv,AntV,3D与可视化,https://antv.vision,资源索引,,补充关联,Organization,antvis,AntV AI Visualization Team,https://github.com/antvis,https://github.com/antvis/antvis.github.io,
+a11y-project,The A11Y Project,设计原理,https://www.a11yproject.com,资源索引,,补充关联,Organization,a11yproject,The A11Y Project,https://github.com/a11yproject,https://github.com/a11yproject/a11yproject.com,Apache-2.0
+inclusive-components,Inclusive Components,设计原理,https://inclusive-components.design,资源索引,,,,,,,,
+axe-core,axe-core,设计工具,https://github.com/dequelabs/axe-core,资源索引,,原链接,Organization,dequelabs,Deque Systems Inc.,https://github.com/dequelabs,https://github.com/dequelabs/axe-core,MPL-2.0
+ariakit,Ariakit,UI组件库,https://github.com/ariakit/ariakit,资源索引,,原链接,Organization,ariakit,Ariakit,https://github.com/ariakit,https://github.com/ariakit/ariakit,
+headless-ui,Headless UI,UI组件库,https://github.com/tailwindlabs/headlessui,资源索引,,原链接,Organization,tailwindlabs,Tailwind Labs,https://github.com/tailwindlabs,https://github.com/tailwindlabs/headlessui,MIT
+lucide,Lucide,素材与字体,https://lucide.dev,资源索引,,补充关联,Organization,lucide-icons,Lucide,https://github.com/lucide-icons,https://github.com/lucide-icons/lucide,
+phosphor-icons,Phosphor Icons,素材与字体,https://phosphoricons.com,资源索引,,补充关联,Organization,phosphor-icons,Phosphor Icons,https://github.com/phosphor-icons,https://github.com/phosphor-icons/core,MIT
+undraw,unDraw,素材与字体,https://undraw.co,资源索引,,,,,,,,
+open-peeps,Open Peeps,素材与字体,https://www.openpeeps.com,资源索引,Pablo Stanley,,,,,,,
+source-han-sans,思源黑体/宋体,素材与字体,https://github.com/adobe-fonts/source-han-sans,资源索引,,原链接,Organization,adobe-fonts,Adobe Fonts,https://github.com/adobe-fonts,https://github.com/adobe-fonts/source-han-sans,
+lxgw-wenkai,霞鹜文楷,素材与字体,https://github.com/lxgw/LxgwWenKai,资源索引,,原链接,User,lxgw,ʟxɢᴡ,https://github.com/lxgw,https://github.com/lxgw/LxgwWenKai,OFL-1.1
+smiley-sans,得意黑 Smiley Sans,素材与字体,https://github.com/atelier-anchor/smiley-sans,资源索引,,原链接,Organization,atelier-anchor,atelierAnchor,https://github.com/atelier-anchor,https://github.com/atelier-anchor/smiley-sans,OFL-1.1
+fonts-in-use,Fonts In Use,素材与字体,https://fontsinuse.com,资源索引,,,,,,,,
+yuanzi-font-atlas,元子字体选择册,素材与字体,https://www.yuanzi.online/writing/yuanzi-font-atlas/,资源索引,元子,,,,,,,
+next-view-transitions,next-view-transitions,动效库与词典,https://github.com/shuding/next-view-transitions,资源索引,,原链接,User,shuding,Shu Ding,https://github.com/shuding,https://github.com/shuding/next-view-transitions,MIT
+scroll-driven-playground,Scroll-Driven Animations Playground,动效库与词典,https://toolipedia.app/css-scroll-driven-animations-playground,资源索引,,,,,,,,
+useui-scroll-playground,useUI Scroll Playground,动效库与词典,https://useui.dev/tools/scroll-animation-playground,资源索引,,,,,,,,
+sidebar-io,Sidebar,中文案例与跟踪名单,https://sidebar.io,资源索引,,,,,,,,
+smashing-magazine,Smashing Magazine,中文案例与跟踪名单,https://www.smashingmagazine.com,资源索引,,,,,,,,
+pixels-of-the-week,Pixels of the Week,中文案例与跟踪名单,https://stephaniewalter.design,资源索引,Stéphanie Walter,,,,,,,
+dive-club,Dive Club,中文案例与跟踪名单,https://www.dive.club/,资源索引,,,,,,,,
+juxtopposed-ui-course,Juxtopposed《最短UI/UX课程》,交互式教程,https://www.youtube.com/watch?v=wIuVvCuiJhU,资源索引,Juxtopposed,,,,,,,
+beiyu-juejin-motion,BeiYu北煜《网页动效与AI前端实战》,中文案例与跟踪名单,https://juejin.cn/column/7716747648962691110,资源索引,BeiYu北煜,,,,,,,
+zhangxinxu,张鑫旭-鑫空间,中文案例与跟踪名单,https://www.zhangxinxu.com,资源索引,张鑫旭,,,,,,,
+w3cplus,W3Cplus（大漠）,中文案例与跟踪名单,https://www.w3cplus.com,资源索引,大漠,,,,,,,
+naive-ui,Naive UI,UI组件库,https://www.naiveui.com,资源索引,,补充关联,Organization,tusen-ai,tusen-ai,https://github.com/tusen-ai,https://github.com/tusen-ai/naive-ui,MIT
+element-plus,Element Plus,UI组件库,https://element-plus.org,资源索引,,补充关联,Organization,element-plus,Element Plus,https://github.com/element-plus,https://github.com/element-plus/element-plus,MIT
+zcool,站酷 ZCOOL,中文案例与跟踪名单,https://www.zcool.com.cn,资源索引,,,,,,,,
+ui-cn,UI中国,中文案例与跟踪名单,https://www.ui.cn,资源索引,,,,,,,,
+huaban,花瓣网,中文案例与跟踪名单,https://huaban.com,资源索引,,,,,,,,
+iconfont,iconfont阿里巴巴矢量图标库,素材与字体,https://www.iconfont.cn,资源索引,,,,,,,,
+js-design,即时设计,设计工具,https://js.design,资源索引,,,,,,,,
+mastergo,MasterGo,设计工具,https://mastergo.com,资源索引,,,,,,,,
+figma-cool,Figma.cool,中文案例与跟踪名单,https://figma.cool,资源索引,,,,,,,,
+aotu-lab,凹凸实验室（京东）,中文案例与跟踪名单,https://aotu.io,资源索引,,,,,,,,
+tencent-cdc,腾讯CDC/ISUX,中文案例与跟踪名单,https://cdc.tencent.com,资源索引,,,,,,,,
+ascoders-weekly,前端精读周刊,中文案例与跟踪名单,https://github.com/ascoders/weekly,资源索引,,原链接,User,ascoders,黄子毅,https://github.com/ascoders,https://github.com/ascoders/weekly,
+ruanyf-weekly,阮一峰科技爱好者周刊,中文案例与跟踪名单,https://github.com/ruanyf/weekly,资源索引,,原链接,User,ruanyf,Ruan YiFeng,https://github.com/ruanyf,https://github.com/ruanyf/weekly,
+qiwu-weekly,奇舞周刊,中文案例与跟踪名单,https://weekly.75team.com,资源索引,,,,,,,,
+design-skill-lab-catalog,Design Skill Lab Catalogue中文分区,中文案例与跟踪名单,https://caocong1.github.io/design-skill-lab/catalog/?domain=general&section=zh-communities,资源索引,,补充关联,User,caocong1,,https://github.com/caocong1,https://github.com/caocong1/design-skill-lab,MIT
+x-shadcn,'@shadcn,中文案例与跟踪名单,https://x.com/shadcn,关注名单,'@shadcn,,,,,,,
+x-pacocoursey,'@pacocoursey,中文案例与跟踪名单,https://x.com/pacocoursey,关注名单,'@pacocoursey,,,,,,,
+x-joshpuckett,'@joshpuckett,中文案例与跟踪名单,https://x.com/joshpuckett,关注名单,'@joshpuckett,,,,,,,
+x-ibelick,'@Ibelick,中文案例与跟踪名单,https://x.com/Ibelick,关注名单,'@Ibelick,,,,,,,
+x-raphaelsalaja,'@raphaelsalaja,中文案例与跟踪名单,https://x.com/raphaelsalaja,关注名单,'@raphaelsalaja,,,,,,,
+x-jh3yy,'@jh3yy,中文案例与跟踪名单,https://x.com/jh3yy,关注名单,'@jh3yy,,,,,,,
+x-pqoqubbw,'@pqoqubbw,中文案例与跟踪名单,https://x.com/pqoqubbw,关注名单,'@pqoqubbw,,,,,,,
+x-cassiecodes,'@cassiecodes,中文案例与跟踪名单,https://x.com/cassiecodes,关注名单,'@cassiecodes,,,,,,,
+x-rsms,'@rsms,中文案例与跟踪名单,https://x.com/rsms,关注名单,'@rsms,,,,,,,
+x-benjitaylor,'@benjitaylor,中文案例与跟踪名单,https://x.com/benjitaylor,关注名单,'@benjitaylor,,,,,,,
+x-60fpsdesign,'@60fpsdesign,中文案例与跟踪名单,https://x.com/60fpsdesign,关注名单,'@60fpsdesign,,,,,,,
+x-collectui,'@CollectUI,中文案例与跟踪名单,https://x.com/CollectUI,关注名单,'@CollectUI,,,,,,,
+x-bestdesignsonx,'@bestdesignsonx,中文案例与跟踪名单,https://x.com/bestdesignsonx,关注名单,'@bestdesignsonx,,,,,,,
+x-davidhaz,'@davidhaz,中文案例与跟踪名单,https://x.com/davidhaz,关注名单,'@davidhaz,,,,,,,
+x-argyleink,'@argyleink,中文案例与跟踪名单,https://x.com/argyleink,关注名单,'@argyleink,,,,,,,
+x-shadeed9,'@shadeed9,中文案例与跟踪名单,https://x.com/shadeed9,关注名单,'@shadeed9,,,,,,,
+x-dariosolenne,'@dariosolenne,中文案例与跟踪名单,https://x.com/dariosolenne,关注名单,'@dariosolenne,,,,,,,
+beautiful-ui,Beautiful UI,AI界面组件,https://www.beautifului.dev/,资源索引,,,,,,,,
+rare-ui,Rare UI,UI组件库,https://rareui.com,资源索引,,补充关联,User,swamimalode07,Swami Malode,https://github.com/swamimalode07,https://github.com/swamimalode07/rare-ui,
+skiper-ui,Skiper UI,UI组件库,https://skiper-ui.com/,资源索引,Gxuri,,,,,,,
+motion-primitives,Motion Primitives,动效库与词典,https://motion-primitives.com/,资源索引,,补充关联,User,ibelick,Julien Thibeaut,https://github.com/ibelick,https://github.com/ibelick/motion-primitives,MIT
+animate-ui,Animate UI,动效库与词典,https://animate-ui.com/,资源索引,,补充关联,User,imskyleen,Elliot Sutton,https://github.com/imskyleen,https://github.com/imskyleen/animate-ui,
+canvas-ui,Canvas UI,UI组件库,https://canvasui.dev/,资源索引,,补充关联,User,DavidHDev,David,https://github.com/DavidHDev,https://github.com/DavidHDev/canvas-ui,
+inspira-ui,Inspira UI,UI组件库,https://inspira-ui.com/,资源索引,,补充关联,Organization,unovue,unovue,https://github.com/unovue,https://github.com/unovue/inspira-ui,MIT
+uiverse,Uiverse,UI组件库,https://uiverse.io/,资源索引,,补充关联,Organization,uiverse-io,Uiverse.io,https://github.com/uiverse-io,https://github.com/uiverse-io/galaxy,MIT
+motionsites,MotionSites,灵感案例,https://motionsites.ai/,资源索引,,,,,,,,
+idiom-ui,Idiom,UI组件库,https://idiom.buddhsen.com,资源索引,,,,,,,,
+modui,ModUI,UI组件库,https://modui.online,资源索引,,,,,,,,
+astryx,Meta Astryx,设计规范,https://github.com/meta/astryx,资源索引,,原链接,Organization,meta,Meta,https://github.com/meta,https://github.com/meta/astryx,MIT
+vercel-ui-sdk,Vercel UI SDK,UI组件库,https://github.com/vercel-labs/ui,资源索引,,原链接,Organization,vercel-labs,Vercel Labs,https://github.com/vercel-labs,https://github.com/vercel-labs/ui,Apache-2.0
+open-design,nexu-io/open-design,Agent Skill与DESIGN.md,https://github.com/nexu-io/open-design,资源索引,,原链接,Organization,nexu-io,OpenDesign,https://github.com/nexu-io,https://github.com/nexu-io/open-design,Apache-2.0
+stitch-skills,google-labs-code/stitch-skills,Agent Skill与DESIGN.md,https://github.com/google-labs-code/stitch-skills,资源索引,,原链接,Organization,google-labs-code,Google Labs Code,https://github.com/google-labs-code,https://github.com/google-labs-code/stitch-skills,Apache-2.0
+google-design-md,Google DESIGN.md,Agent Skill与DESIGN.md,https://github.com/google-labs-code/design.md,资源索引,,原链接,Organization,google-labs-code,Google Labs Code,https://github.com/google-labs-code,https://github.com/google-labs-code/design.md,Apache-2.0
+awesome-design-md,VoltAgent/awesome-design-md,Agent Skill与DESIGN.md,https://github.com/VoltAgent/awesome-design-md,资源索引,,原链接,Organization,VoltAgent,VoltAgent,https://github.com/VoltAgent,https://github.com/VoltAgent/awesome-design-md,MIT
+hallmark,Nutlope/hallmark,Agent Skill与DESIGN.md,https://github.com/Nutlope/hallmark,资源索引,,原链接,User,Nutlope,Hassan El Mghari,https://github.com/Nutlope,https://github.com/Nutlope/hallmark,MIT
+design-taste,madebymustafa/design-taste,Agent Skill与DESIGN.md,https://github.com/madebymustafa/design-taste,资源索引,,原链接,User,madebymustafa,Ghulam Mustafa,https://github.com/madebymustafa,https://github.com/madebymustafa/design-taste,MIT
+frontend-design-toolkit,wilwaldon前端设计工具包清单,Agent Skill与DESIGN.md,https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit,资源索引,,原链接,User,wilwaldon,Wil Waldon,https://github.com/wilwaldon,https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit,
+learn-taste,emilkowalski/skills learn-taste,Agent Skill与DESIGN.md,https://github.com/emilkowalski/skills/blob/main/skills/learn-taste/SKILL.md,资源索引,,原链接,User,emilkowalski,Emil Kowalski,https://github.com/emilkowalski,https://github.com/emilkowalski/skills,MIT
+extract-taste,ibelick/skills extract-taste,Agent Skill与DESIGN.md,https://github.com/ibelick/skills,资源索引,,原链接,User,ibelick,Julien Thibeaut,https://github.com/ibelick,https://github.com/ibelick/skills,MIT
+frontenddesignbasics,frontenddesignbasics,Agent Skill与DESIGN.md,https://github.com/br9704/frontenddesignbasics,资源索引,,原链接,User,br9704,Bruno Jaamaa,https://github.com/br9704,https://github.com/br9704/frontenddesignbasics,
+design-engineering-index,Design Engineering Index,中文案例与跟踪名单,https://egor.digital/design-engineers/,资源索引,,,,,,,,
+designeer,Designeer,中文案例与跟踪名单,https://signin.poke-like.com/designers,资源索引,,,,,,,,
+interface-craft,Interface Craft,交互式教程,https://interfacecraft.dev,资源索引,Josh Puckett,,,,,,,
+user-interface-wiki,User Interface Wiki,设计原理,https://userinterface.wiki,资源索引,,补充关联,User,raphaelsalaja,Raphael Salaja,https://github.com/raphaelsalaja,https://github.com/raphaelsalaja/userinterface-wiki,MIT
+dialkit,DialKit,设计工具,https://joshpuckett.me/dialkit,资源索引,Josh Puckett,,,,,,,
+scrolltide,Scrolltide,动效库与词典,https://scrolltide.co,资源索引,,,,,,,,
+animatix,Animatix,动效库与词典,https://animatix.dev,资源索引,,,,,,,,
+kinetics,Kinetics,动效库与词典,https://kinetics.colorion.co,资源索引,,补充关联,User,ckissi,Csaba Kissi,https://github.com/ckissi,https://github.com/ckissi/kinetics,
+microkit,MicroKit,动效库与词典,https://microkit.co,资源索引,,补充关联,User,henriquegpb,Henrique Barone,https://github.com/henriquegpb,https://github.com/henriquegpb/microkit,MIT
+interior-ui,interior,动效库与词典,https://github.com/ddoemonn/interior,资源索引,,原链接,User,ddoemonn,ozzy,https://github.com/ddoemonn,https://github.com/ddoemonn/interior,MIT
+smoothui,SmoothUI,UI组件库,https://github.com/educlopez/smoothui,资源索引,,原链接,User,educlopez,Edu Calvo,https://github.com/educlopez,https://github.com/educlopez/smoothui,MIT
+mapcn,mapcn,UI组件库,https://mapcn.dev,资源索引,,补充关联,User,AnmolSaini16,Anmoldeep Singh,https://github.com/AnmolSaini16,https://github.com/AnmolSaini16/mapcn,MIT
+uiable,UIAble,UI组件库,https://uiable.com,资源索引,,补充关联,Organization,codedthemes,CodedThemes,https://github.com/codedthemes,https://github.com/codedthemes/uiable,MIT
+prestigeui,Prestige UI,UI组件库,https://prestigeui.com,资源索引,,补充关联,User,vora-aryan,Vora Aryan,https://github.com/vora-aryan,https://github.com/vora-aryan/Prestige-UI,MIT
+cuedesign,Cue Design,UI组件库,https://cuedesign.com,资源索引,,,,,,,,
+great-ui,Great UI,UI组件库,https://great-ui.com,资源索引,,补充关联,User,Saurabh-2607,Saurabh Sharma,https://github.com/Saurabh-2607,https://github.com/Saurabh-2607/GreatUI,
+liquid-glass,Liquid Glass,动效库与词典,https://glass.samasante.com,资源索引,,,,,,,,
+theatrejs,Theatre.js,动效库与词典,https://www.theatrejs.com/,资源索引,,补充关联,Organization,theatre-js,Theatre.js,https://github.com/theatre-js,https://github.com/theatre-js/theatre,Apache-2.0
+unicorn-studio,Unicorn Studio,设计工具,https://www.unicorn.studio/,资源索引,,,,,,,,
+component-gallery,Component Gallery,UI组件库,https://component.gallery/,资源索引,,补充关联,User,inbn,Iain Bean,https://github.com/inbn,https://github.com/inbn/component-gallery,
+motionin-design,motionin.design,灵感案例,https://motionin.design,资源索引,,,,,,,,
+designbookmark-motion,Design Bookmark Motion,灵感案例,https://designbookmark.com/motion,资源索引,,,,,,,,
+interfaces-dev,interfaces.dev,交互式教程,https://interfaces.dev,资源索引,,,,,,,,
+squints,Squints,设计工具,https://squints.app,资源索引,,,,,,,,
+inspora,Inspora,灵感案例,https://inspora.design,资源索引,,,,,,,,
+collectui,Collect UI,灵感案例,https://collectui.com,资源索引,,,,,,,,
+curated-design,Curated Design,灵感案例,https://curated.design,资源索引,,,,,,,,
+thinkui,ThinkUI,Agent Skill与DESIGN.md,https://thinkui.xyz,资源索引,,,,,,,,
+uizze,Uizze,Agent Skill与DESIGN.md,https://github.com/uizze/uizze,资源索引,,原链接,Organization,uizze,Uizze,https://github.com/uizze,https://github.com/uizze/uizze,MIT
+no-slop-ui,No Slop UI,Agent Skill与DESIGN.md,https://github.com/LeoStehlik/no-slop-ui,资源索引,,原链接,User,LeoStehlik,Leo Stehlik,https://github.com/LeoStehlik,https://github.com/LeoStehlik/no-slop-ui,MIT
+design-anti-slop,Design Anti Slop,Agent Skill与DESIGN.md,https://github.com/prathameshagrawal/design-anti-slop,资源索引,,原链接,User,prathameshagrawal,Prathamesh,https://github.com/prathameshagrawal,https://github.com/prathameshagrawal/design-anti-slop,
+no-slop-design,No Slop Design,Agent Skill与DESIGN.md,https://github.com/agshinrajabov/no-slop-design,资源索引,,原链接,User,agshinrajabov,Agshin Rajabov,https://github.com/agshinrajabov,https://github.com/agshinrajabov/no-slop-design,MIT
+canvas-design,canvas-design (Anthropic),Agent Skill与DESIGN.md,https://github.com/anthropics/skills,资源索引,,原链接,Organization,anthropics,Anthropic,https://github.com/anthropics,https://github.com/anthropics/skills,
+iconly,Iconly,素材与字体,https://iconly.design,资源索引,,,,,,,,
+banani,Banani,AI界面组件,https://banani.co,资源索引,,,,,,,,
+bestfreefonts,Best Free Fonts,素材与字体,https://bestfreefonts.com,资源索引,,,,,,,,
+aiforui-skills,aiforui.dev/skills,Agent Skill与DESIGN.md,https://aiforui.dev/skills,资源索引,,,,,,,,
+text-effects-colorion,CSS Text Effects,动效库与词典,https://text-effects.colorion.co,资源索引,,补充关联,User,ckissi,Csaba Kissi,https://github.com/ckissi,https://github.com/ckissi/colorion-text-effects,
+3dicons,3Dicons,素材与字体,https://3dicons.co/,资源索引,,补充关联,User,realvjy,Vijay Verma,https://github.com/realvjy,https://github.com/realvjy/3dicons,CC0-1.0
+x-neropursue,'@neropursue,中文案例与跟踪名单,https://x.com/neropursue,关注名单,'@neropursue,,,,,,,
+x-himanshubuildss,'@himanshubuildss,中文案例与跟踪名单,https://x.com/himanshubuildss,关注名单,'@himanshubuildss,,,,,,,
+x-dionisdev_,'@dionisdev_,中文案例与跟踪名单,https://x.com/dionisdev_,关注名单,'@dionisdev_,,,,,,,
+x-mengto,'@MengTo,中文案例与跟踪名单,https://x.com/MengTo,关注名单,'@MengTo,,,,,,,
+x-nmyx888,'@nmyx888,中文案例与跟踪名单,https://x.com/nmyx888,关注名单,'@nmyx888,,,,,,,
+x-halfxai,'@halfxai,中文案例与跟踪名单,https://x.com/halfxai,关注名单,'@halfxai,,,,,,,
+x-jackluos3lpo,'@jackluos3lpo,中文案例与跟踪名单,https://x.com/jackluos3lpo,关注名单,'@jackluos3lpo,,,,,,,
+x-felixleezd,'@felixleezd,中文案例与跟踪名单,https://x.com/felixleezd,关注名单,'@felixleezd,,,,,,,
+pxt-front-end-playground,PXT Front-End Playground,交互式教程,https://pxttechstudio.com/website-tutorial/,资源索引,,,,,,,,
+csslib-modern-css,csslib Modern CSS 指南,交互式教程,https://csslib.github.io/site/modern-css/,资源索引,,,,,,,,
+learncoachassist-ux,LearnCoachAssist UX 交互课,交互式教程,https://learncoachassist.com/labs/intro-ux,资源索引,,,,,,,,
+handytechhelper-css-animation-playground,HandyTechHelper CSS Animation Playground,交互式教程,https://handytechhelper.com/tools/css-animation-playground/,资源索引,,,,,,,,
+kole-jain-every-ui-ux-concept,Kole Jain《Every UI/UX Concept Explained in Under 10 Minutes》,交互式教程,https://www.youtube.com/watch?v=EcbgbKtOELY,资源索引,Kole Jain,,,,,,,
+apple-wwdc26-principles-of-great-design,Apple WWDC26《Principles of great design》,设计原理,https://www.youtube.com/watch?v=Xa9L2yx_QH8,资源索引,,,,,,,,
+design-radar-awwwards,Design Radar（Awwwards 实证研究）,设计原理,https://skillmd.com/skills/jdubb118/design-radar,资源索引,,,,,,,,
+ui-fundamentals-skill,ui-fundamentals Skill,设计原理,https://forgejo.oskr.one/mocos/ai-tools/src/commit/e2736170518501bda1dbab1e64c9468d32be1e24/.agents/skills/ui-fundamentals/SKILL.md,资源索引,,,,,,,,
+uxcel-core-ui-components,Uxcel《Core UI Components》,设计原理,https://uxcel.com/courses/ui-components-n-patterns,资源索引,,,,,,,,
+kibo-ui,Kibo UI,UI组件库,https://www.kibo-ui.com,资源索引,,补充关联,Organization,shadcnblocks,Shadcnblocks.com,https://github.com/shadcnblocks,https://github.com/shadcnblocks/kibo,MIT
+eldora-ui,Eldora UI,UI组件库,https://www.eldoraui.site,资源索引,,补充关联,User,karthikmudunuri,Mudunuri bhaskara karthikeya varma,https://github.com/karthikmudunuri,https://github.com/karthikmudunuri/eldoraui,MIT
+animata,Animata,UI组件库,https://animata.design,资源索引,,补充关联,Organization,codse,Codse,https://github.com/codse,https://github.com/codse/animata,MIT
+hover-dev,Hover.dev,UI组件库,https://hover.dev,资源索引,,,,,,,,
+ui-layouts,UI Layouts,UI组件库,https://www.ui-layouts.com/,资源索引,,补充关联,Organization,ui-layouts,ui-layouts,https://github.com/ui-layouts,https://github.com/ui-layouts/uilayouts,MIT
+vue-bits,Vue Bits,UI组件库,https://vue-bits.dev,资源索引,,补充关联,User,DavidHDev,David,https://github.com/DavidHDev,https://github.com/DavidHDev/vue-bits,
+reui,ReUI,UI组件库,https://reui.io,资源索引,,补充关联,Organization,keenthemes,Keenthemes Inc,https://github.com/keenthemes,https://github.com/keenthemes/reui,MIT
+nuxt-ui,Nuxt UI,UI组件库,https://ui.nuxt.com,资源索引,,补充关联,Organization,nuxt,Nuxt,https://github.com/nuxt,https://github.com/nuxt/ui,MIT
+numberflow,NumberFlow,UI组件库,https://number-flow.barvian.me,资源索引,,补充关联,User,barvian,Max Barvian,https://github.com/barvian,https://github.com/barvian/number-flow,MIT
+sonner,Sonner,UI组件库,https://sonner.emilkowal.ski,资源索引,,补充关联,User,emilkowalski,Emil Kowalski,https://github.com/emilkowalski,https://github.com/emilkowalski/sonner,MIT
+jelly-ui,Jelly UI,动效库与词典,https://jelly-ui.com/,资源索引,,,,,,,,
+performative-ui,Performative UI,动效库与词典,https://vorpus.github.io/performativeUI/,资源索引,,补充关联,User,vorpus,Li Zhang,https://github.com/vorpus,https://github.com/vorpus/performativeUI,
+react-motionkit,React MotionKit,动效库与词典,https://www.producthunt.com/products/react-motionkit,资源索引,,,,,,,,
+specular,Specular,动效库与词典,https://www.producthunt.com/products/specular-3,资源索引,,,,,,,,
+keyframery,Keyframery,动效库与词典,https://www.producthunt.com/products/keyframery,资源索引,,补充关联,Organization,keyframery,keyframery,https://github.com/keyframery,https://github.com/keyframery/keyframery,MIT
+dinggao,Dinggao（定稿）,动效库与词典,https://www.producthunt.com/products/dinggao,资源索引,,补充关联,User,VaneAi888,韦恩Vane,https://github.com/VaneAi888,https://github.com/VaneAi888/dinggao-ui,
+supermotion-ui,Supermotion UI,动效库与词典,https://www.producthunt.com/products/supermotion-ui,资源索引,,,,,,,,
+evil-buttons,Evil Buttons,动效库与词典,https://github.com/BreezyHQ/evil-buttons,资源索引,,原链接,Organization,BreezyHQ,BreezyLabs,https://github.com/BreezyHQ,https://github.com/BreezyHQ/evil-buttons,Apache-2.0
+copilotkit,CopilotKit,AI界面组件,https://github.com/CopilotKit/CopilotKit,资源索引,,原链接,Organization,CopilotKit,CopilotKit,https://github.com/CopilotKit,https://github.com/CopilotKit/CopilotKit,MIT
+a2ui-google,A2UI（Google）,AI界面组件,https://github.com/a2ui-project/a2ui,资源索引,,原链接,Organization,a2ui-project,A2UI,https://github.com/a2ui-project,https://github.com/a2ui-project/a2ui,Apache-2.0
+json-render-vercel-labs,json-render（Vercel Labs）,AI界面组件,https://github.com/vercel-labs/json-render,资源索引,,原链接,Organization,vercel-labs,Vercel Labs,https://github.com/vercel-labs,https://github.com/vercel-labs/json-render,Apache-2.0
+apart,aparté,AI界面组件,https://github.com/apartejs/aparte,资源索引,,原链接,Organization,apartejs,apartejs,https://github.com/apartejs,https://github.com/apartejs/aparte,MIT
+lyra-ui,Lyra UI,AI界面组件,https://github.com/aceshooting/lyra-ui,资源索引,,原链接,User,aceshooting,Ace Shooting,https://github.com/aceshooting,https://github.com/aceshooting/lyra-ui,MIT
+openintelligentui-copilotkit,OpenIntelligentUI（CopilotKit）,AI界面组件,https://github.com/CopilotKit/OpenIntelligentUI,资源索引,,原链接,Organization,CopilotKit,CopilotKit,https://github.com/CopilotKit,https://github.com/CopilotKit/OpenIntelligentUI,MIT
+regards-design,regards.design,灵感案例,https://www.regards.design,资源索引,,,,,,,,
+one-page-love,One Page Love,灵感案例,https://onepagelove.com,资源索引,,,,,,,,
+screensdesign-ui-sources,ScreensDesign（原 UI Sources）,灵感案例,https://screensdesign.com,资源索引,,,,,,,,
+lapa-ninja,Lapa Ninja,灵感案例,https://lapa.ninja,资源索引,,,,,,,,
+landingfolio,Landingfolio,灵感案例,https://landingfolio.com,资源索引,,,,,,,,
+httpster,Httpster,灵感案例,https://httpster.net,资源索引,,,,,,,,
+css-design-awards,CSS Design Awards,灵感案例,https://www.cssdesignawards.com,资源索引,,,,,,,,
+colors-fonts-v5,Colors & Fonts v5,设计工具,https://www.producthunt.com/products/colors-and-fonts,资源索引,,,,,,,,
+csskit,csskit,设计工具,https://www.producthunt.com/products/csskit,资源索引,,,,,,,,
+penpot,Penpot,设计工具,https://penpot.app,资源索引,,补充关联,Organization,penpot,Penpot,https://github.com/penpot,https://github.com/penpot/penpot,MPL-2.0
+standby-design,Standby Design,设计工具,https://standby.design,资源索引,,,,,,,,
+brandsnap,BrandSnap,设计工具,https://www.producthunt.com/products/brandsnap-3,资源索引,,,,,,,,
+site-to-design-token,Site to Design Token,设计工具,https://www.producthunt.com/products/site-to-design-token,资源索引,,,,,,,,
+stylesbot,StylesBot,设计工具,https://stylesbot.app,资源索引,,,,,,,,
+dtcg-design-tokens-2025-10,DTCG Design Tokens 格式 2025.10,设计规范,https://w3c.github.io/cg-reports/design-tokens/CG-FINAL-format-20251028/,资源索引,,补充关联,Organization,design-tokens,Design Tokens Community Group,https://github.com/design-tokens,https://github.com/design-tokens/community-group,
+github-primer,GitHub Primer,设计规范,https://primer.style,资源索引,,补充关联,Organization,primer,Primer,https://github.com/primer,https://github.com/primer/css,MIT
+adobe-spectrum-2,Adobe Spectrum 2,设计规范,https://spectrum.adobe.com,资源索引,,补充关联,Organization,adobe,"Adobe, Inc.",https://github.com/adobe,https://github.com/adobe/spectrum-css,Apache-2.0
+gov-uk-design-system,GOV.UK Design System,设计规范,https://design-system.service.gov.uk,资源索引,,补充关联,Organization,alphagov,Government Digital Service,https://github.com/alphagov,https://github.com/alphagov/govuk-design-system,MIT
+arumwu-design-md-skill,arumwu/design-md-skill,Agent Skill与DESIGN.md,https://github.com/arumwu/design-md-skill,资源索引,,原链接,User,arumwu,,https://github.com/arumwu,https://github.com/arumwu/design-md-skill,MIT
+pacheche-design-anything,Pacheche/design-anything,Agent Skill与DESIGN.md,https://github.com/Pacheche/design-anything/,资源索引,,原链接,User,Pacheche,Francisco Rivarola,https://github.com/Pacheche,https://github.com/Pacheche/design-anything,MIT
+moddingflow-better-design,Moddingflow/better-design,Agent Skill与DESIGN.md,https://github.com/Moddingflow/better-design,资源索引,,原链接,User,Moddingflow,Whistle Lab.,https://github.com/Moddingflow,https://github.com/Moddingflow/better-design,MIT
+superdesigndev-superdesign-skill,superdesigndev/superdesign-skill,Agent Skill与DESIGN.md,https://github.com/superdesigndev/superdesign-skill,资源索引,,原链接,Organization,superdesigndev,Superdesign,https://github.com/superdesigndev,https://github.com/superdesigndev/superdesign-skill,MIT
+matheusmongarde-cara-propria,matheusmongarde/cara-propria,Agent Skill与DESIGN.md,https://github.com/matheusmongarde/cara-propria,资源索引,,原链接,User,matheusmongarde,Matheus Mongarde,https://github.com/matheusmongarde,https://github.com/matheusmongarde/cara-propria,MIT
+donkeyking01-tasteful-ui-skill,DonkeyKing01/tasteful-ui-skill,Agent Skill与DESIGN.md,https://github.com/DonkeyKing01/tasteful-ui-skill,资源索引,,原链接,User,DonkeyKing01,Qingyang Jin,https://github.com/DonkeyKing01,https://github.com/DonkeyKing01/tasteful-ui-skill,MIT
+chaff,Chaff,Agent Skill与DESIGN.md,https://www.producthunt.com/products/chaff,资源索引,,,,,,,,
+elyx,Elyx,Agent Skill与DESIGN.md,https://www.producthunt.com/products/elyx-2,资源索引,,,,,,,,
+aidesigner-desktop,AIDesigner Desktop,Agent Skill与DESIGN.md,https://www.producthunt.com/products/aidesigner/launches/aidesigner-desktop,资源索引,,,,,,,,
+magicos-by-magic-patterns,MagicOS by Magic Patterns,Agent Skill与DESIGN.md,https://hunted.Space/product/magicpatterns,资源索引,,,,,,,,
+paper-shaders,Paper Shaders,3D与可视化,https://shaders.paper.design/,资源索引,,补充关联,Organization,paper-design,paper design,https://github.com/paper-design,https://github.com/paper-design/shaders,Apache-2.0
+shaderpad,ShaderPad,3D与可视化,https://guibai.dev/a/7665780788496810038/en/,资源索引,,,,,,,,
+compute-toys,compute.toys,3D与可视化,https://atlas.justcallmebryan.com/sites/compute-toys,资源索引,,补充关联,Organization,compute-toys,compute.toys,https://github.com/compute-toys,https://github.com/compute-toys/compute.toys,MIT
+frapx-fx-canvas,frapx fx-canvas,3D与可视化,https://socket.dev/npm/package/@frapx/fx-canvas,资源索引,,,,,,,,
+chris-collins-shader-playground,Chris Collins Shader Playground,3D与可视化,https://geekychris.github.io/tools/shader/,资源索引,Chris Collins,,,,,,,
+wesl-shadertoy,wesl-shadertoy,3D与可视化,https://barafael.github.io/wesl-shadertoy/,资源索引,,补充关联,User,barafael,Rafael Bachmann,https://github.com/barafael,https://github.com/barafael/wesl-shadertoy,
+blockcharts,blockcharts,3D与可视化,https://medium.com/@boligolov/blockcharts-charts-you-snap-together-like-building-blocks-8b4b75d42745,资源索引,,,,,,,,
+design-atlas-3d-shaders,Design Atlas 3D与Shaders专题,3D与可视化,https://atlas.justcallmebryan.com/topics/3d-and-shaders,资源索引,,补充关联,User,sthbryan,Bryan Villafuerte,https://github.com/sthbryan,https://github.com/sthbryan/design-atlas,CC-BY-SA-4.0
+yongle,永乐 Yongle,素材与字体,https://github.com/manibookmark/Yongle,资源索引,,原链接,User,manibookmark,AI至简,https://github.com/manibookmark,https://github.com/manibookmark/Yongle,OFL-1.1
+maple-mono,Maple Mono,素材与字体,https://github.com/subframe7536/maple-font/,资源索引,,原链接,User,subframe7536,Song,https://github.com/subframe7536,https://github.com/subframe7536/maple-font,OFL-1.1
+fmicon,fmicon,素材与字体,https://github.com/Kakahaja07/fmicon,资源索引,,原链接,User,Kakahaja07,Prashant Sharma,https://github.com/Kakahaja07,https://github.com/Kakahaja07/fmicon,MIT
+runeicons,Runeicons,素材与字体,https://github.com/Runeicons/runeicons,资源索引,,原链接,Organization,Runeicons,Rune Lab,https://github.com/Runeicons,https://github.com/Runeicons/runeicons,
+hugeicons,Hugeicons,素材与字体,https://hugeicons.com/blog/development/best-open-source-icon-libraries,资源索引,,补充关联,User,hugeicons,Hugeicons,https://github.com/hugeicons,https://github.com/hugeicons/hugeicons-react,MIT
+tabler-icons,Tabler Icons,素材与字体,https://pikaicons.com/blog/best-free-icon-libraries,资源索引,,补充关联,Organization,tabler,Tabler,https://github.com/tabler,https://github.com/tabler/tabler-icons,MIT
+coco-ai,COCO《告别紫粉AI味》掘金,中文案例与跟踪名单,https://juejin.cn/post/7718670531814506506,资源索引,COCO,,,,,,,
+coco-6-css,COCO《6组原生CSS动效与提示词》+动廊,中文案例与跟踪名单,https://juejin.cn/post/7716747988886863923,资源索引,COCO,,,,,,,
+raunofreiberg,'@raunofreiberg,中文案例与跟踪名单,https://x.com/raunofreiberg,关注名单,'@raunofreiberg,,,,,,,
+emilkowalski,'@emilkowalski,中文案例与跟踪名单,https://x.com/emilkowalski,关注名单,'@emilkowalski,,,,,,,
+wattenberger,'@wattenberger,中文案例与跟踪名单,https://x.com/wattenberger,关注名单,'@wattenberger,,,,,,,
+glebich,'@glebich,中文案例与跟踪名单,https://x.com/glebich,关注名单,'@glebich,,,,,,,
+ui-archives,UI Archives设计工程师名单,中文案例与跟踪名单,https://www.uiarchives.com/categories/socials,资源索引,,,,,,,,
+meta-optimistic-vf-quest-navigator-ui,Meta 设计语言：Optimistic VF + 双主色按钮 / Quest Navigator UI,设计规范,https://www.shadcn.io/design/meta,资源索引,,,,,,,,
+figma-config-2025-make-sites-buzz,Figma Config 2025：Make / Sites / Buzz / Draw + Auto Layout Grid,设计工具,https://ux-news.com/figma-introduces-four-new-products-to-become-an-all-in-one-design-platform/,资源索引,,,,,,,,
+figma-config-2026-motion-code-layers,Figma Config 2026：Motion / Code Layers / Agent 写画布（MCP）,设计工具,https://fullstack.solidiq.dev/design/lessons/ds-whats-new-2025-2026,资源索引,,,,,,,,
+next-js-16-vercel-geist,Next.js 16 + Vercel Geist 默认化,设计工具,https://machineherald.io/article/2026-04/13-nextjs-162-ships-with-400-percent-faster-dev-startup-and-first-of-their-kind-ai-agent-devtools/,资源索引,,,,,,,,
+view-transitions-baseline-2025-10-2026,View Transitions 同文档 Baseline（2025-10）+ 跨文档（2026-12）,动效库与词典,https://ecorpit.com/interop-2026-web-platform-developer-guide/,资源索引,,,,,,,,
+css-anchor-positioning-baseline-2026-12,CSS Anchor Positioning 成 Baseline（2026-12，Firefox 162）,UI组件库,https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026,资源索引,,,,,,,,
+sibling-index-sibling-count-baseline-2026,sibling-index() / sibling-count() 原生交错动画（Baseline 2026-08）,动效库与词典,https://skilld.dev/gh/athevon/genjutsu/css-native/-/references/modern-css.md,资源索引,,,,,,,,
+popover-api-dialog-closedby-open-interop,Popover API + dialog closedby + :open（Interop 2026 重点）,UI组件库,https://web.dev/blog/interop-2026,资源索引,,,,,,,,
+starting-style-transition-behavior-allow-discret,'@starting-style + transition-behavior: allow-discrete（Baseline 2024，普及中）,动效库与词典,https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026,资源索引,,,,,,,,
+container-style-queries-baseline-2026-05,Container Style Queries 容器样式查询（Baseline 2026-05）,设计原理,https://ecorpit.com/interop-2026-web-platform-developer-guide/,资源索引,,,,,,,,
+contrast-color-baseline-2026-04,contrast-color() 自动对比色（Baseline 2026-04）,设计工具,https://web.dev/blog/interop-2026,资源索引,,,,,,,,
+appearance-base-select-chrome-135-safari,appearance: base-select 可定制下拉（Chrome 135+，Safari 27，Firefox 未跟）,UI组件库,https://redsurgetechnology.com/blog/css-wrapped-2026-features-guide,资源索引,,,,,,,,
+text-box-text-wrap-pretty-2026,text-box 修剪 + text-wrap: pretty（排版细节，2026 Baseline 进展）,交互式教程,https://www.uiarchives.com/blog/css-features-that-replace-javascript-2026,资源索引,,,,,,,,
+interop-2026-baseline,Interop 2026 / Baseline 状态总览（跟踪源）,中文案例与跟踪名单,https://web.dev/blog/interop-2026,资源索引,,,,,,,,
+huashu-design,huashu-design（花叔设计 Skill）,Agent Skill与DESIGN.md,https://github.com/alchaincyf/huashu-design,资源索引,,原链接,User,alchaincyf,花叔,https://github.com/alchaincyf,https://github.com/alchaincyf/huashu-design,MIT
+openui-wandb,OpenUI (W&B),AI界面组件,https://github.com/wandb/openui,资源索引,,原链接,Organization,wandb,Weights & Biases,https://github.com/wandb,https://github.com/wandb/openui,Apache-2.0
+lottie-motion-design-skill,LottieFiles motion-design-skill,动效库与词典,https://github.com/LottieFiles/motion-design-skill,资源索引,,原链接,Organization,LottieFiles,LottieFiles,https://github.com/LottieFiles,https://github.com/LottieFiles/motion-design-skill,MIT
+onlook,Onlook,设计工具,https://github.com/onlook-dev/onlook,资源索引,,原链接,Organization,onlook-dev,Onlook,https://github.com/onlook-dev,https://github.com/onlook-dev/onlook,Apache-2.0
+daisyui,daisyUI,UI组件库,https://github.com/saadeghi/daisyui,资源索引,,原链接,User,saadeghi,Pouya Saadeghi,https://github.com/saadeghi,https://github.com/saadeghi/daisyui,MIT
+style-dictionary,Style Dictionary,设计规范,https://github.com/style-dictionary/style-dictionary,资源索引,,原链接,Organization,style-dictionary,Style Dictionary,https://github.com/style-dictionary,https://github.com/style-dictionary/style-dictionary,Apache-2.0
+xboxyan-juejin,XboxYan（掘金）,中文案例与跟踪名单,https://juejin.cn/user/2371505314993198,资源索引,XboxYan,,,,,,,
+imber-gsap-juejin,imber《GSAP指南》（掘金）,交互式教程,https://juejin.cn/post/7457009872379179062,资源索引,imber,,,,,,,
+huangyi-element-ui-juejin,黄轶《Element-UI揭秘》（掘金）,设计原理,https://juejin.cn/post/6844903925632466951,资源索引,黄轶,,,,,,,
+fishui-juejin,闲鱼 FishUI（掘金）,中文案例与跟踪名单,https://juejin.cn/post/7199508018374033445,资源索引,,,,,,,,
+openmontage,OpenMontage,Agent视频制作,https://github.com/calesthio/OpenMontage,资源索引,,原链接,Organization,OpenMontageInc,OpenMontage,https://github.com/OpenMontageInc,https://github.com/OpenMontageInc/OpenMontage,AGPL-3.0
+remotion-skills,Remotion Agent Skills,Agent视频制作,https://github.com/remotion-dev/skills,资源索引,,原链接,Organization,remotion-dev,Remotion,https://github.com/remotion-dev,https://github.com/remotion-dev/skills,
+blender-mcp,MCP for Blender,3D与可视化,https://github.com/ahujasid/mcp-for-blender,资源索引,,原链接,User,ahujasid,,https://github.com/ahujasid,https://github.com/ahujasid/mcp-for-blender,GPL-3.0
+unity-mcp,Unity MCP (CoplayDev),3D与可视化,https://github.com/CoplayDev/unity-mcp,资源索引,,原链接,Organization,CoplayDev,Coplay,https://github.com/CoplayDev,https://github.com/CoplayDev/unity-mcp,MIT
+guizang-ppt-skill,归藏PPT Skill,Agent Skill与DESIGN.md,https://github.com/op7418/guizang-ppt-skill,资源索引,,原链接,User,op7418,歸藏,https://github.com/op7418,https://github.com/op7418/guizang-ppt-skill,AGPL-3.0
+garden-skills,Garden Skills,Agent Skill与DESIGN.md,https://github.com/ConardLi/garden-skills,资源索引,,原链接,User,ConardLi,ConardLi,https://github.com/ConardLi,https://github.com/ConardLi/garden-skills,MIT
+pixelfx,pixelfx,动效库与词典,https://github.com/patch-gg/pixelfx,资源索引,,原链接,Organization,patch-gg,patch,https://github.com/patch-gg,https://github.com/patch-gg/pixelfx,MIT
+oil-motion,Oil Motion,动效库与词典,https://github.com/oil-oil/oil-motion,资源索引,,原链接,User,oil-oil,Zhihuang Lin,https://github.com/oil-oil,https://github.com/oil-oil/oil-motion,MIT
+video-shotcraft,video-shotcraft,Agent视频制作,https://github.com/Vincentwei1021/video-shotcraft,资源索引,,原链接,User,Vincentwei1021,Yihao,https://github.com/Vincentwei1021,https://github.com/Vincentwei1021/video-shotcraft,Apache-2.0
+architecture-diagram-generator,Architecture Diagram Generator,设计工具,https://github.com/Cocoon-AI/architecture-diagram-generator,资源索引,,原链接,Organization,Cocoon-AI,Cocoon AI,https://github.com/Cocoon-AI,https://github.com/Cocoon-AI/architecture-diagram-generator,MIT
+logo-design-skill,Logo Design Skill,设计工具,https://github.com/kaankiziltug/logo-design-skill,资源索引,,原链接,User,kaankiziltug,Kaan Kızıltuğ,https://github.com/kaankiziltug,https://github.com/kaankiziltug/logo-design-skill,MIT
+nothing-design-skill,Nothing Design Skill,Agent Skill与DESIGN.md,https://github.com/dominikmartn/nothing-design-skill,资源索引,,原链接,User,dominikmartn,Dominik Martin,https://github.com/dominikmartn,https://github.com/dominikmartn/nothing-design-skill,MIT
+anything2explainer,anything2explainer,Agent视频制作,https://github.com/Vincentwei1021/anything2explainer,资源索引,,原链接,User,Vincentwei1021,Yihao,https://github.com/Vincentwei1021,https://github.com/Vincentwei1021/anything2explainer,
+claude-animated-shorts,Claude Animated Shorts,Agent视频制作,https://github.com/mromidev/claude-animated-shorts,资源索引,,原链接,User,mromidev,Mr omi,https://github.com/mromidev,https://github.com/mromidev/claude-animated-shorts,MIT
+anatomy-skill,Anatomy,3D与可视化,https://github.com/wheresryan22/anatomy,资源索引,,原链接,User,wheresryan22,Ryan,https://github.com/wheresryan22,https://github.com/wheresryan22/anatomy,MIT
+awesome-gamedev-agent-skills,Awesome Gamedev Agent Skills,Agent Skill与DESIGN.md,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,资源索引,,原链接,Organization,gamedev-skills,gamedev-skills,https://github.com/gamedev-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,Apache-2.0
+universal-modder,Universal Modder,Agent Skill与DESIGN.md,https://github.com/rehan-remade/universal-modder,资源索引,,原链接,User,rehan-remade,,https://github.com/rehan-remade,https://github.com/rehan-remade/universal-modder,MIT
+stageshow,Stageshow (benjitaylor/skills),Agent Skill与DESIGN.md,https://github.com/benjitaylor/skills,资源索引,,原链接,User,benjitaylor,Benji Taylor,https://github.com/benjitaylor,https://github.com/benjitaylor/skills,
+app-store-screenshots,app-store-screenshots (ParthJadhav),设计工具,https://github.com/ParthJadhav/app-store-screenshots,资源索引,,原链接,User,ParthJadhav,Parth Jadhav,https://github.com/ParthJadhav,https://github.com/ParthJadhav/app-store-screenshots,MIT
+aso-appstore-screenshots,aso-appstore-screenshots (adamlyttleapps),Agent Skill与DESIGN.md,https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots,资源索引,,原链接,User,adamlyttleapps,Adam Lyttle,https://github.com/adamlyttleapps,https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots,MIT
+goldie,Goldie (kacperkapusciak，现software-mansion-labs),Agent视频制作,https://github.com/software-mansion-labs/goldie,资源索引,,原链接,Organization,software-mansion-labs,Software Mansion Labs,https://github.com/software-mansion-labs,https://github.com/software-mansion-labs/goldie,
+product-launch-motion,product-launch-motion (AbubakrChan),Agent视频制作,https://github.com/AbubakrChan/product-launch-motion,资源索引,,原链接,User,AbubakrChan,Abubakr Chan,https://github.com/AbubakrChan,https://github.com/AbubakrChan/product-launch-motion,MIT
+huashu-motion,huashu-motion 花叔,Agent视频制作,https://github.com/alchaincyf/huashu-motion,资源索引,,原链接,User,alchaincyf,花叔,https://github.com/alchaincyf,https://github.com/alchaincyf/huashu-motion,MIT
+claude-motion-design,claude-motion-design (howseen-ai),Agent视频制作,https://github.com/howseen-ai/claude-motion-design,资源索引,,原链接,Organization,howseen-ai,Howseen,https://github.com/howseen-ai,https://github.com/howseen-ai/claude-motion-design,MIT
+motion-graphics-barty,motion-graphics (Barty-Bart),Agent视频制作,https://github.com/Barty-Bart/motion-graphics,资源索引,,原链接,User,Barty-Bart,Bart,https://github.com/Barty-Bart,https://github.com/Barty-Bart/motion-graphics,
+heygen-hyperframes,HyperFrames (HeyGen),Agent视频制作,https://github.com/heygen-com/hyperframes,资源索引,,原链接,Organization,heygen-com,HeyGen,https://github.com/heygen-com,https://github.com/heygen-com/hyperframes,Apache-2.0
+remotion,Remotion,Agent视频制作,https://github.com/remotion-dev/remotion,资源索引,,原链接,Organization,remotion-dev,Remotion,https://github.com/remotion-dev,https://github.com/remotion-dev/remotion,
+motion-canvas,Motion Canvas,Agent视频制作,https://github.com/motion-canvas/motion-canvas,资源索引,,原链接,Organization,motion-canvas,Motion Canvas,https://github.com/motion-canvas,https://github.com/motion-canvas/motion-canvas,MIT
+revideo,Revideo,Agent视频制作,https://github.com/midrender/revideo,资源索引,,原链接,Organization,midrender,Midrender,https://github.com/midrender,https://github.com/midrender/revideo,MIT
+manim-community,Manim Community Edition (ManimCE),Agent视频制作,https://github.com/ManimCommunity/manim,资源索引,,原链接,Organization,ManimCommunity,Manim Community,https://github.com/ManimCommunity,https://github.com/ManimCommunity/manim,MIT
+editly,Editly,Agent视频制作,https://github.com/mifi/editly,资源索引,,原链接,User,mifi,Mikael Finstad,https://github.com/mifi,https://github.com/mifi/editly,MIT
+moviepy,MoviePy,Agent视频制作,https://github.com/Zulko/moviepy,资源索引,,原链接,User,Zulko,,https://github.com/Zulko,https://github.com/Zulko/moviepy,MIT
+auto-editor,Auto-Editor,Agent视频制作,https://github.com/wyattblue/auto-editor,资源索引,,原链接,User,WyattBlue,WyattBlue,https://github.com/WyattBlue,https://github.com/WyattBlue/auto-editor,Unlicense
+mediabunny,Mediabunny,Agent视频制作,https://github.com/Vanilagy/mediabunny,资源索引,,原链接,User,Vanilagy,David P.,https://github.com/Vanilagy,https://github.com/Vanilagy/mediabunny,MPL-2.0
+ffmpeg-wasm,ffmpeg.wasm,Agent视频制作,https://github.com/ffmpegwasm/ffmpeg.wasm,资源索引,,原链接,Organization,ffmpegwasm,ffmpeg.wasm,https://github.com/ffmpegwasm,https://github.com/ffmpegwasm/ffmpeg.wasm,MIT
+moneyprinterturbo,MoneyPrinterTurbo,Agent视频制作,https://github.com/harry0703/MoneyPrinterTurbo,资源索引,,原链接,User,harry0703,Harry,https://github.com/harry0703,https://github.com/harry0703/MoneyPrinterTurbo,MIT
+ffmpeg-skill,ffmpeg-skill,Agent视频制作,https://github.com/kajisho5/ffmpeg-skill,资源索引,,原链接,User,kajisho5,Shogo Kajiyama,https://github.com/kajisho5,https://github.com/kajisho5/ffmpeg-skill,MIT
+video-use,video-use (browser-use),Agent视频制作,https://github.com/browser-use/video-use,资源索引,,原链接,Organization,browser-use,Browser Use,https://github.com/browser-use,https://github.com/browser-use/video-use,MIT
+whisperx,WhisperX,Agent视频制作,https://github.com/m-bain/whisperX,资源索引,,原链接,User,m-bain,Max Bain,https://github.com/m-bain,https://github.com/m-bain/whisperX,BSD-2-Clause
+faster-whisper,faster-whisper,Agent视频制作,https://github.com/SYSTRAN/faster-whisper,资源索引,,原链接,Organization,SYSTRAN,SYSTRAN,https://github.com/SYSTRAN,https://github.com/SYSTRAN/faster-whisper,MIT
+auto-captions-skill,Auto Captions Skill,Agent视频制作,https://github.com/social-media-skills/auto-captions-skill,资源索引,,原链接,Organization,social-media-skills,Social Media Skills,https://github.com/social-media-skills,https://github.com/social-media-skills/auto-captions-skill,MIT
+edge-tts,edge-tts,Agent视频制作,https://github.com/rany2/edge-tts,资源索引,,原链接,User,rany2,,https://github.com/rany2,https://github.com/rany2/edge-tts,
+kokoro-tts,Kokoro-82M,Agent视频制作,https://github.com/hexgrad/kokoro,资源索引,,原链接,User,hexgrad,,https://github.com/hexgrad,https://github.com/hexgrad/kokoro,Apache-2.0
+cosyvoice,CosyVoice,Agent视频制作,https://github.com/QwenAudio/CosyVoice,资源索引,,原链接,Organization,QwenAudio,QwenAudio,https://github.com/QwenAudio,https://github.com/QwenAudio/CosyVoice,Apache-2.0
+fish-speech,Fish Speech,Agent视频制作,https://github.com/fishaudio/fish-speech,资源索引,,原链接,Organization,fishaudio,Fish Audio,https://github.com/fishaudio,https://github.com/fishaudio/fish-speech,
+pyjianyingdraft,pyJianYingDraft,Agent视频制作,https://github.com/GuanYixuan/pyJianYingDraft,资源索引,,原链接,User,GuanYixuan,Gary318,https://github.com/GuanYixuan,https://github.com/GuanYixuan/pyJianYingDraft,Apache-2.0

@@ -6,6 +6,8 @@
 
 ## English
 
+Thanks to the authors and maintainers whose work informs these guides. See [Acknowledgements](ACKNOWLEDGEMENTS.md) and the [source ledger](data/credits.csv) for credits and links.
+
 Turn **408 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
 
 Core idea: **every effect has a name.** Name the term first, give parameters second, verify last — never just say "make it more premium / smoother".
@@ -82,6 +84,8 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 <a id="中文"></a>
 
 ## 中文
+
+感谢公开分享设计经验、案例和代码的作者与团队。查看 [致谢名单](ACKNOWLEDGEMENTS.md) 和 [408 条来源明细](data/credits.csv)，可按资源 ID 查找出处。
 
 把 **408 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
