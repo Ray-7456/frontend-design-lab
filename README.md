@@ -2,7 +2,7 @@
 
 **从一句需求到能落地的界面。** · **Go from a rough brief to a working interface.**
 
-[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.2.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
+[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.3.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
 
 | ① 先选方向 · Choose a direction | ② 再看首屏 · See the result |
 | --- | --- |
@@ -10,11 +10,20 @@
 
 [观看 40 秒双语演示 / Watch the bilingual demo](https://github.com/Ray-7456/agent-launch-film#中文) · 案例由 Agent Launch Film 编排，图片另行生成。The demo uses scripted motion and separately generated photography.
 
-**v1.2.0 · 新增 26 条资源 / 26 new resources**
+## v1.3.0 · 查一个交互，拿到可以调的参数
 
-试试「把结账改成三步，回退时保留输入，提交失败时聚焦错误字段」。[查看场景提示词](references/terms.md#2026-12-28--按场景使用术语) · [DeepSeek Harness 版](https://github.com/Ray-7456/dsh-design-and-film)
+> 帮我做一个聊天审批卡。展示等待、批准、拒绝和失败四种状态，拒绝后不能调用工具。先给我验收步骤。
 
-Try a three-step checkout with back navigation and focus recovery. This update also covers chat approvals, voice feedback and design tokens.
+451 条资源均已关联交互说明，包括 54 条专门设计的示例和按 59 种机制归类的 397 条示例。[DSH 版](https://github.com/Ray-7456/dsh-design-and-film)提供相同的检索能力。运行下面的命令可查看 chatcn 的状态选项和流式输出间隔（10–120 ms，默认 40 ms）。
+
+```sh
+python -X utf8 scripts/find.py "聊天审批" --limit 2
+python -X utf8 scripts/find.py --demo chatcn
+```
+
+Python 3.10+，无需额外依赖。返回设计参考与参数，无需下载原网页。5 条共用链接的 CSS 资源已按实际主题调整，标为 `adapted`。离线页面本身不随包分发。
+
+**Search by interaction, then inspect one ID.** All 451 resources have interaction notes. The 54 custom examples and 397 examples across 59 patterns include state choices, control ranges where applicable and design prompts. The commands above work offline with Python 3.10+. The original HTML application is separate.
 
 <a id="english"></a>
 
@@ -197,7 +206,10 @@ frontend-design-lab/
 │   ├── prompt-templates.md     # 提示词模板
 │   ├── checklist.md            # 设计审查清单
 │   └── build-me.md             # Build Me 大白话访谈模式
+├── scripts/find.py            # 本地检索与交互参数查询
 └── data/
+    ├── interactions.json       # 每条资源的交互选项与参数
+    ├── credits.csv             # 来源与署名
     └── resources.json          # 全量 451 条结构化数据
 ```
 
