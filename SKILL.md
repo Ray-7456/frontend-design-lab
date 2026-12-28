@@ -2,7 +2,7 @@
 name: frontend-design-lab
 description: >-
   Frontend Design Lab（前端设计实验室）. Use when building or restyling landing pages, dashboards, web apps, AI chat interfaces, components or agent demos. Choose UI libraries, motion, typography, color, 3D, design tokens and data visualization resources. Turn vague design requests into concrete parameters, prompts and audits. Use Build Me for plain-language requests from beginners, then confirm the spec before implementing.
-  适合制作或调整前端页面、组件和动效，挑选设计资源，查找交互术语，生成提示词，检查网页排版和模板感。整合 13 类 425 条资源。用户不懂前端、只说“帮我做一个”时，先访谈再确认设计规格。
+  适合制作或调整前端页面、组件和动效，挑选设计资源，查找交互术语，生成提示词，检查网页排版和模板感。整合 13 类 451 条资源。用户不懂前端、只说“帮我做一个”时，先访谈再确认设计规格。
 ---
 
 # Frontend Design Lab
@@ -27,7 +27,7 @@ description: >-
 
 ## 场景路由决策表 Scenario Routing（先路由，再选型）
 
-不要在 425 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
+不要在 451 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
@@ -46,7 +46,19 @@ description: >-
 | 做产品宣传视频 Product Launch Video / 发布片 / 讲解视频 Explainer / 口播剪辑 Talking-head Editing | Agent视频制作 | HyperFrames / Remotion（代码化视频框架）；video-shotcraft / huashu-motion / product-launch-motion（宣传片skill）；video-use / auto-editor（口播粗剪）；WhisperX（词级字幕）；CosyVoice（中文配音） | 先定片型（宣传/讲解/口播）再选流水线：代码化框架可复现可改一帧，字幕配音用词级时间戳对齐，先出脚本分镜确认再渲染 |
 | 中文产品 Chinese Products / 国内案例 Local Cases | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
 
-路由后仍拿不准时：查 `data/resources.json`（425 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
+
+### 新增场景速查
+
+| 用户想做什么 | 优先查看 | 验收重点 |
+| --- | --- | --- |
+| 多步结账、预约向导 | React Aria Components、Create UI | 回退保留输入，切换步骤后焦点正确 |
+| AI 对话、工具审批、语音交互 | chatcn、OrbUI | 清楚区分等待、拒绝与失败，拒绝后不执行 |
+| 跨页面统一品牌 | Refero Styles、Formforge、theme-factory | 转成自有变量，检查文字对比度和字体回退 |
+| 需要可重复的操作验收 | webapp-testing、Design Skill | 用测试数据走通流程，记录失败位置与截图 |
+
+[按场景查看提示词](references/terms.md) · [查找来源与许可](data/credits.csv)。引用外部资料前核对原始许可，索引收录不代表可商用。
+
+路由后仍拿不准时：查 `data/resources.json`（451 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
 
 ## 工作流 Workflow
 
@@ -55,7 +67,7 @@ description: >-
 - 避开 AI 默认审美：紫蓝渐变堆砌、等权卡片墙、emoji 当图标、无层级的居中大标题。做换名测试：把产品名换掉还成立，就是模板，重做。
 
 ### 2. 按路由表查资源选型
-- 全量数据：`data/resources.json`（425 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
+- 全量数据：`data/resources.json`（451 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
 - 精选地图：[references/resources-map.md](references/resources-map.md)。
 - 选型原则：地基用成熟库，炫酷效果点名组件，AI 界面用专用件，灵感先看真实产品再看获奖站。选完必须说明为什么。
 

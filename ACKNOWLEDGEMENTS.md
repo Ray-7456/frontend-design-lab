@@ -1,6 +1,6 @@
 # 致谢 · Acknowledgements
 
-感谢把设计经验、代码和案例公开分享的作者、团队与社区。下表列出具体借鉴，完整的 [425 条来源明细](data/credits.csv) 按 [资源库](data/resources.json) 的 ID 对应，便于追溯和更正。
+感谢把设计经验、代码和案例公开分享的作者、团队与社区。下表列出具体借鉴，完整的 [451 条来源明细](data/credits.csv) 按 [资源库](data/resources.json) 的 ID 对应，便于追溯和更正。
 
 Thank you to the authors, maintainers and communities behind these resources. The [source ledger](data/credits.csv) maps every catalog ID to its source. Repository owners, credited authors and accounts we follow are listed separately. Inclusion does not imply code reuse, endorsement or permission to redistribute.
 
@@ -22,7 +22,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 
 ## 仓库与维护账号 · GitHub repositories
 
-截至 2026-12-27，219 条资源关联到 217 个不同仓库，涉及 97 个用户账号和 99 个组织账号。按仓库所有者去重，用户账号数不能代表实际作者人数。同一仓库可能对应多条资源。
+截至 2026-12-28，225 条资源关联到 220 个不同仓库，涉及 100 个用户账号和 99 个组织账号。按仓库所有者去重，用户账号数不能代表实际作者人数。同一仓库可能对应多条资源。
 
 明细区分资源本身的 GitHub 链接和补充关联的代码仓库。显示名取自公开资料，可能是别名。许可证标识来自 GitHub 仓库元数据，仅适用于相应仓库，具体使用范围请查阅原始条款。未核实的署名与许可在明细中留空。
 
@@ -30,6 +30,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 
 | 账号 | 公开显示名 | 相关仓库与许可 |
 | --- | --- | --- |
+| [@AayushPandey2](https://github.com/AayushPandey2) | Aayush Pandey | [frontend-skill](https://github.com/AayushPandey2/frontend-skill) MIT |
 | [@AbubakrChan](https://github.com/AbubakrChan) | Abubakr Chan | [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) MIT |
 | [@aceshooting](https://github.com/aceshooting) | Ace Shooting | [lyra-ui](https://github.com/aceshooting/lyra-ui) MIT |
 | [@adamlyttleapps](https://github.com/adamlyttleapps) | Adam Lyttle | [claude-skill-aso-appstore-screenshots](https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots) MIT |
@@ -52,6 +53,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@chilunlab](https://github.com/chilunlab) | CHILUN LAB | [chilun-ui](https://github.com/chilunlab/chilun-ui) MIT |
 | [@ckissi](https://github.com/ckissi) | Csaba Kissi | [kinetics](https://github.com/ckissi/kinetics) 见原仓库, [colorion-text-effects](https://github.com/ckissi/colorion-text-effects) 见原仓库 |
 | [@ConardLi](https://github.com/ConardLi) | ConardLi | [garden-skills](https://github.com/ConardLi/garden-skills) MIT |
+| [@csuyincs-creator](https://github.com/csuyincs-creator) | — | [dawnui](https://github.com/csuyincs-creator/dawnui) 见原仓库 |
 | [@Dammyjay93](https://github.com/Dammyjay93) | Oyindamola Akinleye | [interface-design](https://github.com/Dammyjay93/interface-design) MIT |
 | [@DavidHDev](https://github.com/DavidHDev) | David | [react-bits](https://github.com/DavidHDev/react-bits) 见原仓库, [canvas-ui](https://github.com/DavidHDev/canvas-ui) 见原仓库, [vue-bits](https://github.com/DavidHDev/vue-bits) 见原仓库 |
 | [@ddoemonn](https://github.com/ddoemonn) | ozzy | [interior](https://github.com/ddoemonn/interior) MIT |
@@ -116,6 +118,7 @@ Thank you to the authors, maintainers and communities behind these resources. Th
 | [@starc007](https://github.com/starc007) | Saurabh | [ui-components](https://github.com/starc007/ui-components) MIT |
 | [@sthbryan](https://github.com/sthbryan) | Bryan Villafuerte | [design-atlas](https://github.com/sthbryan/design-atlas) CC-BY-SA-4.0 |
 | [@subframe7536](https://github.com/subframe7536) | Song | [maple-font](https://github.com/subframe7536/maple-font) OFL-1.1 |
+| [@sumitttt4](https://github.com/sumitttt4) | Sumit Sharma | [Design-skill](https://github.com/sumitttt4/Design-skill) MIT |
 | [@swamimalode07](https://github.com/swamimalode07) | Swami Malode | [rare-ui](https://github.com/swamimalode07/rare-ui) 见原仓库 |
 | [@VaneAi888](https://github.com/VaneAi888) | 韦恩Vane | [dinggao-ui](https://github.com/VaneAi888/dinggao-ui) 见原仓库 |
 | [@Vanilagy](https://github.com/Vanilagy) | David P. | [mediabunny](https://github.com/Vanilagy/mediabunny) MPL-2.0 |

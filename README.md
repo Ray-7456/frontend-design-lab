@@ -2,13 +2,19 @@
 
 **从一句需求到能落地的界面。** · **Go from a rough brief to a working interface.**
 
-[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.1.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
+[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.2.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
 
 | ① 先选方向 · Choose a direction | ② 再看首屏 · See the result |
 | --- | --- |
 | ![同一家蛋糕店的三种风格](docs/directions-ZH.png) | ![酒红色蛋糕店商品预订页](docs/shop-ZH.png) |
 
 [观看 40 秒双语演示 / Watch the bilingual demo](https://github.com/Ray-7456/agent-launch-film#中文) · 案例由 Agent Launch Film 编排，图片另行生成。The demo uses scripted motion and separately generated photography.
+
+**v1.2.0 · 新增 26 条资源 / 26 new resources**
+
+试试「把结账改成三步，回退时保留输入，提交失败时聚焦错误字段」。[查看场景提示词](references/terms.md#2026-12-28--按场景使用术语) · [DeepSeek Harness 版](https://github.com/Ray-7456/dsh-design-and-film)
+
+Try a three-step checkout with back navigation and focus recovery. This update also covers chat approvals, voice feedback and design tokens.
 
 <a id="english"></a>
 
@@ -22,7 +28,7 @@ Expect a brief, a comparison and a spec you can implement. Give your coding assi
 
 [View the English design options](docs/directions-EN.png) · [See the selected design](docs/shop-EN.png) · [Authors and repositories](ACKNOWLEDGEMENTS.md)
 
-Turn **425 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
+Turn **451 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
 
 Core idea: **every effect has a name.** Name the term first, give parameters second, verify last — never just say "make it more premium / smoother".
 
@@ -37,8 +43,8 @@ Collecting resources is easy; knowing which one to pick is hard. This repo is no
 
 ### Features
 
-- 425 resources across 13 categories, each with why it's good, related terms, license, and verification date
-- Scenario routing table so agents don't search 425 entries blindly
+- 451 resources across 13 categories, each with why it's good, related terms, license, and verification date
+- Scenario routing table so agents don't search 451 entries blindly
 - Bilingual terminology glossary (term + plain-language explanation + how to say it to an agent)
 - Prompt templates for new pages, redesigns, animation, color, and typography
 - Design audit checklist and hard rules (type scale, spacing, contrast, motion timing…)
@@ -71,22 +77,22 @@ The agent routes by scenario, names terms and parameters, produces an executable
 
 `data/resources.json` is the full structured dataset, searchable directly. Fields: `id`, `name`, `url`, `category`, `tags`, `why_good`, `interactive`, `terms`, `update_source`, `license`, `verified_at`, `source`. Note: category values are in Chinese (see the table below).
 
-### Categories (13 categories, 425 resources)
+### Categories (13 categories, 451 resources)
 
 | Category | Count | What's inside |
 |---|---|---|
-| UI Component Libraries（UI组件库） | 61 | shadcn/ui, Radix, Mantine, Ant Design, Naive UI, daisyUI… |
+| UI Component Libraries（UI组件库） | 64 | shadcn/ui, Radix, Mantine, Ant Design, Naive UI, daisyUI… |
 | Chinese Cases & People to Follow（中文案例与跟踪名单） | 60 | Chinese authors, columns, big-tech design system postmortems |
-| Agent Skills & DESIGN.md（Agent Skill与DESIGN.md） | 55 | Design skills for agents, brand DESIGN.md files, de-AI tools |
-| Animation Libraries & Dictionaries（动效库与词典） | 37 | Motion, GSAP, transitions.dev, easing & transition dictionaries |
-| Inspiration & Case Studies（灵感案例） | 30 | Refero, Mobbin, Awwwards, real products and award sites |
-| Design Tools（设计工具） | 33 | Figma ecosystem, AI design tools, token tools |
-| Assets & Fonts（素材与字体） | 24 | Lucide icons, Chinese & Latin fonts, asset sites |
-| Interactive Tutorials（交互式教程） | 19 | Cuvii typography notes, Josh Comeau, Rauno Craft… |
-| Design Principles（设计原理） | 19 | Refactoring UI principles, Laws of UX, component architecture |
+| Agent Skills & DESIGN.md（Agent Skill与DESIGN.md） | 62 | Design skills for agents, brand DESIGN.md files, de-AI tools |
+| Animation Libraries & Dictionaries（动效库与词典） | 41 | Motion, GSAP, transitions.dev, easing & transition dictionaries |
+| Inspiration & Case Studies（灵感案例） | 32 | Refero, Mobbin, Awwwards, real products and award sites |
+| Design Tools（设计工具） | 34 | Figma ecosystem, AI design tools, token tools |
+| Assets & Fonts（素材与字体） | 26 | Lucide icons, Chinese & Latin fonts, asset sites |
+| Interactive Tutorials（交互式教程） | 20 | Cuvii typography notes, Josh Comeau, Rauno Craft… |
+| Design Principles（设计原理） | 20 | Refactoring UI principles, Laws of UX, component architecture |
 | 3D & Visualization（3D与可视化） | 22 | react-three-fiber, Paper Shaders, graphs and charts |
-| Design Guidelines（设计规范） | 18 | Apple HIG, Material 3, Style Dictionary, design.md format |
-| AI Interface Components（AI界面组件） | 15 | assistant-ui, A2UI, json-render, OpenUI, CopilotKit |
+| Design Guidelines（设计规范） | 21 | Apple HIG, Material 3, Style Dictionary, design.md format |
+| AI Interface Components（AI界面组件） | 17 | assistant-ui, A2UI, json-render, OpenUI, CopilotKit |
 | Agent Video Production（Agent视频制作） | 32 | HyperFrames, Remotion, video-shotcraft, huashu-motion, WhisperX, CosyVoice… |
 
 ### License
@@ -111,9 +117,9 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 
 **你会得到什么？** 先确认用户和任务，再比较设计方案。选好后得到可以执行的参数和检查方法。比如预约页先突出可选时间，让所选时间和回执保持一致，再分别检查窄屏、键盘操作与按钮反馈。
 
-**使用前注意**。索引可本地读取，查看外部案例需要联网。改代码需要有项目读写权限的助手。案例图、托管服务与云端生图不随包提供。请先备份项目，按原站许可使用字体、图片和组件。查看 [作者与仓库致谢](ACKNOWLEDGEMENTS.md) 和 [425 条来源明细](data/credits.csv)。
+**使用前注意**。索引可本地读取，查看外部案例需要联网。改代码需要有项目读写权限的助手。案例图、托管服务与云端生图不随包提供。请先备份项目，按原站许可使用字体、图片和组件。查看 [作者与仓库致谢](ACKNOWLEDGEMENTS.md) 和 [451 条来源明细](data/credits.csv)。
 
-把 **425 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
+把 **451 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
 核心思路：**效果都有名字。** 先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
 
@@ -160,22 +166,22 @@ python3 -c "import json; d=json.load(open('data/resources.json')); print([x['nam
 
 字段：`id`、`name`、`url`、`category`、`tags`、`why_good`（为什么好）、`interactive`（适合做成什么交互）、`terms`（相关术语）、`update_source`、`license`、`verified_at`、`source`。
 
-## 分类一览（13 大类，425 条）
+## 分类一览（13 大类，451 条）
 
 | 分类 | 条数 | 收什么 |
 |---|---|---|
-| UI组件库 | 61 | shadcn/ui、Radix、Mantine、Ant Design、Naive UI、daisyUI… |
+| UI组件库 | 64 | shadcn/ui、Radix、Mantine、Ant Design、Naive UI、daisyUI… |
 | 中文案例与跟踪名单 | 60 | 国内作者、专栏、大厂设计系统复盘、值得长期跟踪的人 |
-| Agent Skill与DESIGN.md | 55 | 给 Agent 用的设计 skill、品牌 DESIGN.md、去 AI 味工具 |
-| 动效库与词典 | 37 | Motion、GSAP、transitions.dev、缓动与转场词典 |
-| 灵感案例 | 30 | Refero、Mobbin、Awwwards、真实产品与获奖站 |
-| 设计工具 | 33 | Figma 及周边、AI 设计工具、token 工具 |
-| 素材与字体 | 24 | Lucide 图标、中英文字体、素材站 |
-| 交互式教程 | 19 | Cuvii 排版笔记、Josh Comeau、Rauno Craft… |
-| 设计原理 | 19 | Refactoring UI 原则、Laws of UX、组件库架构 |
+| Agent Skill与DESIGN.md | 62 | 给 Agent 用的设计 skill、品牌 DESIGN.md、去 AI 味工具 |
+| 动效库与词典 | 41 | Motion、GSAP、transitions.dev、缓动与转场词典 |
+| 灵感案例 | 32 | Refero、Mobbin、Awwwards、真实产品与获奖站 |
+| 设计工具 | 34 | Figma 及周边、AI 设计工具、token 工具 |
+| 素材与字体 | 26 | Lucide 图标、中英文字体、素材站 |
+| 交互式教程 | 20 | Cuvii 排版笔记、Josh Comeau、Rauno Craft… |
+| 设计原理 | 20 | Refactoring UI 原则、Laws of UX、组件库架构 |
 | 3D与可视化 | 22 | react-three-fiber、Paper Shaders、图谱与图表 |
-| 设计规范 | 18 | Apple HIG、Material 3、Style Dictionary、design.md 格式 |
-| AI界面组件 | 15 | assistant-ui、A2UI、json-render、OpenUI、CopilotKit |
+| 设计规范 | 21 | Apple HIG、Material 3、Style Dictionary、design.md 格式 |
+| AI界面组件 | 17 | assistant-ui、A2UI、json-render、OpenUI、CopilotKit |
 | Agent视频制作 | 32 | HyperFrames、Remotion、video-shotcraft、花叔huashu-motion、WhisperX、CosyVoice… |
 
 ## 仓库结构
@@ -192,7 +198,7 @@ frontend-design-lab/
 │   ├── checklist.md            # 设计审查清单
 │   └── build-me.md             # Build Me 大白话访谈模式
 └── data/
-    └── resources.json          # 全量 425 条结构化数据
+    └── resources.json          # 全量 451 条结构化数据
 ```
 
 ## 如何更新

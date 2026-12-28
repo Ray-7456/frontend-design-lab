@@ -8514,5 +8514,806 @@
     "license": "文章版权归作者",
     "verified_at": "2026-12-27",
     "source": "每日查新2026-12-27"
+  },
+  {
+    "id": "csswrapped",
+    "name": "CSS Wrapped 2026",
+    "url": "https://developer.chrome.com/blog/css-wrapped-2026-case-study",
+    "category": "交互式教程",
+    "tags": [
+      "focusgroup",
+      "Gap Decorations",
+      "text-fit"
+    ],
+    "why_good": "Chrome官方33个2026新特性交互演示站(chrome.dev/css-wrapped-2026)：focusgroup/gap decorations/text-fit等",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "focusgroup",
+        "term_zh": "原生焦点组",
+        "plain_explanation": "工具栏方向键导航浏览器包了，不用手写roving tabindex",
+        "agent_prompt": "给工具栏加方向键导航，先检测 focusgroup 支持，旧浏览器回退到 roving tabindex。标题放大至 200% 时不可截断。"
+      },
+      {
+        "term_en": "Gap Decorations",
+        "term_zh": "间隙装饰线",
+        "plain_explanation": "Grid/Flex间隙里直接画分隔线，不用给卡片加边框",
+        "agent_prompt": "给工具栏加方向键导航，先检测 focusgroup 支持，旧浏览器回退到 roving tabindex。标题放大至 200% 时不可截断。"
+      },
+      {
+        "term_en": "text-fit",
+        "term_zh": "文字自适应填充",
+        "plain_explanation": "标题字号自动缩放填满容器宽度",
+        "agent_prompt": "给工具栏加方向键导航，先检测 focusgroup 支持，旧浏览器回退到 roving tabindex。标题放大至 200% 时不可截断。"
+      }
+    ],
+    "update_source": "developer.chrome.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "mailconsistency",
+    "name": "MAIL 前端一致性方法",
+    "url": "https://x.com/Mail_1_Million/status/2136770229721718979",
+    "category": "设计原理",
+    "tags": [
+      "Consistency",
+      "Design Tokens"
+    ],
+    "why_good": "一致性方法论：先定义设计系统/token/组件约束再让 AI 生成页面，治每页一个样、拼起来不像一家人",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Consistency",
+        "term_zh": "一致性",
+        "plain_explanation": "同类元素同种做法，用户不用重新学。",
+        "agent_prompt": "提取两个页面的颜色和间距变量，统一同级按钮的尺寸与焦点态，列出兼容旧版的映射。"
+      },
+      {
+        "term_en": "Design Tokens",
+        "term_zh": "设计令牌",
+        "plain_explanation": "颜色/间距/圆角的命名变量，改一处全站生效。",
+        "agent_prompt": "提取两个页面的颜色和间距变量，统一同级按钮的尺寸与焦点态，列出兼容旧版的映射。"
+      }
+    ],
+    "update_source": "x.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "dawnui",
+    "name": "DawnUI",
+    "url": "https://github.com/csuyincs-creator/dawnui",
+    "category": "UI组件库",
+    "tags": [
+      "Interactive Component Gallery",
+      "MCP Component Lookup"
+    ],
+    "why_good": "387个可交互组件+10个完整应用演示+中英切换，Agent可经MCP查源码；PolyForm非商业许可，商用慎用",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Interactive Component Gallery",
+        "term_zh": "可交互组件画廊",
+        "plain_explanation": "不是截图墙，每个组件都能点能拖，看真实手感",
+        "agent_prompt": "先用组件示例验证键盘、禁用与加载状态。有 MCP 时按组件名查接口，未确认商用许可前仅做选型参考。"
+      },
+      {
+        "term_en": "MCP Component Lookup",
+        "term_zh": "MCP查组件",
+        "plain_explanation": "让Agent自己去库里搜组件源码再装",
+        "agent_prompt": "先用组件示例验证键盘、禁用与加载状态。有 MCP 时按组件名查接口，未确认商用许可前仅做选型参考。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "PolyForm 非商业许可，使用前核对原文",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "reactaria",
+    "name": "React Aria Components 1.23",
+    "url": "https://react-aria.adobe.com/releases/",
+    "category": "UI组件库",
+    "tags": [
+      "Wizard",
+      "Headless Primitives"
+    ],
+    "why_good": "Adobe无样式原语50+，1.23新增Wizard/ProgressList多步流程，30+语言与13种日历系统",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Wizard",
+        "term_zh": "向导式多步流程",
+        "plain_explanation": "像结账分步走，能回退到已完成步",
+        "agent_prompt": "把结账分成地址、配送、确认三步。回退后保留输入，失败时聚焦第一个错误字段。"
+      },
+      {
+        "term_en": "Headless Primitives",
+        "term_zh": "无样式原语",
+        "plain_explanation": "只给行为和无障碍，外观完全自己定",
+        "agent_prompt": "把结账分成地址、配送、确认三步。回退后保留输入，失败时聚焦第一个错误字段。"
+      }
+    ],
+    "update_source": "react-aria.adobe.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "createui",
+    "name": "Create UI 设计系统",
+    "url": "https://createui.co/docs/density",
+    "category": "UI组件库",
+    "tags": [
+      "Density",
+      "Shape Mode"
+    ],
+    "why_good": "Shape 形状模式一键改全站圆角、Density 密度三档间距（紧凑/默认/宽松），Figma 与 React token 对齐，带 Skill+MCP 给 Agent 用（2.0 beta）",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Density",
+        "term_zh": "密度",
+        "plain_explanation": "同一页面紧凑/默认/宽松三档间距，后台紧、营销页松",
+        "agent_prompt": "用同一组变量切换紧凑、标准、宽松三档密度，分别检查行高、圆角与点击区域。"
+      },
+      {
+        "term_en": "Shape Mode",
+        "term_zh": "形状模式",
+        "plain_explanation": "一个开关决定全站圆角性格，圆、方或胶囊",
+        "agent_prompt": "用同一组变量切换紧凑、标准、宽松三档密度，分别检查行高、圆角与点击区域。"
+      }
+    ],
+    "update_source": "createui.co",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "motionuikit",
+    "name": "MotionUIKit",
+    "url": "https://motionuikit.io/docs",
+    "category": "动效库与词典",
+    "tags": [
+      "Motion Score",
+      "Copy-in Animated Section"
+    ],
+    "why_good": "243个带动效的组件/区块/模板，CLI/提示词/MCP四种装法，带Motion Score性能分级",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Motion Score",
+        "term_zh": "动效性能分级",
+        "plain_explanation": "给动画打S到F分，贵的动效少用",
+        "agent_prompt": "为区块做一次 180ms 的淡入，记录低端设备帧耗时，减少动态效果时直接显示内容。"
+      },
+      {
+        "term_en": "Copy-in Animated Section",
+        "term_zh": "复制式动效区块",
+        "plain_explanation": "整段带动画的页面区块直接装进项目",
+        "agent_prompt": "为区块做一次 180ms 的淡入，记录低端设备帧耗时，减少动态效果时直接显示内容。"
+      }
+    ],
+    "update_source": "motionuikit.io",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "animeeditor",
+    "name": "Anime.js Editor",
+    "url": "https://www.producthunt.com/products/anime-js-editor/launches/anime-js-editor",
+    "category": "动效库与词典",
+    "tags": [
+      "Visual Keyframe Editor",
+      "Save-to-Code"
+    ],
+    "why_good": "浏览器里可视化调关键帧/缓动，改动直接写回Anime.js源码，Agent改代码编辑器同步",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Visual Keyframe Editor",
+        "term_zh": "可视化关键帧编辑器",
+        "plain_explanation": "拖时间轴调动画，不用改数字猜手感",
+        "agent_prompt": "给展开动画标出 0、100、220ms 三个关键帧，对比写回源码前后的差异，保持动作可逆。"
+      },
+      {
+        "term_en": "Save-to-Code",
+        "term_zh": "改动写回源码",
+        "plain_explanation": "可视化调整不是导出JSON，而是真代码",
+        "agent_prompt": "给展开动画标出 0、100、220ms 三个关键帧，对比写回源码前后的差异，保持动作可逆。"
+      }
+    ],
+    "update_source": "www.producthunt.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "p5js",
+    "name": "p5.js 创意编程",
+    "url": "https://p5js.org/copyright/",
+    "category": "动效库与词典",
+    "tags": [
+      "Sketch Loop",
+      "Canvas"
+    ],
+    "why_good": "Processing 的网页版：setup/draw 素描循环做生成艺术与交互图形，参数可调、鼠标可交互，入门友好",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Sketch Loop",
+        "term_zh": "素描循环",
+        "plain_explanation": "setup 准备一次、draw 每帧重画，像翻页动画",
+        "agent_prompt": "初始化画布一次，每帧只更新运动对象。切到后台时暂停循环，窗口变化后按比例重绘。"
+      },
+      {
+        "term_en": "Canvas",
+        "term_zh": "画布",
+        "plain_explanation": "用代码逐像素绘制的 2D/3D 区域。",
+        "agent_prompt": "初始化画布一次，每帧只更新运动对象。切到后台时暂停循环，窗口变化后按比例重绘。"
+      }
+    ],
+    "update_source": "p5js.org",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "d3motion",
+    "name": "D3 Motion Skill（Yash）",
+    "url": "https://x.com/heyyashd/status/2136170828745404822",
+    "category": "动效库与词典",
+    "tags": [
+      "Spring Physics",
+      "Tabular Numerals"
+    ],
+    "why_good": "弹簧物理替代默认缓动、同心圆角、等宽数字，治 AI 动效僵硬感；免费下载但无开源许可明示，商用谨慎",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Spring Physics",
+        "term_zh": "弹簧物理",
+        "plain_explanation": "stiffness 刚度 + damping 阻尼，决定弹性和回稳速度。",
+        "agent_prompt": "数字看板使用等宽数字，弹簧仅用于位置过渡。连续刷新三次，检查列宽不跳动。"
+      },
+      {
+        "term_en": "Tabular Numerals",
+        "term_zh": "等宽数字",
+        "plain_explanation": "数字宽度一致，数值变化时不左右跳动。",
+        "agent_prompt": "数字看板使用等宽数字，弹簧仅用于位置过渡。连续刷新三次，检查列宽不跳动。"
+      }
+    ],
+    "update_source": "x.com",
+    "license": "未明确开源许可",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "orbui",
+    "name": "OrbUI",
+    "url": "https://orbui.dev/compare/best-ai-ui-component-libraries",
+    "category": "AI界面组件",
+    "tags": [
+      "Agent State Animation",
+      "Voice Orb"
+    ],
+    "why_good": "33种语音光球+52种Agent状态动效+24种生图揭示，让AI在干什么一眼看懂",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Agent State Animation",
+        "term_zh": "Agent状态动效",
+        "plain_explanation": "思考/搜索/规划各有一种动法，不再只有一个转圈",
+        "agent_prompt": "把待机、聆听、处理中、失败映射为可区分的图形与文字。没有真实音量输入时只显示状态。"
+      },
+      {
+        "term_en": "Voice Orb",
+        "term_zh": "语音光球",
+        "plain_explanation": "一个会随音量呼吸的球表示在听/在想/在说",
+        "agent_prompt": "把待机、聆听、处理中、失败映射为可区分的图形与文字。没有真实音量输入时只显示状态。"
+      }
+    ],
+    "update_source": "orbui.dev",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "chatcn",
+    "name": "chatcn",
+    "url": "https://chatcn.dev/docs/components",
+    "category": "AI界面组件",
+    "tags": [
+      "Chat State Coverage",
+      "Tool Call UI"
+    ],
+    "why_good": "752个AI聊天/Agent组件，流式/审批/拒绝/报错/空态全画齐，shadcn CLI安装",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Chat State Coverage",
+        "term_zh": "聊天全状态覆盖",
+        "plain_explanation": "不只画成功态，等待/报错/被拒都有样子",
+        "agent_prompt": "为对话补齐空态、流式、待审批、拒绝、失败和重试。拒绝后不执行工具，重试时不能重复提交。"
+      },
+      {
+        "term_en": "Tool Call UI",
+        "term_zh": "工具调用界面",
+        "plain_explanation": "把Agent调了什么工具展开给人看",
+        "agent_prompt": "为对话补齐空态、流式、待审批、拒绝、失败和重试。拒绝后不执行工具，重试时不能重复提交。"
+      }
+    ],
+    "update_source": "chatcn.dev",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "hnformally",
+    "name": "HN, formally（每夜重设计）",
+    "url": "https://scasella.github.io/hn-formal/loop/",
+    "category": "灵感案例",
+    "tags": [
+      "Structural Redesign",
+      "Design Archive"
+    ],
+    "why_good": "每晚16个AI候选重设计HN首页并形式化证明内容不丢，80版存档可比结构/排版/配色",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Structural Redesign",
+        "term_zh": "结构性重设计",
+        "plain_explanation": "同一内容换信息架构，不只是换皮",
+        "agent_prompt": "保留标题、来源、分数和评论入口，给出两种列表层级，并逐项检查重排后是否遗漏内容。"
+      },
+      {
+        "term_en": "Design Archive",
+        "term_zh": "设计存档",
+        "plain_explanation": "每版留档打分，好坏可追溯",
+        "agent_prompt": "保留标题、来源、分数和评论入口，给出两种列表层级，并逐项检查重排后是否遗漏内容。"
+      }
+    ],
+    "update_source": "scasella.github.io",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "fineacts",
+    "name": "Fine Acts拆解（animorio）",
+    "url": "https://www.animorio.com/en/journal/fine-acts-how-its-made/",
+    "category": "灵感案例",
+    "tags": [
+      "Single Gesture System",
+      "Color-as-System"
+    ],
+    "why_good": "Awwwards SOTD 2026-12-13：纯色+单字体+一个上升手势重复全站，GSAP无WebGL",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Single Gesture System",
+        "term_zh": "单一手势系统",
+        "plain_explanation": "全站只用一种入场动作，重复成记忆点",
+        "agent_prompt": "用一个向上的动作连接首屏和章节标题，采用单一字体和一组主色，关掉动画后仍能识别层级。"
+      },
+      {
+        "term_en": "Color-as-System",
+        "term_zh": "色彩即系统",
+        "plain_explanation": "几个纯色命名成变量，轮换使用",
+        "agent_prompt": "用一个向上的动作连接首屏和章节标题，采用单一字体和一组主色，关掉动画后仍能识别层级。"
+      }
+    ],
+    "update_source": "www.animorio.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "specsnipe",
+    "name": "SpecSnipe",
+    "url": "https://www.producthunt.com/products/specsnipe/launches/specsnipe",
+    "category": "设计工具",
+    "tags": [
+      "UI Spec Capture",
+      "Design Token Export"
+    ],
+    "why_good": "2026-12-20发布：点选任意网页UI，生成像素级规格+Tailwind/shadcn蓝图+token喂给AI IDE",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "UI Spec Capture",
+        "term_zh": "界面规格捕获",
+        "plain_explanation": "点一下别人的组件，量出尺寸颜色间距成规格",
+        "agent_prompt": "只从获准使用的页面提取字号、颜色和间距，映射为项目变量，注明无法测量的属性。"
+      },
+      {
+        "term_en": "Design Token Export",
+        "term_zh": "设计令牌导出",
+        "plain_explanation": "把量到的样式导出成可复用变量",
+        "agent_prompt": "只从获准使用的页面提取字号、颜色和间距，映射为项目变量，注明无法测量的属性。"
+      }
+    ],
+    "update_source": "www.producthunt.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "dspicker",
+    "name": "大厂设计系统场景选型（抄大厂作业）",
+    "url": "https://x.com/bozhou_ai/status/2137130529535238498",
+    "category": "设计规范",
+    "tags": [
+      "Design System",
+      "FAB",
+      "Batch Actions",
+      "Toolbar"
+    ],
+    "why_good": "用 AI 做 UI 别凭空发挥，按场景抄大厂作业：移动端搜索与导航抄 Apple HIG 底部搜索栏、新建动作抄 Material 3 悬浮按钮 FAB、工具栏组织上传共享同步抄 Fluent 2、后台表格排序与批量操作抄 IBM Carbon；一次只选一套，不混搭",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Design System",
+        "term_zh": "设计系统",
+        "plain_explanation": "组件+规范+令牌一整套，保证全站长一个样；抄大厂作业就是按场景选一套现成的，一次只选一套不混搭",
+        "agent_prompt": "移动端新建动作与后台批量操作分别选型。只沿用一套组件规范，并验证键盘与触控路径。"
+      },
+      {
+        "term_en": "FAB",
+        "term_zh": "悬浮操作按钮（Floating Action Button）",
+        "plain_explanation": "浮在界面右下角的大圆按钮，只装最重要的那个新建动作，Material 3 的标志件",
+        "agent_prompt": "移动端新建动作与后台批量操作分别选型。只沿用一套组件规范，并验证键盘与触控路径。"
+      },
+      {
+        "term_en": "Batch Actions",
+        "term_zh": "批量操作",
+        "plain_explanation": "勾选多行后一次导出、删除、改状态，不用逐条点，后台表格的标配",
+        "agent_prompt": "移动端新建动作与后台批量操作分别选型。只沿用一套组件规范，并验证键盘与触控路径。"
+      },
+      {
+        "term_en": "Toolbar",
+        "term_zh": "工具栏",
+        "plain_explanation": "一排常用操作按钮按组排好（上传/共享/同步），装不下的收进溢出菜单，别全摊开",
+        "agent_prompt": "移动端新建动作与后台批量操作分别选型。只沿用一套组件规范，并验证键盘与触控路径。"
+      }
+    ],
+    "update_source": "x.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "uberbase",
+    "name": "Uber Base / Base Web",
+    "url": "https://baseweb.design/",
+    "category": "设计规范",
+    "tags": [
+      "Semantic Color",
+      "Design Tokens"
+    ],
+    "why_good": "黑白灰加语义色的克制系统，Base Web 开源实现；适合图片/地图为主、界面退后的产品（Base Web 维护模式，token 语言仍在）",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Semantic Color",
+        "term_zh": "语义色",
+        "plain_explanation": "颜色只表达意思——蓝是链接、红是负面、绿是正面，不拿来装饰",
+        "agent_prompt": "把地图之外的面板降为中性色，只给警告和当前操作保留语义色，并加文字说明。"
+      },
+      {
+        "term_en": "Design Tokens",
+        "term_zh": "设计令牌",
+        "plain_explanation": "颜色/间距/圆角的命名变量，改一处全站生效。",
+        "agent_prompt": "把地图之外的面板降为中性色，只给警告和当前操作保留语义色，并加文字说明。"
+      }
+    ],
+    "update_source": "baseweb.design",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "airbnbdls",
+    "name": "Airbnb DLS 设计语言",
+    "url": "https://airbnb.design/",
+    "category": "设计规范",
+    "tags": [
+      "Design Language System",
+      "Card"
+    ],
+    "why_good": "无公开完整文档站，靠官方设计博客文章学：统一视觉语言、卡片节奏与跨平台组件思路，同一套语言走遍手机平板桌面",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Design Language System",
+        "term_zh": "设计语言系统",
+        "plain_explanation": "不只是组件库，是全公司界面说话的共同语言",
+        "agent_prompt": "为列表卡片定义图片比例、标题和价格的优先级，手机单列、平板双列，保持相同阅读顺序。"
+      },
+      {
+        "term_en": "Card",
+        "term_zh": "卡片",
+        "plain_explanation": "将同一对象的内容和相关操作归在一起。",
+        "agent_prompt": "为列表卡片定义图片比例、标题和价格的优先级，手机单列、平板双列，保持相同阅读顺序。"
+      }
+    ],
+    "update_source": "airbnb.design",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "taste21",
+    "name": "21st Taste（给Agent品味）",
+    "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Design Taste Profile",
+      "Direction Canvas"
+    ],
+    "why_good": "2026-12-24发布：收藏喜欢的界面并写为什么，Agent设计前先读你的Taste，画布比方向",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Design Taste Profile",
+        "term_zh": "设计品味档案",
+        "plain_explanation": "把我喜欢什么、为什么喜欢存成Agent能读的档案",
+        "agent_prompt": "将三个偏好案例各提炼为一条可执行规则。保持文案不变，比较两个首屏的层级和密度。"
+      },
+      {
+        "term_en": "Direction Canvas",
+        "term_zh": "方向画布",
+        "plain_explanation": "几个设计方向并排比，评论一句出下一版",
+        "agent_prompt": "将三个偏好案例各提炼为一条可执行规则。保持文案不变，比较两个首屏的层级和密度。"
+      }
+    ],
+    "update_source": "www.producthunt.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "formforge",
+    "name": "Formforge（AayushPandey2/frontend-skill）",
+    "url": "https://github.com/AayushPandey2/frontend-skill",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Token Extraction",
+      "Contrast Verification"
+    ],
+    "why_good": "零依赖前端设计skill：抽token成DESIGN.md、OKLCH生成、WCAG对比度校验、浏览器验证",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Token Extraction",
+        "term_zh": "令牌抽取",
+        "plain_explanation": "把任意站拆成色板字阶间距圆角",
+        "agent_prompt": "先抽取颜色变量，再算正文对比度，低于 4.5:1 时提供调整值并复测深浅主题。"
+      },
+      {
+        "term_en": "Contrast Verification",
+        "term_zh": "对比度校验",
+        "plain_explanation": "深浅主题逐对查WCAG，不黑压黑",
+        "agent_prompt": "先抽取颜色变量，再算正文对比度，低于 4.5:1 时提供调整值并复测深浅主题。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "MIT",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "sumitdesign",
+    "name": "Design Skill（sumitttt4）",
+    "url": "https://github.com/sumitttt4/Design-skill",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Layered Design Guides",
+      "Measured UI Audit"
+    ],
+    "why_good": "33份分层指南(简报/方向/字体/组件/检查)+打开页面实测的checker，免费开源",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Layered Design Guides",
+        "term_zh": "分层设计指南",
+        "plain_explanation": "只加载当前任务需要的那几份，不全塞上下文",
+        "agent_prompt": "按任务、布局、组件和验收拆解设计。实测 375px 与 1440px 的溢出、字号和焦点可见性。"
+      },
+      {
+        "term_en": "Measured UI Audit",
+        "term_zh": "实测式UI审计",
+        "plain_explanation": "打开成品页面量一遍再打分，不是看代码猜",
+        "agent_prompt": "按任务、布局、组件和验收拆解设计。实测 375px 与 1440px 的溢出、字号和焦点可见性。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "MIT",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "refero-styles",
+    "name": "Refero Styles（给 Agent 的设计系统库）",
+    "url": "https://styles.refero.design",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Design Tokens",
+      "DESIGN.md"
+    ],
+    "why_good": "2000+ 真实产品风格拆成 token + DESIGN.md + Agent 提示指南，可复制喂给 Agent；注意是归一化解读、别 1:1 抄品牌",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Design Tokens",
+        "term_zh": "设计令牌",
+        "plain_explanation": "颜色/间距/圆角的命名变量，改一处全站生效。",
+        "agent_prompt": "从参考风格提炼字阶、留白和圆角并写入 DESIGN.md，保留自有品牌标识，避免照搬参考页面。"
+      },
+      {
+        "term_en": "DESIGN.md",
+        "term_zh": "设计系统文件",
+        "plain_explanation": "把颜色、字阶、间距写成 Markdown 喂给 Agent 先读再做。",
+        "agent_prompt": "从参考风格提炼字阶、留白和圆角并写入 DESIGN.md，保留自有品牌标识，避免照搬参考页面。"
+      }
+    ],
+    "update_source": "styles.refero.design",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "anthropic-theme-factory",
+    "name": "Anthropic theme-factory skill",
+    "url": "https://github.com/anthropics/skills",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Theme",
+      "Font Pairing"
+    ],
+    "why_good": "官方 skill：10 套预设主题（配色加字体搭配）套到页面/文档，也可现生成一套，换主题不乱配色",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Theme",
+        "term_zh": "主题",
+        "plain_explanation": "一套颜色字体的整体换装。",
+        "agent_prompt": "给页面试两组标题与正文字体组合，长标题和中文缺字场景都要测试回退字体。"
+      },
+      {
+        "term_en": "Font Pairing",
+        "term_zh": "字体搭配",
+        "plain_explanation": "标题定气质、正文保阅读，性格互补不打架。",
+        "agent_prompt": "给页面试两组标题与正文字体组合，长标题和中文缺字场景都要测试回退字体。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "anthropic-webapp-testing",
+    "name": "Anthropic webapp-testing skill",
+    "url": "https://github.com/anthropics/skills",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Visual QA",
+      "Playwright"
+    ],
+    "why_good": "官方 skill：Playwright 驱动本地网页点击、截图、读控制台，做前端视觉验收闭环",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Visual QA",
+        "term_zh": "视觉验收",
+        "plain_explanation": "真打开页面点一遍截图看，而不是只看代码",
+        "agent_prompt": "用 Playwright 走一遍填写、回退、修改和提交，核对回执，保留失败截图及控制台错误。"
+      },
+      {
+        "term_en": "Playwright",
+        "term_zh": "Playwright",
+        "plain_explanation": "浏览器自动化工具，能点击、截图、读控制台错误",
+        "agent_prompt": "用 Playwright 走一遍填写、回退、修改和提交，核对回执，保留失败截图及控制台错误。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "anthropic-brand-guidelines",
+    "name": "Anthropic brand-guidelines skill（模板）",
+    "url": "https://github.com/anthropics/skills",
+    "category": "Agent Skill与DESIGN.md",
+    "tags": [
+      "Brand Guidelines",
+      "Brand Identity"
+    ],
+    "why_good": "官方品牌规范 skill 范本：把品牌色/字体写成 skill，fork 换成自己品牌值即可，生成时强制引用",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Brand Guidelines",
+        "term_zh": "品牌规范",
+        "plain_explanation": "品牌色、字体、用法写成规矩，生成时自动遵守",
+        "agent_prompt": "把主色、字体、标志安全距离和禁用组合写进品牌规范，再检查页面是否有例外。"
+      },
+      {
+        "term_en": "Brand Identity",
+        "term_zh": "品牌身份",
+        "plain_explanation": "一个品牌可识别的视觉性格，颜色字重圆角共同构成。",
+        "agent_prompt": "把主色、字体、标志安全距离和禁用组合写进品牌规范，再检查页面是否有例外。"
+      }
+    ],
+    "update_source": "github.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "moreglyph",
+    "name": "MoreGlyph",
+    "url": "https://www.producthunt.com/products/moreglyph",
+    "category": "素材与字体",
+    "tags": [
+      "Animated Icon",
+      "Icon Grid Consistency"
+    ],
+    "why_good": "2026-12-26发布：10339个自带动效的图标，快捷键粘贴为SVG/React/Lottie，300个免费",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Animated Icon",
+        "term_zh": "动效图标",
+        "plain_explanation": "图标自己会动：水壶冒气、门会开",
+        "agent_prompt": "统一 24px 图标网格和描边，成功状态只播放一次动效，减少动态效果时保留静态符号。"
+      },
+      {
+        "term_en": "Icon Grid Consistency",
+        "term_zh": "图标网格一致性",
+        "plain_explanation": "三风格同一网格，混用不打架",
+        "agent_prompt": "统一 24px 图标网格和描边，成功状态只播放一次动效，减少动态效果时保留静态符号。"
+      }
+    ],
+    "update_source": "www.producthunt.com",
+    "license": "",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
+  },
+  {
+    "id": "pixelicons",
+    "name": "Pixel Icons",
+    "url": "https://www.producthunt.com/products/pixel-icons-2",
+    "category": "素材与字体",
+    "tags": [
+      "Pixel Icon",
+      "16×16 Grid"
+    ],
+    "why_good": "1100个像素图标+16×16编辑器，离线单文件，导出SVG/PNG，署名免费",
+    "interactive": true,
+    "terms": [
+      {
+        "term_en": "Pixel Icon",
+        "term_zh": "像素图标",
+        "plain_explanation": "16×16小格子画的复古图标，放大要保持锐利",
+        "agent_prompt": "以 16×16 网格画出图标，按整数倍缩放并检查像素边缘，操作按钮补充可访问名称。"
+      },
+      {
+        "term_en": "16×16 Grid",
+        "term_zh": "16格网格",
+        "plain_explanation": "在小网格里画图标，逼你做减法",
+        "agent_prompt": "以 16×16 网格画出图标，按整数倍缩放并检查像素边缘，操作按钮补充可访问名称。"
+      }
+    ],
+    "update_source": "www.producthunt.com",
+    "license": "注意署名要求",
+    "verified_at": "2026-12-28",
+    "source": "前端设计实验室 2026-12-28"
   }
 ]

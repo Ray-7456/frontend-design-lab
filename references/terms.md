@@ -80,3 +80,32 @@
 - **Semantic Component Classes / 语义组件类** — btn/card按用途命名。「换主题只改data-theme」
 - **Design Tokens Build / 令牌构建** — 一份tokens生成各平台。「原始→语义→组件三级输出CSS变量」
 - **Component API Design / 组件API设计** — props/事件/插槽定法。「props最小集、插槽留扩展点」
+
+## 2026-12-28 · 按场景使用术语
+
+- **focusgroup / 原生焦点组**、**Gap Decorations / 间隙装饰线**、**text-fit / 文字自适应填充**。给工具栏加方向键导航，先检测 focusgroup 支持，旧浏览器回退到 roving tabindex。标题放大至 200% 时不可截断。
+- **Consistency / 一致性**、**Design Tokens / 设计令牌**。提取两个页面的颜色和间距变量，统一同级按钮的尺寸与焦点态，列出兼容旧版的映射。
+- **Interactive Component Gallery / 可交互组件画廊**、**MCP Component Lookup / MCP查组件**。先用组件示例验证键盘、禁用与加载状态。有 MCP 时按组件名查接口，未确认商用许可前仅做选型参考。
+- **Wizard / 向导式多步流程**、**Headless Primitives / 无样式原语**。把结账分成地址、配送、确认三步。回退后保留输入，失败时聚焦第一个错误字段。
+- **Density / 密度**、**Shape Mode / 形状模式**。用同一组变量切换紧凑、标准、宽松三档密度，分别检查行高、圆角与点击区域。
+- **Motion Score / 动效性能分级**、**Copy-in Animated Section / 复制式动效区块**。为区块做一次 180ms 的淡入，记录低端设备帧耗时，减少动态效果时直接显示内容。
+- **Visual Keyframe Editor / 可视化关键帧编辑器**、**Save-to-Code / 改动写回源码**。给展开动画标出 0、100、220ms 三个关键帧，对比写回源码前后的差异，保持动作可逆。
+- **Sketch Loop / 素描循环**、**Canvas / 画布**。初始化画布一次，每帧只更新运动对象。切到后台时暂停循环，窗口变化后按比例重绘。
+- **Spring Physics / 弹簧物理**、**Tabular Numerals / 等宽数字**。数字看板使用等宽数字，弹簧仅用于位置过渡。连续刷新三次，检查列宽不跳动。
+- **Agent State Animation / Agent状态动效**、**Voice Orb / 语音光球**。把待机、聆听、处理中、失败映射为可区分的图形与文字。没有真实音量输入时只显示状态。
+- **Chat State Coverage / 聊天全状态覆盖**、**Tool Call UI / 工具调用界面**。为对话补齐空态、流式、待审批、拒绝、失败和重试。拒绝后不执行工具，重试时不能重复提交。
+- **Structural Redesign / 结构性重设计**、**Design Archive / 设计存档**。保留标题、来源、分数和评论入口，给出两种列表层级，并逐项检查重排后是否遗漏内容。
+- **Single Gesture System / 单一手势系统**、**Color-as-System / 色彩即系统**。用一个向上的动作连接首屏和章节标题，采用单一字体和一组主色，关掉动画后仍能识别层级。
+- **UI Spec Capture / 界面规格捕获**、**Design Token Export / 设计令牌导出**。只从获准使用的页面提取字号、颜色和间距，映射为项目变量，注明无法测量的属性。
+- **Design System / 设计系统**、**FAB / 悬浮操作按钮（Floating Action Button）**、**Batch Actions / 批量操作**、**Toolbar / 工具栏**。移动端新建动作与后台批量操作分别选型。只沿用一套组件规范，并验证键盘与触控路径。
+- **Semantic Color / 语义色**、**Design Tokens / 设计令牌**。把地图之外的面板降为中性色，只给警告和当前操作保留语义色，并加文字说明。
+- **Design Language System / 设计语言系统**、**Card / 卡片**。为列表卡片定义图片比例、标题和价格的优先级，手机单列、平板双列，保持相同阅读顺序。
+- **Design Taste Profile / 设计品味档案**、**Direction Canvas / 方向画布**。将三个偏好案例各提炼为一条可执行规则。保持文案不变，比较两个首屏的层级和密度。
+- **Token Extraction / 令牌抽取**、**Contrast Verification / 对比度校验**。先抽取颜色变量，再算正文对比度，低于 4.5:1 时提供调整值并复测深浅主题。
+- **Layered Design Guides / 分层设计指南**、**Measured UI Audit / 实测式UI审计**。按任务、布局、组件和验收拆解设计。实测 375px 与 1440px 的溢出、字号和焦点可见性。
+- **Design Tokens / 设计令牌**、**DESIGN.md / 设计系统文件**。从参考风格提炼字阶、留白和圆角并写入 DESIGN.md，保留自有品牌标识，避免照搬参考页面。
+- **Theme / 主题**、**Font Pairing / 字体搭配**。给页面试两组标题与正文字体组合，长标题和中文缺字场景都要测试回退字体。
+- **Visual QA / 视觉验收**、**Playwright / Playwright**。用 Playwright 走一遍填写、回退、修改和提交，核对回执，保留失败截图及控制台错误。
+- **Brand Guidelines / 品牌规范**、**Brand Identity / 品牌身份**。把主色、字体、标志安全距离和禁用组合写进品牌规范，再检查页面是否有例外。
+- **Animated Icon / 动效图标**、**Icon Grid Consistency / 图标网格一致性**。统一 24px 图标网格和描边，成功状态只播放一次动效，减少动态效果时保留静态符号。
+- **Pixel Icon / 像素图标**、**16×16 Grid / 16格网格**。以 16×16 网格画出图标，按整数倍缩放并检查像素边缘，操作按钮补充可访问名称。
