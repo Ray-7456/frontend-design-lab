@@ -14,6 +14,44 @@ def query(*args):
 
 
 class Interactions(unittest.TestCase):
+    def test_controls_and_feedback(self):
+        import runpy
+        plan = runpy.run_path(str(UI / "scripts/find.py"))["interaction_plan"]
+        demos = json.loads((UI / "data/interactions.json").read_text(encoding="utf-8"))
+        for uid, demo in demos.items():
+            demo["id"] = uid
+            with self.subTest(uid=uid):
+                self.assertTrue(demo["feedback"])
+                self.assertEqual(plan(demo, [])["selected"], {})
+                for label, values in demo["options"].items():
+                    for value in values:
+                        result = plan(demo, [f"{label}={value}"])
+                        self.assertEqual(result["selected"][label], value)
+                        self.assertIn(value, result["task_prompt"])
+                for label, spec in demo["sliders"].items():
+                    for value in (spec["min"], spec["default"]):
+                        result = plan(demo, [f"{label}={value}"])
+                        self.assertIn(label, result["selected"])
+                    with self.assertRaises(ValueError):
+                        plan(demo, [f"{label}={spec['max'] + 1}"])
+
+    def test_bad_selections(self):
+        for entry in ("流式速度=43ms", "流式速度=NaN", "聊天状态=未知", "流式速度=55px", "无效"):
+            self.assertNotEqual(query("--demo", "chatcn", "--set", entry).returncode, 0)
+        self.assertNotEqual(query("--demo", "chatcn", "--set", "聊天状态=审批",
+                                  "--set", "流式速度=60").returncode, 0)
+        self.assertNotEqual(query("--demo", "createui", "--set", "密度=紧凑",
+                                  "--set", "密度=默认").returncode, 0)
+
+    def test_prompt(self):
+        result = json.loads(query("--demo", "chatcn", "--set", "聊天状态=流式",
+                                  "--set", "流式速度=60ms").stdout)
+        self.assertIn("60ms", result["task_prompt"])
+        self.assertIn("40ms", result["task_prompt"])
+        self.assertIn(result["feedback"], result["checks"])
+        detail = json.loads(query("--demo", "animatix").stdout)
+        self.assertIn("680ms/块", detail["task_prompt"])
+
     def test_coverage(self):
         resources = json.loads((UI / "data/resources.json").read_text(encoding="utf-8"))
         demos = json.loads((UI / "data/interactions.json").read_text(encoding="utf-8"))

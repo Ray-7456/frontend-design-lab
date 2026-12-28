@@ -1,5 +1,6 @@
 """Retrieve a small, traceable shortlist from the bundled design catalog."""
 import argparse
+from decimal import Decimal
 from collections import Counter
 import json
 from pathlib import Path
@@ -70,6 +71,69 @@ def search(items, query, stack="", category="", limit=4, demos=None):
     return [row for _, row in ranked[:limit]]
 
 
+def resolve_label(raw, labels):
+    """Allow an exact label or a unique short prefix such as 审批."""
+    key = raw.strip().casefold()
+    candidates = [s for s in labels if key and s.casefold().startswith(key)]
+    exact = [s for s in candidates if s.casefold() == key]
+    if len(exact or candidates) != 1:
+        raise ValueError(f"Unknown or ambiguous {raw!r}. Choose from {', '.join(labels)}")
+    return (exact or candidates)[0]
+
+
+def interaction_plan(demo, settings):
+    options, sliders = demo["options"], demo["sliders"]
+    selected = {}
+    for entry in settings:
+        field, sep, raw = entry.partition("=")
+        if not sep:
+            raise ValueError("Use --set FIELD=VALUE")
+        label = resolve_label(field, [*options, *sliders])
+        if label in selected:
+            raise ValueError(f"Repeated field: {label}")
+        if label in options:
+            selected[label] = resolve_label(raw, options[label])
+            continue
+        spec = sliders[label]
+        low, high, step, default = (Decimal(str(spec[k])) for k in ("min", "max", "step", "default"))
+        number = raw.strip().removesuffix(spec["unit"]).strip()
+        if not re.fullmatch(r"[+-]?[0-9]{1,12}(?:\.[0-9]{1,10})?", number):
+            raise ValueError(f"Expected a number for {label} ({spec['unit']})")
+        value = Decimal(number)
+        if not low <= value <= high or (value != default and (value - low) % step):
+            raise ValueError(f"{label}: {low}..{high}, step {step}, original default {default}")
+        selected[label] = f"{value:f}{spec['unit']}"
+
+    parts = []
+    for key, value in selected.items():
+        part = f"{key}={value}"
+        if key in sliders:
+            p = sliders[key]
+            if Decimal(str(p["default"])) != Decimal(value.removesuffix(p["unit"])):
+                part += f"（原值 {p['default']}{p['unit']}）"
+        parts.append(part)
+    if demo["id"] == "chatcn" and any(k in sliders for k in selected):
+        if any(k in options and not v.startswith("流式") for k, v in selected.items()):
+            raise ValueError("流式速度仅影响流式状态，请选择流式或去掉速度参数。")
+    checks = [demo["feedback"]]
+    if options:
+        checks.append("切换选项后核对主体与选中标记；用键盘重复操作，焦点保持可见。")
+    if sliders:
+        for key, spec in sliders.items():
+            lo, hi, step = (Decimal(str(spec[k])) for k in ("min", "max", "step"))
+            last = lo + ((hi - lo) // step) * step
+            unit = spec["unit"]
+            checks.append(f"{key}：对照 {lo}{unit} 与 {last}{unit}，核对读数、实际效果和复位。")
+            if (Decimal(str(spec["default"])) - lo) % step:
+                checks.append(f"{key}的原始默认值不在步长网格上，用原生滑杆时核对实际取值。")
+    checks.append("窄屏下不裁切。开启减少动态效果后，直接显示终态，保留文字和选中标记。")
+    text = demo["prompt"]
+    if parts:
+        text += "\n本次选择优先：" + "；".join(parts) + "。"
+    return {"selected": selected, "checks": checks,
+            "task_prompt": text + "\n验收要求：" + "".join(checks)}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="?", default="", help="Space-separated terms")
@@ -78,7 +142,11 @@ def main():
     parser.add_argument("--categories", action="store_true")
     parser.add_argument("--limit", type=int, choices=range(1, 9), default=4)
     parser.add_argument("--demo", metavar="ID", help="Show options, sliders and a design prompt for one resource")
+    parser.add_argument("--set", action="append", default=[], metavar="FIELD=VALUE",
+                        help="Choose a demo option or slider value. Repeat for different controls.")
     args = parser.parse_args()
+    if args.set and args.demo is None:
+        parser.error("--set requires --demo ID")
     demos = json.loads(DEMOS.read_text(encoding="utf-8"))
     items = json.loads(CATALOG.read_text(encoding="utf-8"))
     cats = Counter(row["category"] for row in items)
@@ -91,6 +159,10 @@ def main():
         result = {k: item[k] for k in ("id", "name", "url", "license")}
         result["license"] = item.get("license") or "待核实"
         result.update(demos[args.demo])
+        try:
+            result.update(interaction_plan(result, args.set))
+        except ValueError as error:
+            parser.error(str(error))
     elif args.categories:
         result = cats
     elif args.category and args.category not in cats:

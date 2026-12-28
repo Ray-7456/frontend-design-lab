@@ -2,7 +2,7 @@
 
 **从一句需求到能落地的界面。** · **Go from a rough brief to a working interface.**
 
-[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.3.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
+[中文](#中文) · [English](#english) · [下载 Skill / Download](https://github.com/Ray-7456/frontend-design-lab/releases/download/v1.4.0/frontend-design-lab.zip) · [致谢 / Credits](ACKNOWLEDGEMENTS.md) · [资源明细 / Sources](data/credits.csv)
 
 | ① 先选方向 · Choose a direction | ② 再看首屏 · See the result |
 | --- | --- |
@@ -10,7 +10,19 @@
 
 [观看 40 秒双语演示 / Watch the bilingual demo](https://github.com/Ray-7456/agent-launch-film#中文) · 案例由 Agent Launch Film 编排，图片另行生成。The demo uses scripted motion and separately generated photography.
 
-## v1.3.0 · 查一个交互，拿到可以调的参数
+## v1.4.0 · 切换选项后，画面应该怎么变？
+
+选中「流式」，把每字间隔从 40 ms 改成 60 ms。输出里的 `selected` 记录本次选择，`task_prompt` 可直接交给编程助手，`checks` 列出应验证的画面变化、边界值、复位和减少动态效果模式。
+
+```sh
+python -X utf8 scripts/find.py --demo chatcn --set 聊天状态=流式 --set 流式速度=60ms
+```
+
+`--set` 支持唯一前缀，可重复指定不同字段。字段名含空格时给整个参数加引号。运行命令只生成要求，不会打开网页或代替视觉验收。
+
+**Try a different interaction.** Run the command above from the frontend skill folder. Use repeatable `--set` fields to choose a state and valid slider values. The result includes a ready-to-use design prompt and observable checks. The command does not run a browser.
+
+### 查询可选项与范围
 
 > 帮我做一个聊天审批卡。展示等待、批准、拒绝和失败四种状态，拒绝后不能调用工具。先给我验收步骤。
 
