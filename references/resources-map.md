@@ -1,6 +1,6 @@
 # 资源地图（精选）
 
-全量 451 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 469 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
 ## 交互式教程（20 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
@@ -246,61 +246,24 @@
 - [XboxYan](https://juejin.cn/user/2371505314993198) / [闲鱼FishUI](https://juejin.cn/post/7199508018374033445) — 中文跟踪与大厂设计系统（中文案例与跟踪名单）
 - [imber GSAP指南](https://juejin.cn/post/7457009872379179062)（交互式教程）/ [黄轶Element-UI揭秘](https://juejin.cn/post/6844903925632466951)（设计原理）
 
-## 2026-12-28 · 新增 26 条资源
+- 大厂设计系统场景选型（抄大厂作业）— https://x.com/bozhou_ai/status/2137130529535238498 ：场景→设计系统路由：移动搜索/导航→Apple HIG（https://developer.apple.com/design/human-interface-guidelines/searching）、新建动作→Material 3 FAB（https://m3.material.io/components/floating-action-button）、工具栏→Fluent 2（https://fluent2.microsoft.design/）、后台表格批量操作→Carbon（https://carbondesignsystem.com/components/data-table/usage/）。一次只选一套，不混搭。
 
-
-### 交互式教程
-
-- [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026-case-study) — Chrome官方33个2026新特性交互演示站(chrome.dev/css-wrapped-2026)：focusgroup/gap decorations/text-fit等
-
-### 设计原理
-
-- [MAIL 前端一致性方法](https://x.com/Mail_1_Million/status/2136770229721718979) — 一致性方法论：先定义设计系统/token/组件约束再让 AI 生成页面，治每页一个样、拼起来不像一家人
-
-### UI组件库
-
-- [DawnUI](https://github.com/csuyincs-creator/dawnui) — 387个可交互组件+10个完整应用演示+中英切换，Agent可经MCP查源码；PolyForm非商业许可，商用慎用
-- [React Aria Components 1.23](https://react-aria.adobe.com/releases/) — Adobe无样式原语50+，1.23新增Wizard/ProgressList多步流程，30+语言与13种日历系统
-- [Create UI 设计系统](https://createui.co/docs/density) — Shape 形状模式一键改全站圆角、Density 密度三档间距（紧凑/默认/宽松），Figma 与 React token 对齐，带 Skill+MCP 给 Agent 用（2.0 beta）
-
-### 动效库与词典
-
-- [MotionUIKit](https://motionuikit.io/docs) — 243个带动效的组件/区块/模板，CLI/提示词/MCP四种装法，带Motion Score性能分级
-- [Anime.js Editor](https://www.producthunt.com/products/anime-js-editor/launches/anime-js-editor) — 浏览器里可视化调关键帧/缓动，改动直接写回Anime.js源码，Agent改代码编辑器同步
-- [p5.js 创意编程](https://p5js.org/copyright/) — Processing 的网页版：setup/draw 素描循环做生成艺术与交互图形，参数可调、鼠标可交互，入门友好
-- [D3 Motion Skill（Yash）](https://x.com/heyyashd/status/2136170828745404822) — 弹簧物理替代默认缓动、同心圆角、等宽数字，治 AI 动效僵硬感；免费下载但无开源许可明示，商用谨慎
-
-### AI界面组件
-
-- [OrbUI](https://orbui.dev/compare/best-ai-ui-component-libraries) — 33种语音光球+52种Agent状态动效+24种生图揭示，让AI在干什么一眼看懂
-- [chatcn](https://chatcn.dev/docs/components) — 752个AI聊天/Agent组件，流式/审批/拒绝/报错/空态全画齐，shadcn CLI安装
-
-### 灵感案例
-
-- [HN, formally（每夜重设计）](https://scasella.github.io/hn-formal/loop/) — 每晚16个AI候选重设计HN首页并形式化证明内容不丢，80版存档可比结构/排版/配色
-- [Fine Acts拆解（animorio）](https://www.animorio.com/en/journal/fine-acts-how-its-made/) — Awwwards SOTD 2026-12-13：纯色+单字体+一个上升手势重复全站，GSAP无WebGL
-
-### 设计工具
-
-- [SpecSnipe](https://www.producthunt.com/products/specsnipe/launches/specsnipe) — 2026-12-20发布：点选任意网页UI，生成像素级规格+Tailwind/shadcn蓝图+token喂给AI IDE
-
-### 设计规范
-
-- [大厂设计系统场景选型（抄大厂作业）](https://x.com/bozhou_ai/status/2137130529535238498) — 用 AI 做 UI 别凭空发挥，按场景抄大厂作业：移动端搜索与导航抄 Apple HIG 底部搜索栏、新建动作抄 Material 3 悬浮按钮 FAB、工具栏组织上传共享同步抄 Fluent 2、后台表格排序与批量操作抄 IBM Carbon；一次只选一套，不混搭
-- [Uber Base / Base Web](https://baseweb.design/) — 黑白灰加语义色的克制系统，Base Web 开源实现；适合图片/地图为主、界面退后的产品（Base Web 维护模式，token 语言仍在）
-- [Airbnb DLS 设计语言](https://airbnb.design/) — 无公开完整文档站，靠官方设计博客文章学：统一视觉语言、卡片节奏与跨平台组件思路，同一套语言走遍手机平板桌面
-
-### Agent Skill与DESIGN.md
-
-- [21st Taste（给Agent品味）](https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st) — 2026-12-24发布：收藏喜欢的界面并写为什么，Agent设计前先读你的Taste，画布比方向
-- [Formforge（AayushPandey2/frontend-skill）](https://github.com/AayushPandey2/frontend-skill) — 零依赖前端设计skill：抽token成DESIGN.md、OKLCH生成、WCAG对比度校验、浏览器验证
-- [Design Skill（sumitttt4）](https://github.com/sumitttt4/Design-skill) — 33份分层指南(简报/方向/字体/组件/检查)+打开页面实测的checker，免费开源
-- [Refero Styles（给 Agent 的设计系统库）](https://styles.refero.design) — 2000+ 真实产品风格拆成 token + DESIGN.md + Agent 提示指南，可复制喂给 Agent；注意是归一化解读、别 1:1 抄品牌
-- [Anthropic theme-factory skill](https://github.com/anthropics/skills) — 官方 skill：10 套预设主题（配色加字体搭配）套到页面/文档，也可现生成一套，换主题不乱配色
-- [Anthropic webapp-testing skill](https://github.com/anthropics/skills) — 官方 skill：Playwright 驱动本地网页点击、截图、读控制台，做前端视觉验收闭环
-- [Anthropic brand-guidelines skill（模板）](https://github.com/anthropics/skills) — 官方品牌规范 skill 范本：把品牌色/字体写成 skill，fork 换成自己品牌值即可，生成时强制引用
-
-### 素材与字体
-
-- [MoreGlyph](https://www.producthunt.com/products/moreglyph) — 2026-12-26发布：10339个自带动效的图标，快捷键粘贴为SVG/React/Lottie，300个免费
-- [Pixel Icons](https://www.producthunt.com/products/pixel-icons-2) — 1100个像素图标+16×16编辑器，离线单文件，导出SVG/PNG，署名免费
+## 2026-12-29 每日查新新增（18条，451→469）
+- [Material Palette（12月28日更新）](https://www.materialpalette.com/changelog) — 12月28日三组更新：Android project kit一包打包主题/字体/图标/启动屏，图标制作器可上传自有logo，跨工具颜色一致；此前刚补M3 Expressive主题构建与Figma变量/W3C token导出，补Material侧能直接导出token的工具位（设计工具）
+- [Safari 27.3 WebKit CSS新特性](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/) — CSS开始能写逻辑：@function自定义函数一处定义整套色阶、if()条件写进声明、完整attr()、corner-shape squircle/bevel/scoop/notch、首个浏览器发布random-item()；与库中CSS random()是姊妹条目（设计规范）
+- [Cinetic v3（Leonxlnx/cinetic）](https://github.com/Leonxlnx/cinetic) — taste-skill作者的动效导演skill v3.0.0（12月16日）：渲染器无关，agent写脚本做动画按音乐剪辑并自查导出（掉速段落/可读时机/帧音频色彩校验），含8个合成工具与约7000行Python/FFmpeg本地工具（Agent视频制作）
+- [Awesome Tested Design Skills（komako-workshop）](https://github.com/komako-workshop/awesome-tested-design-skills) — 1045个开源设计skill在同一brief下做装/不装对照实测，1007张卡片、239个值得装、38个公开排除，附并排视频；自带find-design-skills选型skill只推荐不安装，是现成的筛选器（Agent Skill与DESIGN.md）
+- [gemini-frontend-design skill（google-gemini/demolab）](https://github.com/google-gemini/demolab) — Gemini团队4个skill之一，12月27日单日涨约740星上trending；245行可数规则：最多2种字体、正文最多3种字号、禁眉标/装饰chip、交付前桌面+手机截图自查。非Google官方支持产品，skill本身11月首发（Agent Skill与DESIGN.md）
+- [material（md3.io，Material 3 for the web）3.22.0](https://md3.io/blog/material-3-22-0/) — 独立非官方M3 Expressive Web组件库，12月21日3.22.0：37个组件5019个属性逐项对M3规范与Compose实测并公开一致性矩阵（4925符合）；Web Components/React/Vue/Svelte/Solid一套零运行时依赖（UI组件库）
+- [Ant Design ProComponents 3.0.0](https://pro-components.antdigital.dev/en-US/changelog/index.html) — 12月15日大版本：统一从@ant-design/pro-components导入、要求antd 6.x+React 18+、1000行可编辑表格/1000菜单项性能优化；changelog页为AI agent提供llms.txt与Markdown版，文档为agent而写的样本（UI组件库）
+- [21ar/open-ui（真实App交互录屏库）](https://github.com/21ar/open-ui) — 2400+真实App交互录屏（500+ App）每条配DESIGN.md指南与给Agent的参考提示词，看动效学动效的活字典；12月21日建仓现6095星。录屏为第三方素材仅作参考（灵感案例）
+- [copy-any-ui（poyrazavsever）](https://github.com/poyrazavsever/copy-any-ui) — 一条命令把351个带动效的整页/区块抄进项目，或把90套主题（含任意DESIGN.md）套到现有shadcn/Tailwind/daisyUI/MUI组件库上，深浅对比度自动校验；12月27日仍在更新（设计工具）
+- [tastelab（Agent品味选择MCP）](https://www.producthunt.com/products/tastelab-2) — 本地MCP：Agent遇到UI抉择时在浏览器弹出两个布局草图让你选、文案可内联改、评论钉在草图具体位置，选完才在真实代码库构建，把品味从形容词变成选择题（设计工具）
+- [visi（joshkim456，给Agent的WebGL脸）](https://github.com/joshkim456/visi) — 给Agent一张WebGL脸：11种情绪×5种活动（听/想/说/工作）分离建模，眼睛会看向它刚推荐的按钮，情绪可用愉悦/唤醒/支配三坐标连续调；v0.3.0于12月23日发布（AI界面组件）
+- [Kubai Icons（kubai087）0.35.0](https://github.com/kubai087/kubai-icons/releases/tag/kubai-icons%400.35.0) — Agent skill按统一风格现画带hover动效的图标并自检截图，附5300+现成图标（React/Vue/Svelte/SwiftUI/SVG）与16语种检索站；0.35.0于12月26日发布（素材与字体）
+- [掘金《别再裸用AI写前端了：少了这5个Skills》](https://juejin.cn/post/7722077964868911130) — 中文圈场景化选型：按官网/后台/从零做产品给出skill两两组合（taste+frontend-design、impeccable+agent-browser、ui-ux-pro-max+impeccable），提醒别全装、装前查审计；价值在选型方法，skill本体库里多已收（中文案例与跟踪名单）
+- [greensock/gsap-skills（GSAP官方Agent Skills）](https://github.com/greensock/GSAP-skills) — GSAP官方8个skill分工：core/timeline/scrolltrigger/plugins/utils/react/frameworks/performance，教Agent正确写stagger、ScrollTrigger清理、transform优先、reduced-motion。2026-03建仓属漏收补齐，12月下旬中文圈推荐（动效库与词典）
+- [XiHan.UI（框架无关Headless UI组件库）](https://github.com/XiHanFun/XiHan.UI) — 中文开源新库：148个组件含11个AI对话组件，一份无头内核同时出Vue/React/Web Components三端，零第三方运行时依赖、DTCG设计令牌、W3C APG键盘、给编码助手的离线知识库/MCP；npm 6.3.4于12月27日发布（UI组件库）
+- [YouTube《Pixel Grid UI：原生popover替代JS胶水》](https://www.youtube.com/watch?v=7GHlOzUCab8) — 全片动效由HTML/CSS/JS在浏览器逐帧画出无视频剪辑；用原生popover/popovertarget把菜单脚本从46行减到9行，并实测AI生成代码不用popover，提醒审查AI代码（交互式教程）
+- [Raylight（产品与动效设计工具）](https://raylight.app) — 自称T3 Code for product and motion design：免费完整编辑器、无限MCP调用、可连自有Agent、导入Figma/AE；X原作者帖12月28日198赞254收藏（设计工具）
+- [apple-design-skill（dickwu）](https://github.com/dickwu/apple-design-skill) — 把Apple设计规范做成可装进Codex/Claude Code/Cursor的Skill，用于UI审查优化；近两天被多账号转发热度高，以原仓库收录（Agent Skill与DESIGN.md）
