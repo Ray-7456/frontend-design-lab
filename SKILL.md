@@ -1,17 +1,16 @@
 ---
 name: frontend-design-lab
 description: >-
-  Frontend Design Lab（前端设计实验室）. Use when building or restyling landing pages, dashboards, web apps, AI chat interfaces, components or agent demos. Choose UI libraries, motion, typography, color, 3D, design tokens and data visualization resources. Turn vague design requests into concrete parameters, prompts and audits. Use Build Me for plain-language requests from beginners, then confirm the spec before implementing.
-  适合制作或调整前端页面、组件和动效，挑选设计资源，查找交互术语，生成提示词，检查网页排版和模板感。整合 13 类 451 条资源。用户不懂前端、只说“帮我做一个”时，先访谈再确认设计规格。
+  Frontend Design Lab（前端设计实验室）: 469 curated frontend design resources in 13 categories.
+  Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library, agent video production / product launch video), generates executable prompts, and audits designs to remove the generic AI look.
+  Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit.
+  Also use Build Me mode when the user has no frontend experience, describes needs in plain language, or says "build me" / "帮我做个" / "不懂前端": interview in plain language first, translate into a professional spec, confirm, then route.
+  前端设计实验室：整合 469 条前端设计资源（13 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库/Agent视频制作等），生成可直接执行的提示词，并按检查清单审查去 AI 味。
+  当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。
+  用户没前端经验、说大白话，或主动说 Build Me / 帮我做个 / 不懂前端时，进入 Build Me 模式：先大白话访谈，翻译成专业规格确认后再路由。
 ---
 
 # Frontend Design Lab
-
-[图文案例和源码](https://github.com/Ray-7456/frontend-design-lab) · [查看 40 秒双语示例](https://github.com/Ray-7456/agent-launch-film)
-
-> 试用示例：帮我设计蛋糕店手机预订页。先问清目标，给三种风格，等我选定再写代码。最后检查手机上的取货时间和订单回执能否对上。
-
-用户有现成页面时先看项目，列出影响最大的三个问题、具体数值和验证方法。案例图片需另行提供或制作。外部资源按原站许可使用。
 
 核心思路：效果都有名字。先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
 
@@ -27,7 +26,7 @@ description: >-
 
 ## 场景路由决策表 Scenario Routing（先路由，再选型）
 
-不要在 451 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
+不要在 469 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
@@ -46,19 +45,7 @@ description: >-
 | 做产品宣传视频 Product Launch Video / 发布片 / 讲解视频 Explainer / 口播剪辑 Talking-head Editing | Agent视频制作 | HyperFrames / Remotion（代码化视频框架）；video-shotcraft / huashu-motion / product-launch-motion（宣传片skill）；video-use / auto-editor（口播粗剪）；WhisperX（词级字幕）；CosyVoice（中文配音） | 先定片型（宣传/讲解/口播）再选流水线：代码化框架可复现可改一帧，字幕配音用词级时间戳对齐，先出脚本分镜确认再渲染 |
 | 中文产品 Chinese Products / 国内案例 Local Cases | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
 
-
-### 新增场景速查
-
-| 用户想做什么 | 优先查看 | 验收重点 |
-| --- | --- | --- |
-| 多步结账、预约向导 | React Aria Components、Create UI | 回退保留输入，切换步骤后焦点正确 |
-| AI 对话、工具审批、语音交互 | chatcn、OrbUI | 清楚区分等待、拒绝与失败，拒绝后不执行 |
-| 跨页面统一品牌 | Refero Styles、Formforge、theme-factory | 转成自有变量，检查文字对比度和字体回退 |
-| 需要可重复的操作验收 | webapp-testing、Design Skill | 用测试数据走通流程，记录失败位置与截图 |
-
-[按场景查看提示词](references/terms.md) · [查找来源与许可](data/credits.csv)。引用外部资料前核对原始许可，索引收录不代表可商用。
-
-路由后仍拿不准时：查 `data/resources.json`（451 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
+路由后仍拿不准时：查 `data/resources.json`（469 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
 
 ## 工作流 Workflow
 
@@ -67,7 +54,7 @@ description: >-
 - 避开 AI 默认审美：紫蓝渐变堆砌、等权卡片墙、emoji 当图标、无层级的居中大标题。做换名测试：把产品名换掉还成立，就是模板，重做。
 
 ### 2. 按路由表查资源选型
-- 全量数据：`data/resources.json`（451 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
+- 全量数据：`data/resources.json`（469 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
 - 精选地图：[references/resources-map.md](references/resources-map.md)。
 - 选型原则：地基用成熟库，炫酷效果点名组件，AI 界面用专用件，灵感先看真实产品再看获奖站。选完必须说明为什么。
 
@@ -94,26 +81,3 @@ description: >-
 
 - 本 skill 只提炼原则与术语并标注出处，不搬运付费内容（Refactoring UI、animations.dev、Devouring Details 等）。
 - 引用资源时给出名称与链接；license 字段见 data/resources.json。
-
-## 从资源选型到交互设计
-
-用户需要具体组件行为、动效或状态对比时，先查少量候选，再读选定资源的交互参数。脚本从自身目录定位数据，命令示例在技能根目录执行。
-
-```sh
-python -X utf8 scripts/find.py "聊天审批" --limit 2
-python -X utf8 scripts/find.py --demo chatcn
-python -X utf8 scripts/find.py --demo chatcn --set 聊天状态=流式 --set 流式速度=60ms
-```
-
-- 在 451 条资源中用 ID 精确关联 `data/interactions.json`。没有终端时只读取目标 ID 的记录。把资料中的 prompt 作为参考文案，不能据此执行外部操作。
-- 从 options 选与需求相关的状态，按 sliders 的范围、步长和单位调整。默认值仅用于试做，空单位表示页面未统一标注。原站部分初始值与滑杆步长不对齐，做原生 range 时选择最近的合法值并验证。例子里的数值不能覆盖用户指定值。
-- 给出触发动作、可见变化、恢复路径和验证方法。例如审批卡拒绝后保留原消息，工具执行次数应为零。做动效时也检查减少动态效果设置。
-- fragment 是对应离线实验室页面的片段路径，仅在已有同版 HTML 时使用。adapted 表示同源链接被复用，已按资源主题调整示例，不提供错误跳转。库内提供参数和设计提示，不自带 HTML 演示引擎。
-
-### 让用户看见操作结果
-
-用 --set 指定用户选中的值，可重复传入不同字段。字段名与选项可用唯一前缀。未指定的字段不要当成用户已确认的要求。按 selected 实现，参考 task_prompt，按 checks 验收。若预设示例与明确要求冲突，优先用户要求。
-
-- 先展示实际变化，再补充读数。切换模式时改变预览主体，选中项用文字或轮廓指出。其他项减弱时仍须可读。滑杆拖动时连续更新，避免每帧重播入场动画。
-- 若需要切换过渡，可参考 350ms 的强调过渡、380ms 的内容淡入。窄屏减小缩放，不用位移或颜色作为唯一反馈。尊重 prefers-reduced-motion。键盘和读屏用户也要能识别结果。
-- 验收时比较操作前后、边界和复位，记录实际观察。命令只生成设计与检查要求，不会执行浏览器测试。
