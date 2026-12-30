@@ -9707,5 +9707,472 @@
   "license": "见仓库（未核实前勿写开源许可）",
   "verified_at": "2026-12-29",
   "source": "X 2026-12-28发现，原仓库收录"
+ },
+ {
+  "id": "glaze-ui",
+  "name": "Glaze（celados/glaze）",
+  "url": "https://github.com/celados/glaze",
+  "category": "UI组件库",
+  "tags": [
+   "分层组件",
+   "Primitives",
+   "Solid",
+   "skill"
+  ],
+  "why_good": "约80个组件按Components/Primitives/Style functions/Motion四层公开，行为层与样式层可单独取用，整库或单层都能用，自带给Agent的skill；12月29日开源，仅Solid 2、无React版，刚公开不接受外部PR",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Layered Component Library",
+    "term_zh": "分层组件库",
+    "plain_explanation": "组件拆成行为、样式、动效几层，哪层缺补哪层",
+    "agent_prompt": "组件库按行为/样式/动效分层取用，不要为一个按钮引入整库"
+   }
+  ],
+  "update_source": "GitHub celados",
+  "license": "MIT",
+  "verified_at": "2026-12-30",
+  "source": "GitHub查新 2026-12-30（仓库建于2026-12-29）"
+ },
+ {
+  "id": "bleed-canvas",
+  "name": "Bleed（R44VC0RP/bleed）",
+  "url": "https://github.com/R44VC0RP/bleed",
+  "category": "设计工具",
+  "tags": [
+   "画布",
+   "Auto Layout",
+   "WGSL",
+   "MCP",
+   "token"
+  ],
+  "why_good": "浏览器内一画布整合布局（Auto Layout/CSS Grid）、修图、实时WGSL shader与代码导出（CSS/Tailwind/React/DTCG token），Agent经MCP以83个文档工具同文件协作且整轮可撤销；12月29日建仓，桌面版alpha",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Human-Agent Co-editing Canvas",
+    "term_zh": "人机同画布编辑",
+    "plain_explanation": "人和Agent在同一文件里改，整轮可撤销",
+    "agent_prompt": "设计稿让人和Agent同画布编辑，Agent改动整轮可撤销再导出token"
+   }
+  ],
+  "update_source": "GitHub R44VC0RP",
+  "license": "MIT（第三方组件各有许可）",
+  "verified_at": "2026-12-30",
+  "source": "GitHub查新 2026-12-30（仓库建于2026-12-29）"
+ },
+ {
+  "id": "flimsy-editor",
+  "name": "Flimsy（kuroi17/flimsy）",
+  "url": "https://github.com/kuroi17/flimsy",
+  "category": "设计工具",
+  "tags": [
+   "可视化编辑",
+   "AST diff",
+   "Tailwind v4",
+   "shadcn"
+  ],
+  "why_good": "把Figma式可视化编辑器挂到本地localhost，拖拽/改padding/选Tailwind v4与shadcn token后以确定性AST diff写回源码、零AI token，Alt+V可指着元素语音给Agent下指令；PH 12月28日发布、12月29日更新",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Deterministic AST Diff",
+    "term_zh": "确定性源码差异",
+    "plain_explanation": "可视化改动精确写回源码，不靠模型猜",
+    "agent_prompt": "间距/token微调用可视化编辑以AST diff写回源码，不要让模型重写整文件"
+   }
+  ],
+  "update_source": "GitHub kuroi17 / Product Hunt",
+  "license": "MIT",
+  "verified_at": "2026-12-30",
+  "source": "Product Hunt查新 2026-12-30"
+ },
+ {
+  "id": "trinkets-skill",
+  "name": "Trinkets（拟物小动画SVG skill）",
+  "url": "https://www.producthunt.com/products/trinkets",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "SVG动画",
+   "拟物",
+   "skill",
+   "reduced-motion"
+  ],
+  "why_good": "给Claude Code/Codex的免费skill，专做80×80级拟物小动画SVG，内置光源方向、材质、几何与prefers-reduced-motion规则，替代为一个小图标引入Rive/Lottie运行时；PH 12月29日上榜",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Skeuomorphic Micro-animation",
+    "term_zh": "拟物微动画",
+    "plain_explanation": "小图标带真实光影材质地动一下",
+    "agent_prompt": "小图标用拟物SVG微动画，光源方向全站统一并尊重reduced-motion"
+   }
+  ],
+  "update_source": "Product Hunt",
+  "license": "未见明确license文件，商用复用前向作者确认",
+  "verified_at": "2026-12-30",
+  "source": "Product Hunt查新 2026-12-30"
+ },
+ {
+  "id": "bloub-agent-avatar",
+  "name": "Bloub（meowsora/bloub）",
+  "url": "https://github.com/meowsora/bloub",
+  "category": "AI界面组件",
+  "tags": [
+   "Agent头像",
+   "状态映射",
+   "多框架"
+  ],
+  "why_good": "给AI Agent的动画头像库，state直接映射idle/listen/think/work/speak/sleep等运行时状态，14种形状×4种材质，覆盖Vanilla/React/Vue/Svelte/Solid五包；v3.0于12月27/28日发布、12月29日单日+258星",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "State-mapped Avatar",
+    "term_zh": "状态映射头像",
+    "plain_explanation": "头像表情直接绑Agent运行状态，不用手动切图",
+    "agent_prompt": "Agent头像state绑idle/listen/think/work/speak，状态变头像自动变"
+   }
+  ],
+  "update_source": "GitHub meowsora",
+  "license": "MIT（上游plush部分曾转非商用许可，复用前核实）",
+  "verified_at": "2026-12-30",
+  "source": "GitHub查新 2026-12-30（建仓12-15，v3.0近3天）"
+ },
+ {
+  "id": "uxwoz",
+  "name": "UXWoz（ZSvedic/uxwoz）",
+  "url": "https://github.com/ZSvedic/uxwoz",
+  "category": "设计工具",
+  "tags": [
+   "Wizard of Oz",
+   "原型",
+   "实时生成"
+  ],
+  "why_good": "把Wizard of Oz原型法产品化：从标准App模式出发只声明差异，用户每点一次、廉价模型实时画下一屏（约<10秒），适合当面给客户/领域专家做早期反馈；Show HN 12月29日发布",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Wizard of Oz Prototyping",
+    "term_zh": "绿野仙踪原型法",
+    "plain_explanation": "假装产品已做好，幕后实时生成下一屏测真实反应",
+    "agent_prompt": "早期验证用Wizard of Oz：只声明与标准模式的差异，点击实时生成下一屏"
+   }
+  ],
+  "update_source": "GitHub ZSvedic / Hacker News",
+  "license": "MIT",
+  "verified_at": "2026-12-30",
+  "source": "Hacker News Show HN 2026-12-29"
+ },
+ {
+  "id": "bonekit",
+  "name": "Bonekit（mangerik/bonekit）",
+  "url": "https://github.com/mangerik/bonekit",
+  "category": "动效库与词典",
+  "tags": [
+   "SVG骨骼",
+   "吉祥物",
+   "文本资产",
+   "alpha"
+  ],
+  "why_good": "一张SVG加一个标关节的文本文件即可生成会动的网页吉祥物/开关/滑杆与Godot 4角色，资产是两个可手改文本文件不锁云端，编辑器可让本机Agent改局部；alpha阶段格式可能变，PH 12月27日发布、12月29日仍在发版",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Rigged SVG",
+    "term_zh": "带骨骼的SVG",
+    "plain_explanation": "给平面图绑关节，拖关节整只角色跟着动",
+    "agent_prompt": "吉祥物用SVG+关节文本文件做骨骼动画，资产保持可手改文本"
+   }
+  ],
+  "update_source": "GitHub mangerik / Product Hunt",
+  "license": "MIT + Apache-2.0（示例角色CC BY 4.0）",
+  "verified_at": "2026-12-30",
+  "source": "Product Hunt查新 2026-12-30"
+ },
+ {
+  "id": "glascii-liquid-glass",
+  "name": "glascii（myalydev/glascii）",
+  "url": "https://github.com/myalydev/glascii",
+  "category": "UI组件库",
+  "tags": [
+   "Liquid Glass",
+   "SVG filter",
+   "零WebGL",
+   "skill"
+  ],
+  "why_good": "零WebGL、零依赖实现Apple式Liquid Glass折射：纯SVG filter+CSS backdrop-filter弯折真实DOM文本/按钮，与库内WebGL版liquid-glass互补，自带Agent skill；v0.1.8于12月27日发布",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Backdrop Refraction",
+    "term_zh": "背景折射",
+    "plain_explanation": "玻璃后面的文字被弯折，不只是模糊",
+    "agent_prompt": "液态玻璃用SVG filter+backdrop-filter折射真实DOM，不要只做毛玻璃模糊"
+   }
+  ],
+  "update_source": "GitHub myalydev",
+  "license": "MIT",
+  "verified_at": "2026-12-30",
+  "source": "GitHub查新 2026-12-30（近3天更新）"
+ },
+ {
+  "id": "rollui",
+  "name": "RollUI（单文件离线网页捏脸工具）",
+  "url": "https://juejin.cn/post/7724249675558125595",
+  "category": "设计工具",
+  "tags": [
+   "抽卡换装",
+   "离线单文件",
+   "去AI味",
+   "中文开源"
+  ],
+  "why_good": "单文件离线工具：拖入真实HTML后锁定喜欢的区块、按空格随机重组布局与组件，内置4624份MIT组件，Shadow DOM隔离样式；还能提取色板与Grid/Flex参数生成迁移提示词，直击AI紫粉渐变脸与只换配色不动布局",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Lock-and-Reroll Layout",
+    "term_zh": "锁定重抽布局",
+    "plain_explanation": "喜欢的区块锁住，其余随机换，布局真变不只换色",
+    "agent_prompt": "改版先锁定满意区块，其余布局重抽对比，不要只换配色"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "内置组件MIT（工具本体见原文）",
+  "verified_at": "2026-12-30",
+  "source": "掘金 2026-12-29发布"
+ },
+ {
+  "id": "css-has-user-invalid",
+  "name": "掘金《用 :has() 和 :user-invalid 把表单校验提示交给 CSS》",
+  "url": "https://juejin.cn/post/7724366190143504424",
+  "category": "交互式教程",
+  "tags": [
+   ":has()",
+   ":user-invalid",
+   "表单校验",
+   "纯CSS"
+  ],
+  "why_good": "真实后台表单案例：:has()让父容器感知子输入状态、:user-invalid只在用户改过并离开后才报错，避免一打开满屏飘红；含提交按钮可用态与老浏览器降级",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": ":user-invalid",
+    "term_zh": "用户改过才报错",
+    "plain_explanation": "没碰过的字段不飘红，改错离开才提示",
+    "agent_prompt": "表单校验用:user-invalid+ :has()整块提示，不要一打开页面就满屏红"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "掘金文章，转载注明出处",
+  "verified_at": "2026-12-30",
+  "source": "掘金 2026-12-29发布"
+ },
+ {
+  "id": "five-css-scroll-animations",
+  "name": "YouTube《Five CSS Scroll Animations》（liv for coding）",
+  "url": "https://www.youtube.com/watch?v=lPHdF_RG268",
+  "category": "动效库与词典",
+  "tags": [
+   "scroll-timeline",
+   "view()",
+   "纯CSS",
+   "视差"
+  ],
+  "why_good": "纯CSS零JS逐行手打5个滚动动效：scroll(root)进度条、view() timeline卡片错峰入场、视差、毛玻璃粘性标题收缩、横向展示；含@supports降级与prefers-reduced-motion",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Scroll-driven Animation",
+    "term_zh": "滚动驱动动画",
+    "plain_explanation": "动画进度绑滚动位置，不写JS监听",
+    "agent_prompt": "滚动进度条与入场用animation-timeline:scroll()/view()，@supports兜底"
+   }
+  ],
+  "update_source": "YouTube Liv For Coding",
+  "license": "YouTube标准许可",
+  "verified_at": "2026-12-30",
+  "source": "YouTube 2026-12-29发布"
+ },
+ {
+  "id": "ui-interaction-rules-15",
+  "name": "掘金《15条交互工程规范直接喂给AI》ui-interaction-rules",
+  "url": "https://juejin.cn/post/7723487755476549672",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "交互规范",
+   "验收清单",
+   "反幻觉",
+   "中文"
+  ],
+  "why_good": "把看得懂/用得快/不易错/有反馈/不中断5目标15原则做成可复制SKILL.md，每条WHEN/MUST/SHOULD/MUST NOT/ACCEPTANCE五段式，含冲突优先级与未验证不得标通过的反幻觉验收；12月27日发布、12月29日更新",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Acceptance Criteria",
+    "term_zh": "验收标准",
+    "plain_explanation": "每条规范带可验证的通过条件，不许自称完成",
+    "agent_prompt": "交互规范每条写ACCEPTANCE，未实际验证不得标通过"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "掘金文章，转载注明出处",
+  "verified_at": "2026-12-30",
+  "source": "掘金 2026-12-27发布、12-29更新"
+ },
+ {
+  "id": "frontend-design-spec-measured",
+  "name": "掘金《页面太挤先调间距还是换布局》Frontend Design Spec实测",
+  "url": "https://juejin.cn/post/7723536529415815209",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "布局实测",
+   "量化对比",
+   "中文",
+   "skill"
+  ],
+  "why_good": "用开源设计Skill配套工作室对同一预约页做六版本实测，375×667视口像素实测证明换布局比调间距省得多（换风格省17px、换布局再省174px），含比较时保留已选状态与17项自动检查盲区讨论",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Layout vs Spacing",
+    "term_zh": "布局与间距之别",
+    "plain_explanation": "页面挤先换结构，调间距只是微调",
+    "agent_prompt": "页面太挤先换布局结构再调间距，用视口像素实测验证省了多少"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "掘金文章，转载注明出处",
+  "verified_at": "2026-12-30",
+  "source": "掘金 2026-12-28（北京时间）发布"
+ },
+ {
+  "id": "gui-design-agent",
+  "name": "Gui（usegui.com）",
+  "url": "https://usegui.com/",
+  "category": "设计工具",
+  "tags": [
+   "点选元素",
+   "截图自检",
+   "多视口",
+   "Undo"
+  ],
+  "why_good": "在真实运行App上点选元素（截图/HTML/样式/源码行号）让自己的coding agent改代码，改后截图自检、点击打字验证；多视口带标尺、每轮快照可Undo不碰git；alpha.59于12月29日发布",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Point-and-Edit",
+    "term_zh": "指着元素改",
+    "plain_explanation": "点中真实界面元素再下指令，改完截图验收",
+    "agent_prompt": "改界面先点选元素给Agent，改后多视口截图自检再交付"
+   }
+  ],
+  "update_source": "usegui.com changelog",
+  "license": "Apache-2.0（官网明示）",
+  "verified_at": "2026-12-30",
+  "source": "大厂/Agent查新 2026-12-30（alpha.59 12-29）"
+ },
+ {
+  "id": "manto-long-video",
+  "name": "Manto（原Frameo，长片生产harness）",
+  "url": "https://manto.ai/",
+  "category": "Agent视频制作",
+  "tags": [
+   "长视频",
+   "分镜",
+   "角色一致",
+   "MCP"
+  ],
+  "why_good": "不是单clip模型而是长片生产harness：规划分镜、逐镜选模型（29个图/视频模型）、保持角色与世界一致、生成前报价、逐镜修订，有MCP可在Claude/ChatGPT调用；改名再推广非首发，付费credits",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Storyboard Harness",
+    "term_zh": "分镜生产框架",
+    "plain_explanation": "先规划分镜再逐镜生成，角色全程一致",
+    "agent_prompt": "长视频先分镜逐镜选模型，生成前报价、逐镜可修订"
+   }
+  ],
+  "update_source": "manto.ai",
+  "license": "商业付费产品（非开源）",
+  "verified_at": "2026-12-30",
+  "source": "Agent视频查新 2026-12-30（12-29 launch listings）"
+ },
+ {
+  "id": "storybook-11-agent-skills",
+  "name": "Storybook 11（官方Agent Skills）",
+  "url": "https://storybook.js.org/blog/storybook-11",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "Storybook",
+   "component-docs",
+   "CSF 4",
+   "漏收补齐"
+  ],
+  "why_good": "官方4个agent skills（component-docs/write-stories/test-stories/ui-review）+headless CLI+CSF 4，让Agent读组件文档写故事并做UI审查；12月1日发布属漏收补齐，如实标注",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Component Stories",
+    "term_zh": "组件故事",
+    "plain_explanation": "每个组件状态一个可运行示例，Agent照着写照着测",
+    "agent_prompt": "组件交付带stories覆盖各状态，用ui-review skill审查"
+   }
+  ],
+  "update_source": "Storybook blog",
+  "license": "开源（页面未标具体协议名）",
+  "verified_at": "2026-12-30",
+  "source": "漏收补齐 2026-12-30（发布2026-12-01）"
+ },
+ {
+  "id": "dembrandt",
+  "name": "dembrandt（dembrandt/dembrandt）",
+  "url": "https://github.com/dembrandt/dembrandt",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "DESIGN.md抽取",
+   "DTCG",
+   "MCP",
+   "CI drift"
+  ],
+  "why_good": "一条命令抽任意网站设计系统为DESIGN.md/DTCG/shadcn/Tailwind，含MCP与CI drift门防设计漂移；约4372星、12月27日仍活跃，属漏收补齐",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Design Drift Gate",
+    "term_zh": "设计漂移门禁",
+    "plain_explanation": "CI里查实现与设计系统是否越走越偏",
+    "agent_prompt": "设计系统抽成DESIGN.md+DTCG，CI加drift检查防漂移"
+   }
+  ],
+  "update_source": "GitHub dembrandt",
+  "license": "MIT",
+  "verified_at": "2026-12-30",
+  "source": "漏收补齐 2026-12-30（12-27活跃）"
+ },
+ {
+  "id": "cottoncandy-ui",
+  "name": "cottoncandy（shadcn Agent应用组件）",
+  "url": "https://cottoncandy.dev/system/components",
+  "category": "UI组件库",
+  "tags": [
+   "shadcn",
+   "Agent应用",
+   "审批卡",
+   "Tailwind v4"
+  ],
+  "why_good": "面向人与AI Agent协作应用的React/shadcn设计系统：免费primitives/组件/blocks/图表，含审批卡、任务列表、Agent计划、prompt composer等Agent界面零件，源码拷入自己仓库；X原作者12月29日帖发现，站点12月下旬上线推广",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Approval Card",
+    "term_zh": "审批卡片",
+    "plain_explanation": "Agent要动手前先出卡让人批准或拒绝",
+    "agent_prompt": "Agent应用给审批卡/收件箱，关键动作先批准再执行"
+   }
+  ],
+  "update_source": "cottoncandy.dev / X @stochastichimp",
+  "license": "免费件MIT，Pro付费（见站点）",
+  "verified_at": "2026-12-30",
+  "source": "X 2026-12-29原作者帖 https://x.com/stochastichimp/status/2137873167695962249"
  }
 ]
