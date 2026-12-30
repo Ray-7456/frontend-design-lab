@@ -1,11 +1,11 @@
 ---
 name: frontend-design-lab
 description: >-
-  Frontend Design Lab（前端设计实验室）: 469 curated frontend design resources in 13 categories.
+  Frontend Design Lab（前端设计实验室）: 487 curated frontend design resources in 13 categories.
   Translates vague requests like 'make it look better' into professional terminology + concrete parameters, routes by scenario (landing page, dashboard, AI interface, animation, typography, component library, agent video production / product launch video), generates executable prompts, and audits designs to remove the generic AI look.
   Use when building or restyling frontend pages, landing pages, dashboards, admin panels, AI chat interfaces, UI components, animations, typography, or color schemes; when choosing UI components / component libraries / design systems / design tokens; for generative UI, micro-interactions, transitions, 3D or data visualization; when the user asks what an effect is called, wants a design prompt for an agent, or says a page looks too templated / AI-generated and wants a redesign audit.
   Also use Build Me mode when the user has no frontend experience, describes needs in plain language, or says "build me" / "帮我做个" / "不懂前端": interview in plain language first, translate into a professional spec, confirm, then route.
-  前端设计实验室：整合 469 条前端设计资源（13 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库/Agent视频制作等），生成可直接执行的提示词，并按检查清单审查去 AI 味。
+  前端设计实验室：整合 487 条前端设计资源（13 大类），把模糊的「好看一点」翻译成专业术语+具体参数，按场景路由选型（落地页/后台系统/AI 界面/动效/排版/组件库/Agent视频制作等），生成可直接执行的提示词，并按检查清单审查去 AI 味。
   当用户要做或改前端页面、落地页、仪表盘、后台、AI 聊天界面、组件、动效、排版、配色，问某个效果叫什么、要给 Agent 的设计提示词，或嫌页面太模板/有 AI 味要审查改进时使用。
   用户没前端经验、说大白话，或主动说 Build Me / 帮我做个 / 不懂前端时，进入 Build Me 模式：先大白话访谈，翻译成专业规格确认后再路由。
 ---
@@ -26,7 +26,7 @@ description: >-
 
 ## 场景路由决策表 Scenario Routing（先路由，再选型）
 
-不要在 469 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
+不要在 487 条里大海捞针。先判断场景，缩小到 2–3 个分类，再按首选资源选型，并向用户说明为什么选它。
 
 | 场景 | 先看分类 | 首选资源 | 为什么 |
 |---|---|---|---|
@@ -45,7 +45,7 @@ description: >-
 | 做产品宣传视频 Product Launch Video / 发布片 / 讲解视频 Explainer / 口播剪辑 Talking-head Editing | Agent视频制作 | HyperFrames / Remotion（代码化视频框架）；video-shotcraft / huashu-motion / product-launch-motion（宣传片skill）；video-use / auto-editor（口播粗剪）；WhisperX（词级字幕）；CosyVoice（中文配音） | 先定片型（宣传/讲解/口播）再选流水线：代码化框架可复现可改一帧，字幕配音用词级时间戳对齐，先出脚本分镜确认再渲染 |
 | 中文产品 Chinese Products / 国内案例 Local Cases | 中文案例与跟踪名单、UI组件库 | Ant Design / Naive UI；COCO 动廊；XboxYan 纯 CSS 动效；大厂设计系统复盘 | 中文排版与国内用户习惯和英文站不同，优先看本土案例 |
 
-路由后仍拿不准时：查 `data/resources.json`（469 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
+路由后仍拿不准时：查 `data/resources.json`（487 条，按 category/tags 检索），或看 [references/resources-map.md](references/resources-map.md) 每类精选代表作。
 
 ## 工作流 Workflow
 
@@ -54,7 +54,7 @@ description: >-
 - 避开 AI 默认审美：紫蓝渐变堆砌、等权卡片墙、emoji 当图标、无层级的居中大标题。做换名测试：把产品名换掉还成立，就是模板，重做。
 
 ### 2. 按路由表查资源选型
-- 全量数据：`data/resources.json`（469 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
+- 全量数据：`data/resources.json`（487 条，13 大类）。字段：id、name、url、category、tags、why_good、interactive、terms、update_source、license、verified_at、source。
 - 精选地图：[references/resources-map.md](references/resources-map.md)。
 - 选型原则：地基用成熟库，炫酷效果点名组件，AI 界面用专用件，灵感先看真实产品再看获奖站。选完必须说明为什么。
 
