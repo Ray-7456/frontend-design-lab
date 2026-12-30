@@ -1,8 +1,8 @@
 # 资源地图（精选）
 
-全量 469 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 487 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
-## 交互式教程（20 条）
+## 交互式教程（22 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
 - [Josh W. Comeau 博客](https://www.joshwcomeau.com/) — 交互式CSS/动效/阴影文章，滑杆沙盒，概念靠摸出来
 - [Rauno Freiberg Craft](https://rauno.me/craft) — 交互设计随笔+可玩原型画廊，拆解好手感
@@ -14,7 +14,7 @@
 - [Juxtopposed《最短UI/UX课程》](https://www.youtube.com/watch?v=wIuVvCuiJhU) — 7分钟讲完UI/UX核心，223万播放
 - [Interface Craft](https://interfacecraft.dev) — 界面精细度文章+playground
 
-## 动效库与词典（41 条）
+## 动效库与词典（44 条）
 - [Motion (Framer Motion)](https://motion.dev) — React默认级动画库，弹簧与布局动画
 - [GSAP](https://gsap.com) — 专业时间线编排，ScrollTrigger滚动叙事
 - [Easings.net](https://easings.net) — 30种缓动速查：曲线图+预览+代码
@@ -26,7 +26,7 @@
 - [Rive](https://rive.app) — 状态机交互图形，动画会自己变状态
 - [cubic-bezier.com](https://cubic-bezier.com) — 拖控制点捏缓动曲线，双曲线赛跑对比
 
-## UI组件库（64 条）
+## UI组件库（70 条）
 - [shadcn/ui](https://ui.shadcn.com) — copy-in组件源码归自己，品味克制
 - [Radix UI](https://www.radix-ui.com) — Headless原语，焦点管理与ARIA做满
 - [Magic UI](https://magicui.design) — 150+精致小动效组件，shadcn动画搭档
@@ -38,7 +38,7 @@
 - [Libraries.dev](https://libraries.dev) — UI库索引
 - [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
 
-## Agent Skill与DESIGN.md（62 条）
+## Agent Skill与DESIGN.md（70 条）
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
 - [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
 - [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
@@ -46,7 +46,7 @@
 - [aiforui.dev/skills](https://aiforui.dev/skills) — Emil动效skill合集
 - [emilkowalski/skills review-animations](https://github.com/emilkowalski/skills/tree/main/skills/review-animations) — 让Agent自检动效的技能
 
-## 设计规范（21 条）
+## 设计规范（22 条）
 - [Material 3 Motion规范](https://m3.material.io/styles/motion/easing-and-duration) — 缓动与时长token表，面积越大时长越长
 - [Material Design 3](https://m3.material.io/get-started) — 动态取色、色彩角色、令牌体系完整
 - [Fluent 2](https://fluent2.microsoft.design/) — 微软跨端设计系统
@@ -57,7 +57,7 @@
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines) — 44pt触控、Dynamic Type、安全区，硬数字多
 - [Linear设计博客](https://linear.app/now/behind-the-latest-design-refresh) — 安静界面：不抢未挣得的注意力
 
-## 灵感案例（32 条）
+## 灵感案例（33 条）
 - [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678250717616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
 - [Minimal Gallery](https://minimal.gallery) — 只收极简站，学什么该删，治AI堆砌
 - [SaaSPO](https://saaspo.com) — SaaS落地页灵感库
@@ -81,7 +81,7 @@
 - [Inclusive Components](https://inclusive-components.design) — 逐个组件讲无障碍做法
 - [User Interface Wiki](https://userinterface.wiki) — 交互与动效随笔
 
-## 设计工具（34 条）
+## 设计工具（43 条）
 - [Utopia Fluid Type Calculator](https://utopia.fyi/type/calculator/) — 流式字号clamp()生成器，告别断点跳变
 - [Realtime Colors](https://realtimecolors.com) — 五角色色实时铺到真实站点，导出CSS变量
 - [OKLCH Color Picker](https://oklch.com) — 感知均匀选色，调明暗不翻车，开源
@@ -93,7 +93,7 @@
 - [Squoosh](https://squoosh.app) — 本地图片压缩转WebP/AVIF，对比滑杆
 - [SVGOMG](https://jakearchibald.github.io/svgomg) — SVGO可视化，给SVG图标做减法
 
-## AI界面组件（17 条）
+## AI界面组件（19 条）
 - [Vercel AI Elements](https://ai-sdk.dev/elements) — Prompt Input/Reasoning/Sources/Tool全套AI零件
 - [assistant-ui](https://www.assistant-ui.com) — 聊天运行时：thread/stream/tools/branching
 - [Ant Design X](https://ant-design-x.antgroup.com/components/introduce) — antd家族AI对话组件，RICH范式
@@ -101,7 +101,7 @@
 - [Beautiful UI](https://www.beautifului.dev/) — AI界面21原语：thinking trace/streaming/approval card
 - [Banani](https://banani.co) — AI生成UI
 
-## 素材与字体（26 条）
+## 素材与字体（27 条）
 - [Google Fonts](https://fonts.google.com) — 开源字体库，可变字体预览试穿
 - [Fontshare](https://fontshare.com) — ITF免费商用展示字体
 - [V-Fonts / Axis-Praxis](https://v-fonts.com) — 可变字体轴playground，拖轴看字形变
@@ -113,7 +113,7 @@
 - [元子字体选择册](https://www.yuanzi.online/writing/yuanzi-font-atlas/) — 先选语气再选字体，一键复制给Codex
 - [iconfont阿里巴巴矢量图标库](https://www.iconfont.cn) — 国内图标事实标准，商用授权逐个确认
 
-## 中文案例与跟踪名单（60 条）
+## 中文案例与跟踪名单（61 条）
 - [MocLab《拆解8套开源UI Skill》](https://www.moclab.top/posts/tool/ui-skills-de-ai-guide/) — 中文横评+Before/After+换名测试判断AI味
 - [Chilun UI 齿轮组件库](https://ui.chilunlab.com) — 实时交互资产+复制AI提示词+CLI/MCP，仓库github.com/chilunlab/chilun-ui
 - [BeiYu北煜《网页动效与AI前端实战》](https://juejin.cn/column/7716747648962691110) — 100+动效名称+物理参数+原生实现+可复制提示词，与本项目同构
@@ -136,7 +136,7 @@
 - [Apache ECharts](https://echarts.apache.org) — 中文仪表盘/大屏主力
 - [visx](https://github.com/airbnb/visx) — Airbnb React+D3原语
 
-## Agent视频制作（32 条）
+## Agent视频制作（34 条）
 - [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) — HTML写时间线逐帧seek渲染MP4，自带agent skills，Apache-2.0
 - [Remotion](https://github.com/remotion-dev/remotion) — React代码化视频框架本体；4人以上公司需付费许可
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — 124张镜头配方卡做电影级产品宣传片
@@ -267,3 +267,23 @@
 - [YouTube《Pixel Grid UI：原生popover替代JS胶水》](https://www.youtube.com/watch?v=7GHlOzUCab8) — 全片动效由HTML/CSS/JS在浏览器逐帧画出无视频剪辑；用原生popover/popovertarget把菜单脚本从46行减到9行，并实测AI生成代码不用popover，提醒审查AI代码（交互式教程）
 - [Raylight（产品与动效设计工具）](https://raylight.app) — 自称T3 Code for product and motion design：免费完整编辑器、无限MCP调用、可连自有Agent、导入Figma/AE；X原作者帖12月28日198赞254收藏（设计工具）
 - [apple-design-skill（dickwu）](https://github.com/dickwu/apple-design-skill) — 把Apple设计规范做成可装进Codex/Claude Code/Cursor的Skill，用于UI审查优化；近两天被多账号转发热度高，以原仓库收录（Agent Skill与DESIGN.md）
+
+## 2026-12-30 每日查新新增（18条，469→487）
+- [Glaze（celados/glaze）](https://github.com/celados/glaze) — 约80个组件按Components/Primitives/Style functions/Motion四层公开，行为层与样式层可单独取用，整库或单层都能用，自带给Agent的skill；12月29日开源，仅Solid 2、无React版，刚公开不接受外部PR（UI组件库）
+- [Bleed（R44VC0RP/bleed）](https://github.com/R44VC0RP/bleed) — 浏览器内一画布整合布局（Auto Layout/CSS Grid）、修图、实时WGSL shader与代码导出（CSS/Tailwind/React/DTCG token），Agent经MCP以83个文档工具同文件协作且整轮可撤销；12月29日建仓，桌面版alpha（设计工具）
+- [Flimsy（kuroi17/flimsy）](https://github.com/kuroi17/flimsy) — 把Figma式可视化编辑器挂到本地localhost，拖拽/改padding/选Tailwind v4与shadcn token后以确定性AST diff写回源码、零AI token，Alt+V可指着元素语音给Agent下指令；PH 12月28日发布、12月29日更新（设计工具）
+- [Trinkets（拟物小动画SVG skill）](https://www.producthunt.com/products/trinkets) — 给Claude Code/Codex的免费skill，专做80×80级拟物小动画SVG，内置光源方向、材质、几何与prefers-reduced-motion规则，替代为一个小图标引入Rive/Lottie运行时；PH 12月29日上榜（Agent Skill与DESIGN.md）
+- [Bloub（meowsora/bloub）](https://github.com/meowsora/bloub) — 给AI Agent的动画头像库，state直接映射idle/listen/think/work/speak/sleep等运行时状态，14种形状×4种材质，覆盖Vanilla/React/Vue/Svelte/Solid五包；v3.0于12月27/28日发布、12月29日单日+258星（AI界面组件）
+- [UXWoz（ZSvedic/uxwoz）](https://github.com/ZSvedic/uxwoz) — 把Wizard of Oz原型法产品化：从标准App模式出发只声明差异，用户每点一次、廉价模型实时画下一屏（约<10秒），适合当面给客户/领域专家做早期反馈；Show HN 12月29日发布（设计工具）
+- [Bonekit（mangerik/bonekit）](https://github.com/mangerik/bonekit) — 一张SVG加一个标关节的文本文件即可生成会动的网页吉祥物/开关/滑杆与Godot 4角色，资产是两个可手改文本文件不锁云端，编辑器可让本机Agent改局部；alpha阶段格式可能变，PH 12月27日发布、12月29日仍在发版（动效库与词典）
+- [glascii（myalydev/glascii）](https://github.com/myalydev/glascii) — 零WebGL、零依赖实现Apple式Liquid Glass折射：纯SVG filter+CSS backdrop-filter弯折真实DOM文本/按钮，与库内WebGL版liquid-glass互补，自带Agent skill；v0.1.8于12月27日发布（UI组件库）
+- [RollUI（单文件离线网页捏脸工具）](https://juejin.cn/post/7724249675558125595) — 单文件离线工具：拖入真实HTML后锁定喜欢的区块、按空格随机重组布局与组件，内置4624份MIT组件，Shadow DOM隔离样式；还能提取色板与Grid/Flex参数生成迁移提示词，直击AI紫粉渐变脸与只换配色不动布局（设计工具）
+- [掘金《用 :has() 和 :user-invalid 把表单校验提示交给 CSS》](https://juejin.cn/post/7724366190143504424) — 真实后台表单案例：:has()让父容器感知子输入状态、:user-invalid只在用户改过并离开后才报错，避免一打开满屏飘红；含提交按钮可用态与老浏览器降级（交互式教程）
+- [YouTube《Five CSS Scroll Animations》（liv for coding）](https://www.youtube.com/watch?v=lPHdF_RG268) — 纯CSS零JS逐行手打5个滚动动效：scroll(root)进度条、view() timeline卡片错峰入场、视差、毛玻璃粘性标题收缩、横向展示；含@supports降级与prefers-reduced-motion（动效库与词典）
+- [掘金《15条交互工程规范直接喂给AI》ui-interaction-rules](https://juejin.cn/post/7723487755476549672) — 把看得懂/用得快/不易错/有反馈/不中断5目标15原则做成可复制SKILL.md，每条WHEN/MUST/SHOULD/MUST NOT/ACCEPTANCE五段式，含冲突优先级与未验证不得标通过的反幻觉验收；12月27日发布、12月29日更新（Agent Skill与DESIGN.md）
+- [掘金《页面太挤先调间距还是换布局》Frontend Design Spec实测](https://juejin.cn/post/7723536529415815209) — 用开源设计Skill配套工作室对同一预约页做六版本实测，375×667视口像素实测证明换布局比调间距省得多（换风格省17px、换布局再省174px），含比较时保留已选状态与17项自动检查盲区讨论（Agent Skill与DESIGN.md）
+- [Gui（usegui.com）](https://usegui.com/) — 在真实运行App上点选元素（截图/HTML/样式/源码行号）让自己的coding agent改代码，改后截图自检、点击打字验证；多视口带标尺、每轮快照可Undo不碰git；alpha.59于12月29日发布（设计工具）
+- [Manto（原Frameo，长片生产harness）](https://manto.ai/) — 不是单clip模型而是长片生产harness：规划分镜、逐镜选模型（29个图/视频模型）、保持角色与世界一致、生成前报价、逐镜修订，有MCP可在Claude/ChatGPT调用；改名再推广非首发，付费credits（Agent视频制作）
+- [Storybook 11（官方Agent Skills）](https://storybook.js.org/blog/storybook-11) — 官方4个agent skills（component-docs/write-stories/test-stories/ui-review）+headless CLI+CSF 4，让Agent读组件文档写故事并做UI审查；12月1日发布属漏收补齐，如实标注（Agent Skill与DESIGN.md）
+- [dembrandt（dembrandt/dembrandt）](https://github.com/dembrandt/dembrandt) — 一条命令抽任意网站设计系统为DESIGN.md/DTCG/shadcn/Tailwind，含MCP与CI drift门防设计漂移；约4372星、12月27日仍活跃，属漏收补齐（Agent Skill与DESIGN.md）
+- [cottoncandy（shadcn Agent应用组件）](https://cottoncandy.dev/system/components) — 面向人与AI Agent协作应用的React/shadcn设计系统：免费primitives/组件/blocks/图表，含审批卡、任务列表、Agent计划、prompt composer等Agent界面零件，源码拷入自己仓库；X原作者12月29日帖发现，站点12月下旬上线推广（UI组件库）
