@@ -10174,5 +10174,271 @@
   "license": "免费件MIT，Pro付费（见站点）",
   "verified_at": "2026-12-30",
   "source": "X 2026-12-29原作者帖 https://x.com/stochastichimp/status/2137873167695962249"
+ },
+ {
+  "id": "claymation",
+  "name": "claymation（fournarin/claymation）",
+  "url": "https://github.com/fournarin/claymation",
+  "category": "Agent视频制作",
+  "tags": [
+   "three.js",
+   "定格动画",
+   "agent-skill",
+   "程序化动画"
+  ],
+  "why_good": "three.js黏土定格动画套件+Agent skill：一句话描述场景，Agent捏形打光以12姿势/秒渲染成片，纯代码无视频模型；12月29日登Hacker News头条（约700分），仓库12月11日创建、12月29日发1.5.0，核实约2115星",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Stop-motion Claymation",
+    "term_zh": "黏土定格动画",
+    "plain_explanation": "一帧一帧摆造型拍出来，带手工抖动感",
+    "agent_prompt": "hero动效用three.js黏土定格风：12姿势/秒、手工材质，不用视频模型"
+   }
+  ],
+  "update_source": "GitHub fournarin / Hacker News",
+  "license": "MIT",
+  "verified_at": "2026-12-31",
+  "source": "Hacker News 2026-12-29头条"
+ },
+ {
+  "id": "bloodmotion",
+  "name": "Bloodmotion（HTML直渲视频引擎）",
+  "url": "https://www.producthunt.com/products/bloodmotion",
+  "category": "Agent视频制作",
+  "tags": [
+   "HTML转视频",
+   "无浏览器渲染",
+   "HyperFrames兼容",
+   "增量重渲"
+  ],
+  "why_good": "自研HTML/CSS渲染引擎、不用Chrome把HTML/CSS/SVG/canvas/WebGL/GSAP直接渲成MP4/WebM/MOV/GIF，兼容HyperFrames页面格式且带skill文件供Claude Code/Codex/Cursor调用，改一词只重渲变化帧；12月30日Product Hunt当日第3，仓库12月26日公开约353星。速度数字为作者自测、macOS无WebGL",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Incremental Re-render",
+    "term_zh": "增量重渲",
+    "plain_explanation": "只重画改动的那几帧，不整片重来",
+    "agent_prompt": "HTML转视频改文案后只重渲变化帧，兼容HyperFrames页面格式"
+   }
+  ],
+  "update_source": "Product Hunt",
+  "license": "Apache-2.0",
+  "verified_at": "2026-12-31",
+  "source": "Product Hunt 2026-12-30"
+ },
+ {
+  "id": "wislet",
+  "name": "Wislet（3D天气小岛）",
+  "url": "https://www.producthunt.com/products/wislet",
+  "category": "灵感案例",
+  "tags": [
+   "3D可视化",
+   "天气",
+   "数据拟人化",
+   "环境叙事"
+  ],
+  "why_good": "把天气做成一座活的3D小岛：风吹棕榈、潮汐涨落、日月与真实天空同步，岛上老人下雨就收竿回家，用行为而非数字传达天气；12月30日Product Hunt当日第1-2名，免费无广告无追踪。iPhone/iOS 26+独占，价值在数据可视化灵感",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Ambient Data Visualization",
+    "term_zh": "环境式数据可视化",
+    "plain_explanation": "数据变成场景里的天气和行为，不用看数字",
+    "agent_prompt": "天气/状态数据做成环境场景，用行为传达而不是只放数字"
+   }
+  ],
+  "update_source": "Product Hunt",
+  "license": "免费闭源App（无开源许可）",
+  "verified_at": "2026-12-31",
+  "source": "Product Hunt 2026-12-30"
+ },
+ {
+  "id": "mogup",
+  "name": "Mogup（开源3D样机编辑器）",
+  "url": "https://www.producthunt.com/products/mogup-3",
+  "category": "设计工具",
+  "tags": [
+   "3D样机",
+   "mockup",
+   "agent搭场景",
+   "产品视觉"
+  ],
+  "why_good": "免费开源3D样机编辑器（Mac/Windows/Linux），接自己的ChatGPT/Claude Code用一句话让Agent搭场景：从70+模型选型、布光、按尺寸生成盒/瓶，再手动贴logo微调，导出最高8192px或Blender光追4096px；12月29日Product Hunt上架",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Agent-staged Mockup",
+    "term_zh": "Agent搭场景样机",
+    "plain_explanation": "一句话让Agent选模型布光，人再贴logo微调",
+    "agent_prompt": "产品样机先让Agent搭3D场景布光，再手动贴logo导出高清图"
+   }
+  ],
+  "update_source": "Product Hunt",
+  "license": "作者自述免费开源（PH页未标具体协议，复用前核仓库LICENSE）",
+  "verified_at": "2026-12-31",
+  "source": "Product Hunt 2026-12-29"
+ },
+ {
+  "id": "brandscrape",
+  "name": "brandscrape（scrape-do/brandscrape）",
+  "url": "https://github.com/scrape-do/brandscrape",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "DESIGN.md",
+   "design-tokens",
+   "品牌提取",
+   "实测",
+   "W3C DTCG"
+  ],
+  "why_good": "一条命令把任意网站实测成品牌指南：真实浏览器量测渲染值（确定性规则、每项选择带证据），一次产出DESIGN.md+W3C格式tokens.json+brand.css+guide.html，README附38站盲测基准（品牌字段正确率82%）；默认走Scrape.do云浏览器需token，也可本地Playwright免费跑，只测单页1440px",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Measured Brand Extraction",
+    "term_zh": "实测品牌提取",
+    "plain_explanation": "真浏览器量渲染值，不靠模型猜颜色字体",
+    "agent_prompt": "抽网站设计系统用真实浏览器量测，每项token带证据再产DESIGN.md"
+   }
+  ],
+  "update_source": "GitHub scrape-do",
+  "license": "Apache-2.0",
+  "verified_at": "2026-12-31",
+  "source": "GitHub查新 2026-12-31（仓库建于2026-12-29）"
+ },
+ {
+  "id": "ui-craft",
+  "name": "ui-craft（educlopez/ui-craft）",
+  "url": "https://github.com/educlopez/ui-craft",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "anti-slop",
+   "设计工程",
+   "critique打分",
+   "CLI",
+   "MCP质量门"
+  ],
+  "why_good": "SmoothUI作者的设计工程系统（约543星，漏收补齐）：15个领域品味规则+三个强度旋钮+5个风格变体skill+可打分critique（Nielsen十大启发式×6条设计定律×5个persona走查），Go CLI自动接线skill+命令+MCP质量门+review agent+设计记忆；12月30日仍高频推送",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Scored Design Critique",
+    "term_zh": "打分式设计审查",
+    "plain_explanation": "按启发式和定律逐项打分，问题按业务影响分级",
+    "agent_prompt": "交付前跑critique打分审查，问题按业务影响排序再修"
+   }
+  ],
+  "update_source": "GitHub educlopez",
+  "license": "MIT",
+  "verified_at": "2026-12-31",
+  "source": "漏收补齐 2026-12-31（创建2026-03-19，12-30推送）"
+ },
+ {
+  "id": "remocn",
+  "name": "Remocn（Remocn/remocn）",
+  "url": "https://github.com/Remocn/remocn",
+  "category": "Agent视频制作",
+  "tags": [
+   "Remotion",
+   "组件registry",
+   "MCP",
+   "字幕",
+   "shadcn式安装"
+  ],
+  "why_good": "给Agent的Remotion视频组件库（漏收补齐）：935个MIT组件（文字动效/转场/背景/shader/字幕31种样式/应用界面模拟/整片模板），shadcn式registry把源码装进自己项目，另有agent skill、插件和免费无key托管MCP；与官方Remotion skills分工：官方教怎么写对代码，Remocn给画面上放什么。Remotion框架自身授权限制仍适用",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Video Component Registry",
+    "term_zh": "视频组件注册表",
+    "plain_explanation": "像shadcn一样把视频零件源码装进项目",
+    "agent_prompt": "Remotion出片先从registry装字幕/转场组件源码，再改成自己的"
+   }
+  ],
+  "update_source": "GitHub Remocn",
+  "license": "MIT（Remotion框架另有授权）",
+  "verified_at": "2026-12-31",
+  "source": "漏收补齐 2026-12-31（创建2026-04-07）"
+ },
+ {
+  "id": "viral-hook-launch",
+  "name": "viral-hook-launch（网址转7秒发布片skill）",
+  "url": "https://github.com/atharvamhaske/viral-hook-launch",
+  "category": "Agent视频制作",
+  "tags": [
+   "发布片",
+   "网址转视频",
+   "Remotion",
+   "品牌提取",
+   "7秒hook"
+  ],
+  "why_good": "单用途skill（约445星，漏收补齐）：给一个网址自动读logo/品牌色/字体/截图，生成7秒1920×1080 60fps发布片（logo钉中央、30个场景先快后慢切、品牌名落版）；默认无声，README明示首秒快闪光敏风险、只应为自有产品做片",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Hook Launch Video",
+    "term_zh": "钩子发布片",
+    "plain_explanation": "前几秒快切抓眼球，最后品牌落版",
+    "agent_prompt": "产品发布片做7秒hook：快切场景+logo落版，只用自有品牌素材"
+   }
+  ],
+  "update_source": "GitHub atharvamhaske",
+  "license": "MIT（示例品牌素材不在MIT范围）",
+  "verified_at": "2026-12-31",
+  "source": "漏收补齐 2026-12-31（创建2026-12-23，12-30推送）"
+ },
+ {
+  "id": "master-ui",
+  "name": "Master UI（master-co/ui）",
+  "url": "https://ui.master.co/",
+  "category": "UI组件库",
+  "tags": [
+   "原生HTML/CSS",
+   "组件契约",
+   "Master CSS",
+   "skill",
+   "零JS"
+  ],
+  "why_good": "原生HTML/CSS组件库（漏收补齐，X 12月29日热帖发现）：每个组件一份样式表+一份JSON契约（类名/状态/自定义属性/正确示例），checker查违规标记，自带master-ui skill教Agent按契约写；dialog/popover/anchor positioning等平台能力优先、零JS起步，2.6新增Flows/座位图/Sankey图",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Component Contract",
+    "term_zh": "组件契约",
+    "plain_explanation": "每个组件写明类名状态和正确写法，写错有检查器报",
+    "agent_prompt": "组件库给每件配JSON契约+checker，Agent照契约写标记"
+   }
+  ],
+  "update_source": "ui.master.co / GitHub master-co",
+  "license": "MIT",
+  "verified_at": "2026-12-31",
+  "source": "X 2026-12-29帖 https://x.com/aron1tw/status/2137927146479956299（漏收补齐）"
+ },
+ {
+  "id": "design-skill-extension",
+  "name": "Design Skill（getdesignskill，网页区块复制扩展）",
+  "url": "https://getdesignskill.com",
+  "category": "设计工具",
+  "tags": [
+   "Chrome扩展",
+   "区块复制",
+   "Figma/Framer",
+   "DESIGN.md",
+   "MCP"
+  ],
+  "why_good": "Chrome扩展：点选网页任意区块，连布局样式动效复制到Framer/Figma图层或HTML/React/Tailwind代码，也可生成DESIGN.md简报或经MCP让Claude Code/Codex/Cursor读取所选区块；免费版每月限额、付费$7起，12月25日更新至0.9.1，X 12月30日原作者帖推广。只应复制自有或获授权的设计",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Section Capture",
+    "term_zh": "区块捕获",
+    "plain_explanation": "点中网页一块，连样式动效整块拿走",
+    "agent_prompt": "参考区块先捕获成图层/代码/DESIGN.md，只用自有或获授权设计"
+   }
+  ],
+  "update_source": "getdesignskill.com / Chrome Web Store",
+  "license": "商业付费产品（免费版限额）",
+  "verified_at": "2026-12-31",
+  "source": "X 2026-12-30原作者帖 https://x.com/karimcreates/status/2138294451176927394"
  }
 ]
