@@ -1,6 +1,6 @@
 # 资源地图（精选）
 
-全量 487 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 497 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
 ## 交互式教程（22 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
@@ -26,7 +26,7 @@
 - [Rive](https://rive.app) — 状态机交互图形，动画会自己变状态
 - [cubic-bezier.com](https://cubic-bezier.com) — 拖控制点捏缓动曲线，双曲线赛跑对比
 
-## UI组件库（70 条）
+## UI组件库（71 条）
 - [shadcn/ui](https://ui.shadcn.com) — copy-in组件源码归自己，品味克制
 - [Radix UI](https://www.radix-ui.com) — Headless原语，焦点管理与ARIA做满
 - [Magic UI](https://magicui.design) — 150+精致小动效组件，shadcn动画搭档
@@ -38,7 +38,7 @@
 - [Libraries.dev](https://libraries.dev) — UI库索引
 - [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
 
-## Agent Skill与DESIGN.md（70 条）
+## Agent Skill与DESIGN.md（72 条）
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
 - [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
 - [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
@@ -57,7 +57,7 @@
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines) — 44pt触控、Dynamic Type、安全区，硬数字多
 - [Linear设计博客](https://linear.app/now/behind-the-latest-design-refresh) — 安静界面：不抢未挣得的注意力
 
-## 灵感案例（33 条）
+## 灵感案例（34 条）
 - [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678250717616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
 - [Minimal Gallery](https://minimal.gallery) — 只收极简站，学什么该删，治AI堆砌
 - [SaaSPO](https://saaspo.com) — SaaS落地页灵感库
@@ -81,7 +81,7 @@
 - [Inclusive Components](https://inclusive-components.design) — 逐个组件讲无障碍做法
 - [User Interface Wiki](https://userinterface.wiki) — 交互与动效随笔
 
-## 设计工具（43 条）
+## 设计工具（45 条）
 - [Utopia Fluid Type Calculator](https://utopia.fyi/type/calculator/) — 流式字号clamp()生成器，告别断点跳变
 - [Realtime Colors](https://realtimecolors.com) — 五角色色实时铺到真实站点，导出CSS变量
 - [OKLCH Color Picker](https://oklch.com) — 感知均匀选色，调明暗不翻车，开源
@@ -136,7 +136,7 @@
 - [Apache ECharts](https://echarts.apache.org) — 中文仪表盘/大屏主力
 - [visx](https://github.com/airbnb/visx) — Airbnb React+D3原语
 
-## Agent视频制作（34 条）
+## Agent视频制作（38 条）
 - [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) — HTML写时间线逐帧seek渲染MP4，自带agent skills，Apache-2.0
 - [Remotion](https://github.com/remotion-dev/remotion) — React代码化视频框架本体；4人以上公司需付费许可
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — 124张镜头配方卡做电影级产品宣传片
@@ -287,3 +287,15 @@
 - [Storybook 11（官方Agent Skills）](https://storybook.js.org/blog/storybook-11) — 官方4个agent skills（component-docs/write-stories/test-stories/ui-review）+headless CLI+CSF 4，让Agent读组件文档写故事并做UI审查；12月1日发布属漏收补齐，如实标注（Agent Skill与DESIGN.md）
 - [dembrandt（dembrandt/dembrandt）](https://github.com/dembrandt/dembrandt) — 一条命令抽任意网站设计系统为DESIGN.md/DTCG/shadcn/Tailwind，含MCP与CI drift门防设计漂移；约4372星、12月27日仍活跃，属漏收补齐（Agent Skill与DESIGN.md）
 - [cottoncandy（shadcn Agent应用组件）](https://cottoncandy.dev/system/components) — 面向人与AI Agent协作应用的React/shadcn设计系统：免费primitives/组件/blocks/图表，含审批卡、任务列表、Agent计划、prompt composer等Agent界面零件，源码拷入自己仓库；X原作者12月29日帖发现，站点12月下旬上线推广（UI组件库）
+
+## 2026-12-31 每日查新新增（10条，487→497）
+- [claymation（fournarin/claymation）](https://github.com/fournarin/claymation) — three.js黏土定格动画套件+Agent skill：一句话描述场景，Agent捏形打光以12姿势/秒渲染成片，纯代码无视频模型；12月29日登Hacker News头条（约700分），仓库12月11日创建、12月29日发1.5.0，核实约2115星（Agent视频制作）
+- [Bloodmotion（HTML直渲视频引擎）](https://www.producthunt.com/products/bloodmotion) — 自研HTML/CSS渲染引擎、不用Chrome把HTML/CSS/SVG/canvas/WebGL/GSAP直接渲成MP4/WebM/MOV/GIF，兼容HyperFrames页面格式且带skill文件供Claude Code/Codex/Cursor调用，改一词只重渲变化帧；12月30日Product Hunt当日第3，仓库12月26日公开约353星。速度数字为作者自测、macOS无WebGL（Agent视频制作）
+- [Wislet（3D天气小岛）](https://www.producthunt.com/products/wislet) — 把天气做成一座活的3D小岛：风吹棕榈、潮汐涨落、日月与真实天空同步，岛上老人下雨就收竿回家，用行为而非数字传达天气；12月30日Product Hunt当日第1-2名，免费无广告无追踪。iPhone/iOS 26+独占，价值在数据可视化灵感（灵感案例）
+- [Mogup（开源3D样机编辑器）](https://www.producthunt.com/products/mogup-3) — 免费开源3D样机编辑器（Mac/Windows/Linux），接自己的ChatGPT/Claude Code用一句话让Agent搭场景：从70+模型选型、布光、按尺寸生成盒/瓶，再手动贴logo微调，导出最高8192px或Blender光追4096px；12月29日Product Hunt上架（设计工具）
+- [brandscrape（scrape-do/brandscrape）](https://github.com/scrape-do/brandscrape) — 一条命令把任意网站实测成品牌指南：真实浏览器量测渲染值（确定性规则、每项选择带证据），一次产出DESIGN.md+W3C格式tokens.json+brand.css+guide.html，README附38站盲测基准（品牌字段正确率82%）；默认走Scrape.do云浏览器需token，也可本地Playwright免费跑，只测单页1440px（Agent Skill与DESIGN.md）
+- [ui-craft（educlopez/ui-craft）](https://github.com/educlopez/ui-craft) — SmoothUI作者的设计工程系统（约543星，漏收补齐）：15个领域品味规则+三个强度旋钮+5个风格变体skill+可打分critique（Nielsen十大启发式×6条设计定律×5个persona走查），Go CLI自动接线skill+命令+MCP质量门+review agent+设计记忆；12月30日仍高频推送（Agent Skill与DESIGN.md）
+- [Remocn（Remocn/remocn）](https://github.com/Remocn/remocn) — 给Agent的Remotion视频组件库（漏收补齐）：935个MIT组件（文字动效/转场/背景/shader/字幕31种样式/应用界面模拟/整片模板），shadcn式registry把源码装进自己项目，另有agent skill、插件和免费无key托管MCP；与官方Remotion skills分工：官方教怎么写对代码，Remocn给画面上放什么。Remotion框架自身授权限制仍适用（Agent视频制作）
+- [viral-hook-launch（网址转7秒发布片skill）](https://github.com/atharvamhaske/viral-hook-launch) — 单用途skill（约445星，漏收补齐）：给一个网址自动读logo/品牌色/字体/截图，生成7秒1920×1080 60fps发布片（logo钉中央、30个场景先快后慢切、品牌名落版）；默认无声，README明示首秒快闪光敏风险、只应为自有产品做片（Agent视频制作）
+- [Master UI（master-co/ui）](https://ui.master.co/) — 原生HTML/CSS组件库（漏收补齐，X 12月29日热帖发现）：每个组件一份样式表+一份JSON契约（类名/状态/自定义属性/正确示例），checker查违规标记，自带master-ui skill教Agent按契约写；dialog/popover/anchor positioning等平台能力优先、零JS起步，2.6新增Flows/座位图/Sankey图（UI组件库）
+- [Design Skill（getdesignskill，网页区块复制扩展）](https://getdesignskill.com) — Chrome扩展：点选网页任意区块，连布局样式动效复制到Framer/Figma图层或HTML/React/Tailwind代码，也可生成DESIGN.md简报或经MCP让Claude Code/Codex/Cursor读取所选区块；免费版每月限额、付费$7起，12月25日更新至0.9.1，X 12月30日原作者帖推广。只应复制自有或获授权的设计（设计工具）
