@@ -6,7 +6,7 @@
 
 ## English
 
-Turn **487 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
+Turn **497 curated frontend design resources (13 categories)** into something your AI agent can actually use: route by scenario, pick the right components, generate prompts with real terminology and parameters, and audit designs to remove the generic "AI look".
 
 Core idea: **every effect has a name.** Name the term first, give parameters second, verify last — never just say "make it more premium / smoother".
 
@@ -21,8 +21,8 @@ Collecting resources is easy; knowing which one to pick is hard. This repo is no
 
 ### Features
 
-- 487 resources across 13 categories, each with why it's good, related terms, license, and verification date
-- Scenario routing table so agents don't search 487 entries blindly
+- 497 resources across 13 categories, each with why it's good, related terms, license, and verification date
+- Scenario routing table so agents don't search 497 entries blindly
 - Bilingual terminology glossary (term + plain-language explanation + how to say it to an agent)
 - Prompt templates for new pages, redesigns, animation, color, and typography
 - Design audit checklist and hard rules (type scale, spacing, contrast, motion timing…)
@@ -55,7 +55,7 @@ The agent routes by scenario, names terms and parameters, produces an executable
 
 `data/resources.json` is the full structured dataset, searchable directly. Fields: `id`, `name`, `url`, `category`, `tags`, `why_good`, `interactive`, `terms`, `update_source`, `license`, `verified_at`, `source`. Note: category values are in Chinese (see the table below).
 
-### Categories (13 categories, 487 resources)
+### Categories (13 categories, 497 resources)
 
 | Category | Count | What's inside |
 |---|---|---|
@@ -83,7 +83,7 @@ MIT. Principles and terminology are distilled with attribution; paid content is 
 
 ## 中文
 
-把 **487 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
+把 **497 条前端设计资源（13 大类）** 变成 Agent 能用的能力：按场景路由选型、用术语+参数生成提示词、按清单审查去 AI 味。
 
 核心思路：**效果都有名字。** 先报术语、再给参数、最后验收——不要凭感觉描述「高级一点、丝滑一点」。
 
@@ -130,7 +130,7 @@ python3 -c "import json; d=json.load(open('data/resources.json')); print([x['nam
 
 字段：`id`、`name`、`url`、`category`、`tags`、`why_good`（为什么好）、`interactive`（适合做成什么交互）、`terms`（相关术语）、`update_source`、`license`、`verified_at`、`source`。
 
-## 分类一览（13 大类，487 条）
+## 分类一览（13 大类，497 条）
 
 | 分类 | 条数 | 收什么 |
 |---|---|---|
@@ -162,7 +162,7 @@ frontend-design-lab/
 │   ├── checklist.md            # 设计审查清单
 │   └── build-me.md             # Build Me 大白话访谈模式
 └── data/
-    └── resources.json          # 全量 487 条结构化数据
+    └── resources.json          # 全量 497 条结构化数据
 ```
 
 ## 如何更新
