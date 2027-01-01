@@ -160,6 +160,9 @@ frontend-design-lab/
 │   ├── resources-map.md        # 13 大类精选资源地图
 │   ├── prompt-templates.md     # 提示词模板
 │   ├── checklist.md            # 设计审查清单
+│   ├── design-tokens.md        # 可直接复制的语义 tokens（oklch/双主题/字号阶梯/动效）
+│   ├── scene-recipes.md        # 五场景配方（落地页/仪表盘/新闻热点/AI聊天/组件库展示）
+│   ├── visual-reference.md     # 视觉标杆与「好看」判断标准（截图盲审用）
 │   └── build-me.md             # Build Me 大白话访谈模式
 └── data/
     └── resources.json          # 全量 507 条结构化数据
