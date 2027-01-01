@@ -10440,5 +10440,272 @@
   "license": "商业付费产品（免费版限额）",
   "verified_at": "2026-12-31",
   "source": "X 2026-12-30原作者帖 https://x.com/karimcreates/status/2138294451176927394"
+ },
+ {
+  "id": "scrim-ui",
+  "name": "Scrim UI",
+  "url": "https://scrimui.dev/components",
+  "category": "AI界面组件",
+  "tags": [
+   "React",
+   "shader",
+   "AI界面",
+   "shadcn registry",
+   "物理交互"
+  ],
+  "why_good": "197个可复制React动效/shader/AI界面组件（Rain Glass/Ink/Topo等shader背景、Liquid Gauge/Detent Dial/Pull Cord Switch等物理交互、Coding Agent Workspace/Grounded Research Chat/Voice & Memory Agent等完整agent模式），另带146个官方设计系统与69个Figma kit的Design Systems Hub；每页实时交互预览+一键复制源码，shadcn registry安装。Show HN 2026-12-31发布，138免费+59付费，GitHub仅约5星、靠内容完整度入选",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Agent Interface Pattern",
+    "term_zh": "Agent界面模式",
+    "plain_explanation": "把agent工作台/研究聊天/语音记忆做成完整可复制的界面零件",
+    "agent_prompt": "AI界面先选完整agent模式组件（工作台/研究聊天/语音），再换成自己的数据"
+   }
+  ],
+  "update_source": "scrimui.dev / Hacker News",
+  "license": "免费部分MIT，Pro一次性付费",
+  "verified_at": "2027-01-01",
+  "source": "Show HN 2026-12-31"
+ },
+ {
+  "id": "opendesign-mcp",
+  "name": "OpenDesign-MCP（mishafyi/OpenDesign-MCP）",
+  "url": "https://github.com/mishafyi/OpenDesign-MCP",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "MCP",
+   "组件索引",
+   "离线搜索",
+   "shadcn registry"
+  ],
+  "why_good": "给coding agent的离线组件索引MCP：约20万web组件（shadcn及伙伴registry约18.9万、21st.dev、UIverse）+约1.2万Swift包，索引随npm包分发、离线可搜、每条带安装命令，按来源星数/收藏排序，直击agent总从零造轮子；作者自陈偶尔仍忘记先查、无法判断组件代码质量。Show HN 2026-12-30，v0.4.0同日发布，约41星",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Offline Component Index",
+    "term_zh": "离线组件索引",
+    "plain_explanation": "把海量现成组件做成本地可搜目录，写之前先查有没有现成的",
+    "agent_prompt": "造组件前先查离线组件索引，命中就装现成的并核license"
+   }
+  ],
+  "update_source": "GitHub mishafyi",
+  "license": "MIT（各组件保留原作者license）",
+  "verified_at": "2027-01-01",
+  "source": "Show HN 2026-12-30"
+ },
+ {
+  "id": "ruido",
+  "name": "ruido（AnaArsonist/ruido）",
+  "url": "https://github.com/AnaArsonist/ruido",
+  "category": "动效库与词典",
+  "tags": [
+   "Web Audio",
+   "UI声音",
+   "声音设计系统",
+   "零依赖"
+  ],
+  "why_good": "可编程的声音设计系统（漏收补齐）：用Web Audio实时合成UI交互音，11个语义cue×glass/wood/synth三种材质×subtle/normal/strong三档强调，强调靠编曲而非音量；零音频文件、零运行时依赖，React/Vue/Svelte适配+playground。2026-12-18创建，核查约244星，npm 0.2.8于12-30更新，Codrops已收录。补库内听觉反馈空缺",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Sonic Feedback / UI Sound Design",
+    "term_zh": "UI声音反馈",
+    "plain_explanation": "点击/成功/报错各有合成音色，材质和强弱可调",
+    "agent_prompt": "给关键交互加合成UI音：语义cue×材质×强调档，零音频文件"
+   }
+  ],
+  "update_source": "GitHub AnaArsonist",
+  "license": "MIT",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（创建2026-12-18，12-30更新）"
+ },
+ {
+  "id": "winkfold",
+  "name": "Winkfold（AdityaKodez/winkfold）",
+  "url": "https://github.com/AdityaKodez/winkfold",
+  "category": "UI组件库",
+  "tags": [
+   "SVG头像",
+   "确定性生成",
+   "零依赖",
+   "眨眼",
+   "视线跟随"
+  ],
+  "why_good": "零依赖动态SVG头像库（漏收补齐），boring-avatars的现代替代：163–195个手绘角色、10个风格包、确定性生成（同名同脸）、会眨眼且视线跟随光标，支持React/RSC/Web Components，官网改名选风格直接下载SVG/PNG。2026-12-06创建，核查约650星，最新版avatars-v2.8.0（12-27）",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Deterministic Avatar",
+    "term_zh": "确定性头像",
+    "plain_explanation": "同一个名字永远生成同一张脸，不用存图片",
+    "agent_prompt": "默认头像用确定性SVG生成：同名同脸、可眨眼跟随光标"
+   }
+  ],
+  "update_source": "GitHub AdityaKodez",
+  "license": "MIT（代码与全部SVG素材同授权）",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（创建2026-12-06）"
+ },
+ {
+  "id": "tonenote-tone-ui",
+  "name": "Tone UI / tonenote（realchendahuang/tonenote）",
+  "url": "https://github.com/realchendahuang/tonenote",
+  "category": "UI组件库",
+  "tags": [
+   "AI-native",
+   "设计系统",
+   "token schema",
+   "中文作者",
+   "合规审计"
+  ],
+  "why_good": "中文作者陈大黄的AI-native设计系统（漏收补齐）：单一token schema编译到React 19/Vue 3/Vanilla/原生/GenUI，188个可交互组件demo+40个设计系统规格、90/9/1中性色、Apple G²连续圆角、离线合规审计、渐进披露agent文档与一键复制提示词，与实验室理念同构。2026-11-22创建、约395星；第三方自动扫描曾报标记未核实，装skill前先审源码",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Single Token Schema",
+    "term_zh": "单一Token模式源",
+    "plain_explanation": "一份token定义编译出各平台样式，不多处维护走样",
+    "agent_prompt": "设计系统用单一token schema编译多平台，配离线合规审计"
+   }
+  ],
+  "update_source": "GitHub realchendahuang",
+  "license": "MIT",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（创建2026-11-22）"
+ },
+ {
+  "id": "juejin-dark-a4-pdf",
+  "name": "掘金《网页好看，PDF就崩：深色A4报告的9个坑》",
+  "url": "https://juejin.cn/post/7725268026103119898",
+  "category": "交互式教程",
+  "tags": [
+   "打印样式",
+   "PDF导出",
+   "print-color-adjust",
+   "A4分页",
+   "Playwright"
+  ],
+  "why_good": "深色报告导出PDF的实战长文：四类崩法（图表空白、深色变白、卡片腰斩、中文方框）逐个对应根因与做法——手写内联SVG替代异步图表库、print-color-adjust:exact、固定210mm×297mm分页、双栏grid不用float、系统字体栈、KPI数字与单位分离，并给完整A4骨架、Playwright导出脚本与逐页回渲校验清单。2026-12-31发布，文末含作者自家技能推广",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Print Stylesheet / print-color-adjust",
+    "term_zh": "打印样式与保色",
+    "plain_explanation": "导出PDF时强制保留深色背景并控制分页断点",
+    "agent_prompt": "深色报告导出PDF：print-color-adjust:exact+固定A4分页+内联SVG图表"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "文章版权归作者（只提炼方法）",
+  "verified_at": "2027-01-01",
+  "source": "掘金 2026-12-31"
+ },
+ {
+  "id": "juejin-css-cat-house",
+  "name": "掘金《用CSS画了间猫房，还养了只会踩奶的电子猫》",
+  "url": "https://juejin.cn/post/7725342340353032219",
+  "category": "中文案例与跟踪名单",
+  "tags": [
+   "CSS绘画",
+   "分层动画",
+   "transform-origin",
+   "无弹窗反馈",
+   "小程序"
+  ],
+  "why_good": "真实上线小程序的细节复盘：猫拆body/head/tail/paw分部位动、按颈/尾根/前爪根算transform-origin旋转轴（歪头、尾巴、踩奶前爪交替），待机小动作周期取呼吸动画两倍、夜里关眨眼；猫房纯CSS零图片，窗外天气按日期种子确定性生成；删掉所有详情/确认弹窗改卡片飘字反馈。实现是原生WXML/WXSS，可迁移的是分层与轴心思路。2026-12-31发布",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Layered Animation / Transform Origin",
+    "term_zh": "分层动画与旋转轴心",
+    "plain_explanation": "把角色拆部位，每部位绕自己的关节转",
+    "agent_prompt": "角色动画拆层并逐部位设transform-origin，待机动作错周期"
+   }
+  ],
+  "update_source": "掘金",
+  "license": "文章版权归作者（只提炼方法）",
+  "verified_at": "2027-01-01",
+  "source": "掘金 2026-12-31"
+ },
+ {
+  "id": "openchatcut",
+  "name": "OpenChatCut（0xsline/OpenChatCut）",
+  "url": "https://github.com/0xsline/OpenChatCut",
+  "category": "Agent视频制作",
+  "tags": [
+   "对话剪辑",
+   "多轨时间线",
+   "MCP",
+   "Remotion",
+   "本地优先"
+  ],
+  "why_good": "本地优先的对话式AI视频编辑器（漏收补齐）：Agent改的是真实多轨时间线（轨道/片段/转场/字幕/关键帧都可继续手改、撤销、存版本），不是一次性生成不可改的成片；内置Agent与外部MCP Agent（Codex/Claude Code）共用同一套编辑工具，带Agent Skills、Remotion渲染、逐词转录剪辑、FCPXML导出。与代码生成视频路线互补。约3942星，12-30仍推送",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Conversational Timeline Editing",
+    "term_zh": "对话式时间线剪辑",
+    "plain_explanation": "用说话改真实时间线，改完还能手调和撤销",
+    "agent_prompt": "Agent剪辑要落到可编辑多轨时间线，不要只给不可改成片"
+   }
+  ],
+  "update_source": "GitHub 0xsline",
+  "license": "AGPL-3.0（另有付费桌面版Pro，商用集成注意传染性）",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（12-30推送）"
+ },
+ {
+  "id": "claude-remotion-skill",
+  "name": "claude-remotion-skill（haidrrrry）",
+  "url": "https://github.com/haidrrrry/claude-remotion-skill",
+  "category": "Agent视频制作",
+  "tags": [
+   "Remotion",
+   "动效规则",
+   "弹簧缓动",
+   "抽帧自检"
+  ],
+  "why_good": "把动态图形手艺编码成10条硬规则的Remotion skill（漏收补齐，约2113星）：禁用线性插值只用弹簧/贝塞尔、入场2–3属性同动、stagger错峰、五层背景栈、静图必加Ken Burns、单theme.ts管色值缓动，并强制渲染→抽帧检查→修复→重渲染闭环；含17个可复制动效组件。与官方Remotion skills分工：官方教API，这条教动效品味与自检",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Motion Craft Rules",
+    "term_zh": "动效手艺规则",
+    "plain_explanation": "弹簧不用线性、多属性同入场、错峰、抽帧自检",
+    "agent_prompt": "Remotion动效守硬规则：弹簧缓动+stagger错峰+渲染后抽帧检查"
+   }
+  ],
+  "update_source": "GitHub haidrrrry",
+  "license": "MIT",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（12-24推送）"
+ },
+ {
+  "id": "designpowers",
+  "name": "designpowers（Owl-Listener/designpowers）",
+  "url": "https://github.com/Owl-Listener/designpowers",
+  "category": "Agent Skill与DESIGN.md",
+  "tags": [
+   "多Agent编排",
+   "设计流程",
+   "无障碍",
+   "DESIGN.md",
+   "36 skills"
+  ],
+  "why_good": "10个专职设计Agent（策略/调研/灵感/视觉/动效/文案/构建/无障碍评审/批评/启发式评估）+36个skills的完整设计流程（漏收补齐，约272星），无障碍贯穿每一步而非末尾补；含design-md（读写DESIGN.md、把文件当数据防注入）与design-library（离线品牌DESIGN.md索引）；Direct/Auto双模式，模型无关。第三方扫描曾对其中一skill报高危信号，装前审hooks/scripts源码",
+  "interactive": true,
+  "terms": [
+   {
+    "term_en": "Design Agent Orchestration",
+    "term_zh": "设计Agent编排",
+    "plain_explanation": "多个专职agent按流程交接，无障碍全程在场",
+    "agent_prompt": "复杂设计任务用多agent流水线，每步留交接物与审批点"
+   }
+  ],
+  "update_source": "GitHub Owl-Listener",
+  "license": "MIT",
+  "verified_at": "2027-01-01",
+  "source": "漏收补齐 2027-01-01（12-29推送）"
  }
 ]
