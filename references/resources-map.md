@@ -1,8 +1,8 @@
 # 资源地图（精选）
 
-全量 497 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 507 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
-## 交互式教程（22 条）
+## 交互式教程（23 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
 - [Josh W. Comeau 博客](https://www.joshwcomeau.com/) — 交互式CSS/动效/阴影文章，滑杆沙盒，概念靠摸出来
 - [Rauno Freiberg Craft](https://rauno.me/craft) — 交互设计随笔+可玩原型画廊，拆解好手感
@@ -14,7 +14,7 @@
 - [Juxtopposed《最短UI/UX课程》](https://www.youtube.com/watch?v=wIuVvCuiJhU) — 7分钟讲完UI/UX核心，223万播放
 - [Interface Craft](https://interfacecraft.dev) — 界面精细度文章+playground
 
-## 动效库与词典（44 条）
+## 动效库与词典（45 条）
 - [Motion (Framer Motion)](https://motion.dev) — React默认级动画库，弹簧与布局动画
 - [GSAP](https://gsap.com) — 专业时间线编排，ScrollTrigger滚动叙事
 - [Easings.net](https://easings.net) — 30种缓动速查：曲线图+预览+代码
@@ -26,7 +26,7 @@
 - [Rive](https://rive.app) — 状态机交互图形，动画会自己变状态
 - [cubic-bezier.com](https://cubic-bezier.com) — 拖控制点捏缓动曲线，双曲线赛跑对比
 
-## UI组件库（71 条）
+## UI组件库（73 条）
 - [shadcn/ui](https://ui.shadcn.com) — copy-in组件源码归自己，品味克制
 - [Radix UI](https://www.radix-ui.com) — Headless原语，焦点管理与ARIA做满
 - [Magic UI](https://magicui.design) — 150+精致小动效组件，shadcn动画搭档
@@ -38,7 +38,7 @@
 - [Libraries.dev](https://libraries.dev) — UI库索引
 - [Bencho](https://bencho.dev) — 交互React组件库，按交互类型筛选，带MCP
 
-## Agent Skill与DESIGN.md（72 条）
+## Agent Skill与DESIGN.md（74 条）
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) — 精致感数值化：同心圆角、光学对齐、按下缩放0.96
 - [Oil UI](https://github.com/oil-oil/oil-ui) — 中文全流程：三方向对比、截图盲审、去AI味，画廊ui.oiloil.org
 - [ThinkUI](https://thinkui.xyz) — 给agent的UI上下文
@@ -93,7 +93,7 @@
 - [Squoosh](https://squoosh.app) — 本地图片压缩转WebP/AVIF，对比滑杆
 - [SVGOMG](https://jakearchibald.github.io/svgomg) — SVGO可视化，给SVG图标做减法
 
-## AI界面组件（19 条）
+## AI界面组件（20 条）
 - [Vercel AI Elements](https://ai-sdk.dev/elements) — Prompt Input/Reasoning/Sources/Tool全套AI零件
 - [assistant-ui](https://www.assistant-ui.com) — 聊天运行时：thread/stream/tools/branching
 - [Ant Design X](https://ant-design-x.antgroup.com/components/introduce) — antd家族AI对话组件，RICH范式
@@ -113,7 +113,7 @@
 - [元子字体选择册](https://www.yuanzi.online/writing/yuanzi-font-atlas/) — 先选语气再选字体，一键复制给Codex
 - [iconfont阿里巴巴矢量图标库](https://www.iconfont.cn) — 国内图标事实标准，商用授权逐个确认
 
-## 中文案例与跟踪名单（61 条）
+## 中文案例与跟踪名单（62 条）
 - [MocLab《拆解8套开源UI Skill》](https://www.moclab.top/posts/tool/ui-skills-de-ai-guide/) — 中文横评+Before/After+换名测试判断AI味
 - [Chilun UI 齿轮组件库](https://ui.chilunlab.com) — 实时交互资产+复制AI提示词+CLI/MCP，仓库github.com/chilunlab/chilun-ui
 - [BeiYu北煜《网页动效与AI前端实战》](https://juejin.cn/column/7716747648962691110) — 100+动效名称+物理参数+原生实现+可复制提示词，与本项目同构
@@ -136,7 +136,7 @@
 - [Apache ECharts](https://echarts.apache.org) — 中文仪表盘/大屏主力
 - [visx](https://github.com/airbnb/visx) — Airbnb React+D3原语
 
-## Agent视频制作（38 条）
+## Agent视频制作（40 条）
 - [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) — HTML写时间线逐帧seek渲染MP4，自带agent skills，Apache-2.0
 - [Remotion](https://github.com/remotion-dev/remotion) — React代码化视频框架本体；4人以上公司需付费许可
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — 124张镜头配方卡做电影级产品宣传片
@@ -299,3 +299,15 @@
 - [viral-hook-launch（网址转7秒发布片skill）](https://github.com/atharvamhaske/viral-hook-launch) — 单用途skill（约445星，漏收补齐）：给一个网址自动读logo/品牌色/字体/截图，生成7秒1920×1080 60fps发布片（logo钉中央、30个场景先快后慢切、品牌名落版）；默认无声，README明示首秒快闪光敏风险、只应为自有产品做片（Agent视频制作）
 - [Master UI（master-co/ui）](https://ui.master.co/) — 原生HTML/CSS组件库（漏收补齐，X 12月29日热帖发现）：每个组件一份样式表+一份JSON契约（类名/状态/自定义属性/正确示例），checker查违规标记，自带master-ui skill教Agent按契约写；dialog/popover/anchor positioning等平台能力优先、零JS起步，2.6新增Flows/座位图/Sankey图（UI组件库）
 - [Design Skill（getdesignskill，网页区块复制扩展）](https://getdesignskill.com) — Chrome扩展：点选网页任意区块，连布局样式动效复制到Framer/Figma图层或HTML/React/Tailwind代码，也可生成DESIGN.md简报或经MCP让Claude Code/Codex/Cursor读取所选区块；免费版每月限额、付费$7起，12月25日更新至0.9.1，X 12月30日原作者帖推广。只应复制自有或获授权的设计（设计工具）
+
+## 2027-01-01 每日查新新增（10条，497→507）
+- [Scrim UI](https://scrimui.dev/components) — 197个可复制React动效/shader/AI界面组件（Rain Glass/Ink/Topo等shader背景、Liquid Gauge/Detent Dial/Pull Cord Switch等物理交互、Coding Agent Workspace/Grounded Research Chat/Voice & Memory Agent等完整agent模式），另带146个官方设计系统与69个Figma kit的Design Systems Hub；每页实时交互预览+一键复制源码，shadcn registry安装。Show HN 2026-12-31发布，138免费+59付费，GitHub仅约5星、靠内容完整度入选（AI界面组件）
+- [OpenDesign-MCP（mishafyi/OpenDesign-MCP）](https://github.com/mishafyi/OpenDesign-MCP) — 给coding agent的离线组件索引MCP：约20万web组件（shadcn及伙伴registry约18.9万、21st.dev、UIverse）+约1.2万Swift包，索引随npm包分发、离线可搜、每条带安装命令，按来源星数/收藏排序，直击agent总从零造轮子；作者自陈偶尔仍忘记先查、无法判断组件代码质量。Show HN 2026-12-30，v0.4.0同日发布，约41星（Agent Skill与DESIGN.md）
+- [ruido（AnaArsonist/ruido）](https://github.com/AnaArsonist/ruido) — 可编程的声音设计系统（漏收补齐）：用Web Audio实时合成UI交互音，11个语义cue×glass/wood/synth三种材质×subtle/normal/strong三档强调，强调靠编曲而非音量；零音频文件、零运行时依赖，React/Vue/Svelte适配+playground。2026-12-18创建，核查约244星，npm 0.2.8于12-30更新，Codrops已收录。补库内听觉反馈空缺（动效库与词典）
+- [Winkfold（AdityaKodez/winkfold）](https://github.com/AdityaKodez/winkfold) — 零依赖动态SVG头像库（漏收补齐），boring-avatars的现代替代：163–195个手绘角色、10个风格包、确定性生成（同名同脸）、会眨眼且视线跟随光标，支持React/RSC/Web Components，官网改名选风格直接下载SVG/PNG。2026-12-06创建，核查约650星，最新版avatars-v2.8.0（12-27）（UI组件库）
+- [Tone UI / tonenote（realchendahuang/tonenote）](https://github.com/realchendahuang/tonenote) — 中文作者陈大黄的AI-native设计系统（漏收补齐）：单一token schema编译到React 19/Vue 3/Vanilla/原生/GenUI，188个可交互组件demo+40个设计系统规格、90/9/1中性色、Apple G²连续圆角、离线合规审计、渐进披露agent文档与一键复制提示词，与实验室理念同构。2026-11-22创建、约395星；第三方自动扫描曾报标记未核实，装skill前先审源码（UI组件库）
+- [掘金《网页好看，PDF就崩：深色A4报告的9个坑》](https://juejin.cn/post/7725268026103119898) — 深色报告导出PDF的实战长文：四类崩法（图表空白、深色变白、卡片腰斩、中文方框）逐个对应根因与做法——手写内联SVG替代异步图表库、print-color-adjust:exact、固定210mm×297mm分页、双栏grid不用float、系统字体栈、KPI数字与单位分离，并给完整A4骨架、Playwright导出脚本与逐页回渲校验清单。2026-12-31发布，文末含作者自家技能推广（交互式教程）
+- [掘金《用CSS画了间猫房，还养了只会踩奶的电子猫》](https://juejin.cn/post/7725342340353032219) — 真实上线小程序的细节复盘：猫拆body/head/tail/paw分部位动、按颈/尾根/前爪根算transform-origin旋转轴（歪头、尾巴、踩奶前爪交替），待机小动作周期取呼吸动画两倍、夜里关眨眼；猫房纯CSS零图片，窗外天气按日期种子确定性生成；删掉所有详情/确认弹窗改卡片飘字反馈。实现是原生WXML/WXSS，可迁移的是分层与轴心思路。2026-12-31发布（中文案例与跟踪名单）
+- [OpenChatCut（0xsline/OpenChatCut）](https://github.com/0xsline/OpenChatCut) — 本地优先的对话式AI视频编辑器（漏收补齐）：Agent改的是真实多轨时间线（轨道/片段/转场/字幕/关键帧都可继续手改、撤销、存版本），不是一次性生成不可改的成片；内置Agent与外部MCP Agent（Codex/Claude Code）共用同一套编辑工具，带Agent Skills、Remotion渲染、逐词转录剪辑、FCPXML导出。与代码生成视频路线互补。约3942星，12-30仍推送（Agent视频制作）
+- [claude-remotion-skill（haidrrrry）](https://github.com/haidrrrry/claude-remotion-skill) — 把动态图形手艺编码成10条硬规则的Remotion skill（漏收补齐，约2113星）：禁用线性插值只用弹簧/贝塞尔、入场2–3属性同动、stagger错峰、五层背景栈、静图必加Ken Burns、单theme.ts管色值缓动，并强制渲染→抽帧检查→修复→重渲染闭环；含17个可复制动效组件。与官方Remotion skills分工：官方教API，这条教动效品味与自检（Agent视频制作）
+- [designpowers（Owl-Listener/designpowers）](https://github.com/Owl-Listener/designpowers) — 10个专职设计Agent（策略/调研/灵感/视觉/动效/文案/构建/无障碍评审/批评/启发式评估）+36个skills的完整设计流程（漏收补齐，约272星），无障碍贯穿每一步而非末尾补；含design-md（读写DESIGN.md、把文件当数据防注入）与design-library（离线品牌DESIGN.md索引）；Direct/Auto双模式，模型无关。第三方扫描曾对其中一skill报高危信号，装前审hooks/scripts源码（Agent Skill与DESIGN.md）

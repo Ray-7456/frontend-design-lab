@@ -101,3 +101,15 @@
 - **Popover API / 原生弹出层** — 浏览器自带的菜单/提示弹出，不用自己写定位与关闭逻辑。「菜单用原生popover+popovertarget，不要手写46行JS胶水」
 - **Motion Design Toolchain / 动效设计工具链** — 动效稿能导入、能被Agent调用修改，不是一次性导出。「动效稿导入后用MCP让Agent改参数，不要导出成死视频再返工」
 - **HIG Audit / 人机界面规范审查** — 拿Apple官方规范逐条查界面违规。「移动端界面按Apple HIG skill逐条审查，违规给位置与改法」
+
+## 2027-01-01 每日查新新增术语
+- **Agent Interface Pattern / Agent界面模式** — 把agent工作台/研究聊天/语音记忆做成完整可复制的界面零件。「AI界面先选完整agent模式组件，再换成自己的数据」
+- **Offline Component Index / 离线组件索引** — 把海量现成组件做成本地可搜目录，写之前先查有没有现成的。「造组件前先查离线组件索引，命中就装现成的并核license」
+- **Sonic Feedback / UI声音反馈** — 点击/成功/报错各有合成音色，材质和强弱可调。「给关键交互加合成UI音：语义cue×材质×强调档，零音频文件」
+- **Deterministic Avatar / 确定性头像** — 同一个名字永远生成同一张脸，不用存图片。「默认头像用确定性SVG生成：同名同脸」
+- **Single Token Schema / 单一Token模式源** — 一份token定义编译出各平台样式。「设计系统用单一token schema编译多平台，配离线合规审计」
+- **Print Stylesheet / 打印样式与保色** — 导出PDF时强制保留深色背景并控制分页断点。「深色报告导出PDF：print-color-adjust:exact+固定A4分页+内联SVG」
+- **Layered Animation / 分层动画与旋转轴心** — 把角色拆部位，每部位绕自己的关节转。「角色动画拆层并逐部位设transform-origin」
+- **Conversational Timeline Editing / 对话式时间线剪辑** — 用说话改真实时间线，改完还能手调和撤销。「Agent剪辑要落到可编辑多轨时间线」
+- **Motion Craft Rules / 动效手艺规则** — 弹簧不用线性、多属性同入场、错峰、抽帧自检。「Remotion动效守硬规则：弹簧缓动+stagger错峰+抽帧检查」
+- **Design Agent Orchestration / 设计Agent编排** — 多个专职agent按流程交接，无障碍全程在场。「复杂设计任务用多agent流水线，每步留交接物与审批点」
