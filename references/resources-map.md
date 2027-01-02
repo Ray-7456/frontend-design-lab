@@ -1,6 +1,6 @@
 # 资源地图（精选）
 
-全量 507 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
+全量 523 条见 `../data/resources.json`（更新说明 `../README.md`）。本页每类精选约10条代表作。
 
 ## 交互式教程（23 条）
 - [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/) — 交互式排版笔记：亲密性、行宽、行高、字距、断行、中英混排，拖一拖就懂
@@ -58,7 +58,7 @@
 - [Linear设计博客](https://linear.app/now/behind-the-latest-design-refresh) — 安静界面：不抢未挣得的注意力
 
 ## 灵感案例（34 条）
-- [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678250717616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
+- [VaneAILab·电子登机牌改版(X帖)](https://x.com/VaneAILab/status/2136751678252317616) — 去噪、重构信息层级、补微交互，对比滑杆演示改版
 - [Minimal Gallery](https://minimal.gallery) — 只收极简站，学什么该删，治AI堆砌
 - [SaaSPO](https://saaspo.com) — SaaS落地页灵感库
 - [App Motions](https://appmotions.com) — 仪表盘与App动效灵感
@@ -300,7 +300,7 @@
 - [Master UI（master-co/ui）](https://ui.master.co/) — 原生HTML/CSS组件库（漏收补齐，X 12月29日热帖发现）：每个组件一份样式表+一份JSON契约（类名/状态/自定义属性/正确示例），checker查违规标记，自带master-ui skill教Agent按契约写；dialog/popover/anchor positioning等平台能力优先、零JS起步，2.6新增Flows/座位图/Sankey图（UI组件库）
 - [Design Skill（getdesignskill，网页区块复制扩展）](https://getdesignskill.com) — Chrome扩展：点选网页任意区块，连布局样式动效复制到Framer/Figma图层或HTML/React/Tailwind代码，也可生成DESIGN.md简报或经MCP让Claude Code/Codex/Cursor读取所选区块；免费版每月限额、付费$7起，12月25日更新至0.9.1，X 12月30日原作者帖推广。只应复制自有或获授权的设计（设计工具）
 
-## 2027-01-01 每日查新新增（10条，497→507）
+## 2027-01-01 每日查新新增（10条，497→523）
 - [Scrim UI](https://scrimui.dev/components) — 197个可复制React动效/shader/AI界面组件（Rain Glass/Ink/Topo等shader背景、Liquid Gauge/Detent Dial/Pull Cord Switch等物理交互、Coding Agent Workspace/Grounded Research Chat/Voice & Memory Agent等完整agent模式），另带146个官方设计系统与69个Figma kit的Design Systems Hub；每页实时交互预览+一键复制源码，shadcn registry安装。Show HN 2026-12-31发布，138免费+59付费，GitHub仅约5星、靠内容完整度入选（AI界面组件）
 - [OpenDesign-MCP（mishafyi/OpenDesign-MCP）](https://github.com/mishafyi/OpenDesign-MCP) — 给coding agent的离线组件索引MCP：约20万web组件（shadcn及伙伴registry约18.9万、21st.dev、UIverse）+约1.2万Swift包，索引随npm包分发、离线可搜、每条带安装命令，按来源星数/收藏排序，直击agent总从零造轮子；作者自陈偶尔仍忘记先查、无法判断组件代码质量。Show HN 2026-12-30，v0.4.0同日发布，约41星（Agent Skill与DESIGN.md）
 - [ruido（AnaArsonist/ruido）](https://github.com/AnaArsonist/ruido) — 可编程的声音设计系统（漏收补齐）：用Web Audio实时合成UI交互音，11个语义cue×glass/wood/synth三种材质×subtle/normal/strong三档强调，强调靠编曲而非音量；零音频文件、零运行时依赖，React/Vue/Svelte适配+playground。2026-12-18创建，核查约244星，npm 0.2.8于12-30更新，Codrops已收录。补库内听觉反馈空缺（动效库与词典）
@@ -311,3 +311,21 @@
 - [OpenChatCut（0xsline/OpenChatCut）](https://github.com/0xsline/OpenChatCut) — 本地优先的对话式AI视频编辑器（漏收补齐）：Agent改的是真实多轨时间线（轨道/片段/转场/字幕/关键帧都可继续手改、撤销、存版本），不是一次性生成不可改的成片；内置Agent与外部MCP Agent（Codex/Claude Code）共用同一套编辑工具，带Agent Skills、Remotion渲染、逐词转录剪辑、FCPXML导出。与代码生成视频路线互补。约3942星，12-30仍推送（Agent视频制作）
 - [claude-remotion-skill（haidrrrry）](https://github.com/haidrrrry/claude-remotion-skill) — 把动态图形手艺编码成10条硬规则的Remotion skill（漏收补齐，约2113星）：禁用线性插值只用弹簧/贝塞尔、入场2–3属性同动、stagger错峰、五层背景栈、静图必加Ken Burns、单theme.ts管色值缓动，并强制渲染→抽帧检查→修复→重渲染闭环；含17个可复制动效组件。与官方Remotion skills分工：官方教API，这条教动效品味与自检（Agent视频制作）
 - [designpowers（Owl-Listener/designpowers）](https://github.com/Owl-Listener/designpowers) — 10个专职设计Agent（策略/调研/灵感/视觉/动效/文案/构建/无障碍评审/批评/启发式评估）+36个skills的完整设计流程（漏收补齐，约272星），无障碍贯穿每一步而非末尾补；含design-md（读写DESIGN.md、把文件当数据防注入）与design-library（离线品牌DESIGN.md索引）；Direct/Auto双模式，模型无关。第三方扫描曾对其中一skill报高危信号，装前审hooks/scripts源码（Agent Skill与DESIGN.md）
+
+## 2027-01-02 每日查新新增（16条，507→523）
+- [Skope（设计参考MCP）](https://www.producthunt.com/products/skope-4) — 2027-01-01 Product Hunt当日第1名（204 upvotes）：人工精选的设计参考库（网站/App/交互/发布视频/品牌/动效/3D/字体/图标，每条标注作者链回原作），经只读远程MCP（search/get/similar/saved，浏览器OAuth免复制key）让Claude Code/Codex/Cursor动手前先搜真实参考而非猜「高级一点」；交互/视频切成时序帧表，解决Agent看不了视频。闭源托管，免费浏览，付费定价未公开，禁止批量复制图库（Agent Skill与DESIGN.md）
+- [pure-css-chess（纯CSS象棋引擎）](https://github.com/mitchazj/pure-css-chess) — 2027-01-01 Show HN：单HTML/CSS文件、零JavaScript/WASM，用Chrome 154+的CSS if()、range style()查询、@function、@container与暂停的@keyframes动画锁存状态，实现5层alpha-beta搜索（作者自评约1400 ELO、每步约10秒），2026-12-28上线可玩版。理解CSS新特性上限的极端教材：循环、状态存储、合法走法全在样式表。仓库无LICENSE，仅供学习、复用需作者许可；仅Chromium可跑（交互式教程）
+- [soxa-ui（youra-h/soxa-ui）](https://github.com/youra-h/soxa-ui) — 新兴跨框架Headless组件核心（核实190星、70 releases、MIT）：行为逻辑只写一次的框架无关TypeScript核心（按WAI-ARIA APG实现键盘与ARIA），配Vue/React/Angular/Svelte/Solid/Web Components六个薄适配层，主题与图标独立包，约50组件。工程完成度高（严格TS、Playwright双引擎测试、CLI）但社区采用度低、框架版本要求新（React 19.3/Angular 22.2），作架构案例收录而非主流推荐（UI组件库）
+- [Nuko（浏览器动效设计工具）](https://www.producthunt.com/products/nuko?launch=nuko-2) — 浏览器内动效设计工具（漏收补齐，2026-12-29 Product Hunt第21名、68 upvotes）：18模板起步，图层叠「卡片」（复制/波浪/噪点/延迟/效果，无节点图），文字/形状/3D同一时间轴；Claude/ChatGPT经MCP直接编辑正打开的项目、每步可撤销；导出MP4/GIF/PNG/SVG或一行代码活嵌入网站响应指针。免费版含全部模板、每周100次AI调用、720p带水印，Pro $15/月（设计工具）
+- [Design System Census《28个公开设计系统实测计数》](https://designsystemcensus.com/blog/design-systems-in-numbers) — 2026-12-31发布：12-23实测28个公开设计系统npm包的组件数（30–118）、token数（24–2724）、年发布次数与暗色支持，公开计数规则与可下载CSV。关键洞察：Spectrum 2的2724 token中1451是组件级、1053已deprecated；Ant 70组件/820 token、Carbon 112/616、Fluent 2 47/467；Material Web与Polaris React已停更/维护。不是清单帖，是可复现的实测数据（计数两遍校正13值）（设计规范）
+- [oh-my-design（kwakseongjae/oh-my-design）](https://github.com/kwakseongjae/oh-my-design) — 699星/MIT（漏收补齐，12-30仍推送）：500+真实产品（Toss/Stripe/LINE/Linear等）DESIGN.md档案+CJK优先前端skills，一条命令装进Claude Code/Codex/Cursor/OpenCode，零AI调用无API key。差异化：每个值按来源可信度分级、无法确认留空不编造；skills专治中日韩排版（按词断行、展示字体保持可选文本）。比awesome-design-md多了质量分级与CJK技能层（Agent Skill与DESIGN.md）
+- [Seedance Shot Design（woodfantasy）](https://github.com/woodfantasy/Seedance-ShotDesign-Skills) — 约141星/MIT-0（漏收补齐，12-29更新2.6版，被awesome-tested-design-skills实测收录）：把粗糙想法或素材变成可直接复制的Seedance制作方案与提示词，含摄影/微表情/工业流程/导演风格/提示词契约/连续性与validate_prompt.py校验。只设计校验提示词、不提交生成、不耗额度，边界清晰（Agent视频制作）
+- [Fil（MengTo/fil）](https://github.com/MengTo/fil) — 424星/AGPL-3.0（漏收补齐，12-25建仓一周涨415星）：本地运行AI创作画布，提示词/图片/文档/页面做节点连线，18家供应商图像/视频/3D/代码/音频模型并排（自带API key、无账号无中转），生成后内置设计编辑器手改布局字体颜色交互动效导出纯文件；MCP让Claude Code/Codex同画布实时操作。注意AGPL传染性（设计工具）
+- [掘金《Agent时代的SaaS：以Agent为第一公民》](https://article.juejin.cn/post/7725342340352917531) — 2026-12-31掘金长文（Perrin Yong）：可复刻的Agent-first产品界面方法——首页优先放Skill接入入口与可复制接入指令；agent.md（首次接入说明）与SKILL.md（按description按需加载）分工；GUI与Agent操作等价对照（人点界面vs Agent调MCP/API，共享服务端状态可接力）；填表单换自然语言整段输入+批量预览确认（中文案例与跟踪名单）
+- [Scroll World（oso95/scroll-world）](https://github.com/oso95/scroll-world) — 12122星/MIT（X 12-31清单帖提取原资源，漏收补齐）：先访谈品牌场景预算，再生成等距微缩场景图与相机飞行视频，多场景用连接片段拼成无剪辑感连续飞行，滚动位置驱动视频时间做Apple式scroll-through落地页；框架无关vanilla JS引擎，桌面与9:16双链路。门槛：生成素材付费（默认Monid约6场景1080p约27美元，依赖Higgsfield/ffmpeg/Pillow），非免费一键（3D与可视化）
+- [Jakub's Skills（jakubkrehel/skills）](https://github.com/jakubkrehel/skills) — 14866星/MIT（X清单提取，漏收补齐）：17个界面构建skills覆盖UI/动效/排版/色彩/无障碍/布局/文案及整站审查/PR审查/组件状态机/变体比较/视口审计，强调精确数值（圆角/光学对齐/阴影/动效时长缓动）。与库内同作者make-interfaces-feel-better是合集与单项关系，覆盖面大得多（Agent Skill与DESIGN.md）
+- [Frontend Slides（zarazhangrui/frontend-slides）](https://github.com/zarazhangrui/frontend-slides) — 35404星/MIT（X清单提取，漏收补齐）：coding agent生成HTML演示文稿或PPT转网页，先出3个视觉风格预览让用户选再生成完整deck，单HTML内联CSS/JS零依赖、固定16:9、可部署导出PDF，含34套Bold Template（源自beautiful-html-templates，保留来源意识）。先看预览再选风格解决用户说不清审美（Agent Skill与DESIGN.md）
+- [Diagram Design（cathrynlavery/diagram-design）](https://github.com/cathrynlavery/diagram-design) — 85112星/MIT（X清单提取，漏收补齐）：编辑型图表skill，54种图型输出自包含HTML+SVG，从品牌网站提取配色字体、自动对比度与无障碍检查，导入draw.io/Mermaid/Excalidraw/PlantUML导出PNG/SVG，兼容多Agent。定位出版级排版、无阴影、拒绝Mermaid默认模板感；与Archify分工：本条偏静态图与品牌一致性（Agent Skill与DESIGN.md）
+- [Archify（tt-a1i/archify）](https://github.com/tt-a1i/archify) — 116814星/Apache-2.0（X清单提取，漏收补齐）：把想法/文档/代码库转可交互可编辑HTML图表与一页式解释页，10种图型，支持架构诊断、PR walkthrough、Story video、Excalidraw/PPTX导出与本地MCP，生成图离线Shift+E直接拖改。读真实仓库生成有来源架构图是教学亮点；与diagram-design分工：本条偏交互编辑与代码理解（设计工具）
+- [Glisse（0kzh/glisse）](https://github.com/0kzh/glisse) — 2713星/MIT（X液态玻璃清单提取，漏收补齐）：Web版iOS 26 Liquid Glass实现已发npm，Button/Switch等组件自带样式，并附skills/glisse教Agent选组件组合主题化避坑，文档站glisse.kelvinzhang.ca。比单效果组件更像可直接用的库且同时覆盖开发者与Agent；与库内已有Liquid Glass条目互补（本轮只收这一条，未收rdev版）（UI组件库）
+- [WayCurve Icons（五风格可变形图标）](https://icons.waycurve.com) — 2026-12-31 Product Hunt发布（第13名）：700图标×5种同源风格（Outline/Filled/Colored/Crayon/Glass），部件级动效可互相morph，经MCP让Claude/Cursor/Codex直接取图、缺图AI按同风格补画。Outline+Filled免费无账号可商用修改（不可转售图标集/作logo），Pro一次性$29；动效需React 18+与Motion。新站长期维护未验证（素材与字体）
